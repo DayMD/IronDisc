@@ -1,0 +1,167 @@
+{
+  "_readme": "A world file. Replace this file (or add others and run: python3 play.py --world other.json). name = title; start = {town, route:[cargo, from, to]} for the quick-start hint. cargo = base prices. industries = templates: makes {cargo: units/min}, needs [cargo it buys], process {input: [output, ratio]}. Each country is a cluster of towns (wealth scales what its towns pay). A town has name + type and optionally x/y (map km: x grows Turnwise/east, y grows Rimwards/south), note, and makes/needs/process overrides. Towns without x/y are scattered at random. To add towns without losing your save, append them to the end of the last country. Positions are approximations of the Discworld Mapp - fix them freely. wagons = trailer types (carries = cargo, price = base price, capacity = units each, default 8); each cargo travels in one trailer type, and start.wagon / start.wagons are the trailers you begin with. start.depot is where spare trains wait (default: the start town); you swap trains there. A town or industry may give a 'setting' (urban, industrial, coast, farmland, countryside, mining, forest, desert) to steer the scenery text. A wagon with passengers: true is a passenger coach (capacity = seats); a town or industry may give people (passengers appearing per minute; sensible defaults by industry type). A country may give a climate (temperate, mountain, cold, mediterranean, desert, tropical, monsoon, outback - see data/weather.json); the default is temperate. Each country may give a carriage (name, base = the trailer type it is a bigger version of, capacity, boost = speed bonus each in that country), built at the country's town of industry type Carriage Works (an industry with works: true). Track: 'links' [['Town A', 'Town B'], ...] adds rail links by hand; unless 'auto_links' is false, track is also generated from the map (shortest-track spanning tree, each town's two nearest neighbours, and trunk lines from every country to its two nearest neighbours).",
+  "name": "Discworld",
+  "start": {"town": "Swine Town", "route": ["Pigs", "Swine Town", "Sto Kerrig"], "wagon": "Livestock Wagon", "wagons": 5, "depot": "Swine Town"},
+  "wagons": {
+    "Livestock Wagon": {"carries": ["Pigs", "Livestock"], "price": 350},
+    "Grain Wagon":     {"carries": ["Grain", "Cotton", "Spice"], "price": 320},
+    "Hopper":          {"carries": ["Coal", "Ore", "Stone", "Sand", "Copper"], "price": 380},
+    "Timber Wagon":    {"carries": ["Timber", "Planks"], "price": 360},
+    "Tank Wagon":      {"carries": ["Oil", "Fuel", "Treacle", "Beer"], "price": 550},
+    "Food Van":        {"carries": ["Food", "Fish", "Sausages"], "price": 600},
+    "Flatbed":         {"carries": ["Steel", "Wire", "Tools"], "price": 420},
+    "Box Van":         {"carries": ["Goods", "Clothing", "Fabric", "Electronics", "Glass", "Cement"], "price": 480},
+    "Passenger Coach": {"passengers": true, "capacity": 20, "price": 450}
+  },
+  "map": {"width": 3600, "height": 2600},
+  "rivals": ["Ankh-Morpork Steam Haulage", "Sto Plains Drovers", "Lancre Pig & Pullet", "Hygienic Goods", "Ephebian Coastal", "Great Northern", "Atlas Freight"],
+  "cargo": {
+    "Coal": 30, "Ore": 35, "Timber": 25, "Grain": 28, "Livestock": 45, "Oil": 40, "Stone": 22, "Sand": 18,
+    "Copper": 42, "Cotton": 32, "Fish": 38, "Pigs": 30, "Steel": 80, "Planks": 55, "Fuel": 75, "Food": 65,
+    "Cement": 60, "Glass": 70, "Wire": 85, "Tools": 110, "Fabric": 72, "Clothing": 120, "Electronics": 210,
+    "Goods": 140, "Sausages": 70, "Treacle": 48, "Beer": 60, "Spice": 95
+  },
+  "industries": {
+    "Farm":              {"makes": {"Grain": 9, "Livestock": 5}, "needs": ["Tools"]},
+    "Pig Farm":          {"makes": {"Pigs": 9}, "needs": ["Tools"]},
+    "Cotton Farm":       {"makes": {"Cotton": 9}, "needs": ["Tools"]},
+    "Fishery":           {"makes": {"Fish": 8}},
+    "Coal Mine":         {"makes": {"Coal": 10}, "needs": ["Tools"]},
+    "Iron Mine":         {"makes": {"Ore": 9}, "needs": ["Tools"]},
+    "Copper Mine":       {"makes": {"Copper": 8}, "needs": ["Tools"]},
+    "Quarry":            {"makes": {"Stone": 10}, "needs": ["Tools"]},
+    "Sand Pit":          {"makes": {"Sand": 10}},
+    "Logging Camp":      {"makes": {"Timber": 10}, "needs": ["Tools"]},
+    "Oil Wells":         {"makes": {"Oil": 9}},
+    "Treacle Mine":      {"makes": {"Treacle": 8}, "needs": ["Tools"]},
+    "Spice Plantation":  {"makes": {"Spice": 7}},
+    "Market Town":       {"makes": {"Livestock": 4}, "needs": ["Food", "Goods", "Fuel", "Clothing", "Sausages", "Beer"]},
+    "Food Plant":        {"process": {"Grain": ["Food", 0.8], "Livestock": ["Food", 1.0], "Fish": ["Food", 0.9]}},
+    "Sausage Works":     {"process": {"Pigs": ["Sausages", 0.9]}},
+    "Brewery":           {"process": {"Grain": ["Beer", 0.8]}},
+    "Steel Mill":        {"process": {"Ore": ["Steel", 0.6], "Coal": ["Steel", 0.3]}},
+    "Tool Works":        {"process": {"Steel": ["Tools", 0.7]}},
+    "Sawmill":           {"process": {"Timber": ["Planks", 0.8]}},
+    "Refinery":          {"process": {"Oil": ["Fuel", 0.8]}},
+    "Cement Works":      {"process": {"Stone": ["Cement", 0.8]}},
+    "Glassworks":        {"process": {"Sand": ["Glass", 0.8]}},
+    "Wire Mill":         {"process": {"Copper": ["Wire", 0.7]}},
+    "Electronics Plant": {"process": {"Wire": ["Electronics", 0.6], "Glass": ["Electronics", 0.3]}},
+    "Textile Mill":      {"process": {"Cotton": ["Fabric", 0.8]}},
+    "Garment Factory":   {"process": {"Fabric": ["Clothing", 0.8]}},
+    "Factory":           {"process": {"Steel": ["Goods", 0.7], "Planks": ["Goods", 0.5]}},
+    "Power Plant":       {"needs": ["Coal", "Fuel"]},
+    "Harbour":           {"needs": ["Steel", "Coal", "Goods", "Food", "Grain", "Livestock", "Clothing", "Electronics", "Cement", "Spice", "Beer", "Treacle"]},
+    "City":              {"needs": ["Food", "Fuel", "Planks", "Goods", "Clothing", "Electronics", "Cement", "Glass", "Stone", "Beer", "Sausages", "Spice", "Treacle"]},
+    "Town":              {"needs": ["Food", "Planks", "Goods", "Clothing", "Cement", "Beer", "Sausages"]},
+    "Carriage Works":   {"works": true}
+  },
+  "countries": [
+    {"name": "Sto Plains", "wealth": 1.0, "climate": "temperate", "carriage": {"name": "Hog Wagon", "base": "Livestock Wagon", "capacity": 14, "boost": 0.04}, "towns": [
+      {"name": "Swine Town", "type": "Pig Farm", "x": 1310, "y": 1330, "note": "An industrial village near Sto Lat: all pigs, steam and ambition. Your first train waits here."},
+      {"name": "Sto Kerrig", "type": "Sausage Works", "x": 1390, "y": 1305},
+      {"name": "Sto Lat", "type": "City", "x": 1235, "y": 1285, "note": "A busy market city on the Sto Plains, always hungry."},
+      {"name": "Dunny-on-the-Wold", "type": "Farm", "x": 1170, "y": 1390},
+      {"name": "Sto Helit", "type": "Sawmill", "x": 1150, "y": 1215},
+      {"name": "Pseudopolis", "type": "Food Plant", "x": 1490, "y": 1290},
+      {"name": "Sto Rail Works", "type": "Carriage Works", "x": 1270, "y": 1385, "note": "Builds the Sto Plains' sturdy Hog Wagon, to a pattern nobody has ever explained."}
+    ]},
+    {"name": "Ankh-Morpork", "wealth": 1.25, "climate": "temperate", "carriage": {"name": "Patrician's Pullman", "base": "Passenger Coach", "capacity": 38, "boost": 0.05}, "towns": [
+      {"name": "Ankh-Morpork", "type": "City", "x": 1360, "y": 1470, "note": "The greatest city on the Disc, in size and in smell."},
+      {"name": "Unseen University", "type": "Electronics Plant", "x": 1300, "y": 1425, "note": "Wizards, thaumic engineering and a remarkably good dinner."},
+      {"name": "Treacle Mine Road", "type": "Treacle Mine", "x": 1290, "y": 1515, "note": "The treacle is mined, not made. Locals are firm on this."},
+      {"name": "The Shades", "type": "Market Town", "x": 1430, "y": 1425},
+      {"name": "Dolly Sisters", "type": "Brewery", "x": 1440, "y": 1505},
+      {"name": "Cable Street", "type": "Factory", "x": 1225, "y": 1470},
+      {"name": "Isle of Gods", "type": "Harbour", "x": 1385, "y": 1560},
+      {"name": "Cockbill Carriage Works", "type": "Carriage Works", "x": 1350, "y": 1520, "note": "Builds the Patrician's Pullman, which is, strictly speaking, hardly ever for sale."}
+    ]},
+    {"name": "Quirm", "wealth": 1.1, "climate": "temperate", "carriage": {"name": "Gallery Van", "base": "Box Van", "capacity": 13, "boost": 0.04}, "towns": [
+      {"name": "Quirm", "type": "City", "x": 1100, "y": 1660},
+      {"name": "Quirm Docks", "type": "Fishery", "x": 1160, "y": 1720, "note": "Fishing quays below Quirm, where the catch is landed gently and the gulls queue politely."},
+      {"name": "Leonard's Workshop", "type": "Tool Works", "x": 1035, "y": 1610, "note": "A workshop crammed with half-built flying machines and half-eaten sandwiches. The inventions mostly work."},
+      {"name": "Quirm Coachworks", "type": "Carriage Works", "x": 1090, "y": 1730, "note": "Refined craftsmen who build the Gallery Van, and apologise for the noise."}
+    ]},
+    {"name": "Lancre", "wealth": 0.85, "climate": "mountain", "carriage": {"name": "Granite Hopper", "base": "Hopper", "capacity": 16, "boost": 0.05}, "towns": [
+      {"name": "Lancre Town", "type": "Market Town", "x": 900, "y": 800, "note": "Witch country, up in the Ramtops. Mind the goats."},
+      {"name": "Lancre Castle", "type": "Logging Camp", "x": 850, "y": 735},
+      {"name": "Razorback", "type": "Quarry", "x": 965, "y": 740},
+      {"name": "Bad Ass", "type": "Iron Mine", "x": 1050, "y": 885, "note": "A Ramtop mountain kingdom with an unfortunate name and an excellent ore seam."},
+      {"name": "Slice", "type": "Steel Mill", "x": 1135, "y": 825},
+      {"name": "Lancre Wagon Forge", "type": "Carriage Works", "x": 990, "y": 830, "note": "Where mountain granite becomes a hopper that won't take no for an answer."}
+    ]},
+    {"name": "Uberwald", "wealth": 0.95, "climate": "mountain", "carriage": {"name": "Ironbed Flatbed", "base": "Flatbed", "capacity": 15, "boost": 0.04}, "towns": [
+      {"name": "Bonk", "type": "Brewery", "x": 1380, "y": 520},
+      {"name": "Copperhead", "type": "Copper Mine", "x": 1230, "y": 610, "note": "A great dwarf city under the mountains."},
+      {"name": "Schmaltzberg", "type": "Wire Mill", "x": 1485, "y": 600},
+      {"name": "Skund", "type": "Coal Mine", "x": 1320, "y": 690, "note": "A grim little coal town under the pines, where the shutters close early and nobody asks about the howling."},
+      {"name": "Uberwald Wagon Foundry", "type": "Carriage Works", "x": 1400, "y": 640, "note": "Iron, fire and a distinct lack of windows."}
+    ]},
+    {"name": "Borogravia", "wealth": 0.8, "climate": "mountain", "carriage": {"name": "Ration Van", "base": "Food Van", "capacity": 14, "boost": 0.04}, "towns": [
+      {"name": "Munz", "type": "Sausage Works", "x": 1710, "y": 600, "note": "Capital of Borogravia, where the list of forbidden things grows daily."},
+      {"name": "Plotz", "type": "Pig Farm", "x": 1625, "y": 685},
+      {"name": "Kneck", "type": "Coal Mine", "x": 1775, "y": 700},
+      {"name": "Borogravian State Works", "type": "Carriage Works", "x": 1700, "y": 690, "note": "State-approved carriages for state-approved rations."}
+    ]},
+    {"name": "The Hub", "wealth": 1.2, "climate": "cold", "carriage": {"name": "Nectar Tanker", "base": "Tank Wagon", "capacity": 14, "boost": 0.06}, "towns": [
+      {"name": "Cori Celesti", "type": "Town", "x": 1800, "y": 1150, "note": "The ten-mile-high mountain at the Hub of the Disc."},
+      {"name": "Dunmanifestin", "type": "Power Plant", "x": 1855, "y": 1095, "note": "Home of the gods. The power bills are astronomical."},
+      {"name": "Olympian Coachworks", "type": "Carriage Works", "x": 1865, "y": 1170, "note": "The gods' own carriage-builders. The nectar is on tap."}
+    ]},
+    {"name": "Genua", "wealth": 1.0, "climate": "tropical", "carriage": {"name": "Mardi Gras Coach", "base": "Passenger Coach", "capacity": 34, "boost": 0.04}, "towns": [
+      {"name": "Genua", "type": "City", "x": 1530, "y": 1800},
+      {"name": "Genua Docks", "type": "Harbour", "x": 1585, "y": 1860, "note": "Genua's busy harbour quarter, full of drums, riverboats and cargo that nobody quite wants to ask about."},
+      {"name": "Genua Carnival Works", "type": "Carriage Works", "x": 1480, "y": 1870, "note": "Painted, feathered and faintly unsettling."}
+    ]},
+    {"name": "Ephebe", "wealth": 1.05, "climate": "mediterranean", "carriage": {"name": "Philosopher's Wagon", "base": "Grain Wagon", "capacity": 14, "boost": 0.04}, "towns": [
+      {"name": "Ephebe", "type": "City", "x": 1860, "y": 1480, "note": "A city of philosophers and cheerful arguments."},
+      {"name": "Ephebe Harbour", "type": "Harbour", "x": 1915, "y": 1535},
+      {"name": "Ephebe Wagon Academy", "type": "Carriage Works", "x": 1800, "y": 1550, "note": "Each wagon is debated for a year before anyone builds it."}
+    ]},
+    {"name": "Tsort", "wealth": 1.0, "climate": "mediterranean", "carriage": {"name": "Wooden Horse", "base": "Timber Wagon", "capacity": 14, "boost": 0.05}, "towns": [
+      {"name": "Tsort", "type": "Cement Works", "x": 2030, "y": 1500, "note": "Ephebe's old rival. Plenty of rubble to recycle."},
+      {"name": "Tsort Chariot Works", "type": "Carriage Works", "x": 2080, "y": 1560, "note": "Famous for one very large wooden horse, and its follow-ups."}
+    ]},
+    {"name": "Omnia", "wealth": 0.9, "climate": "desert", "carriage": {"name": "Pilgrim Flatbed", "base": "Flatbed", "capacity": 14, "boost": 0.04}, "towns": [
+      {"name": "Omnia", "type": "City", "x": 2060, "y": 1200, "note": "Desert theocracy. Keep an eye out for tortoises."},
+      {"name": "Great Nef", "type": "Sand Pit", "x": 2270, "y": 1260, "note": "A desert: mostly sand, and the sand is mostly sand."},
+      {"name": "Citadel", "type": "Glassworks", "x": 2160, "y": 1140, "note": "Glassmakers in the shadow of the great Citadel, where sand becomes windows and every pane is blessed twice."},
+      {"name": "Omnia Pilgrim Works", "type": "Carriage Works", "x": 2120, "y": 1230, "note": "Blessed benches, blessed bolts, blessed invoice."}
+    ]},
+    {"name": "Djelibeybi", "wealth": 0.9, "climate": "desert", "carriage": {"name": "Pyramid Hopper", "base": "Hopper", "capacity": 15, "boost": 0.05}, "towns": [
+      {"name": "Djelibeybi", "type": "Town", "x": 2160, "y": 1560, "note": "Land of pyramids, so many they have their own paperwork."},
+      {"name": "Great Pyramid", "type": "Quarry", "x": 2235, "y": 1500},
+      {"name": "Djel Delta", "type": "Cotton Farm", "x": 2250, "y": 1640},
+      {"name": "Pyramid Works", "type": "Carriage Works", "x": 2190, "y": 1620, "note": "Every wagon built here is somehow also a tomb."}
+    ]},
+    {"name": "Klatch", "wealth": 1.1, "climate": "desert", "carriage": {"name": "Bazaar Van", "base": "Box Van", "capacity": 15, "boost": 0.04}, "towns": [
+      {"name": "Al Khali", "type": "City", "x": 2350, "y": 1850, "note": "A great Klatchian city of bazaars and scalding tea."},
+      {"name": "Sun Oasis", "type": "Oil Wells", "x": 2510, "y": 1800, "note": "A green knot of palms and oil derricks in the Klatchian sands, where the tea is scalding and the wells never run dry."},
+      {"name": "Spice Market", "type": "Spice Plantation", "x": 2430, "y": 1960, "note": "A sprawling Klatchian bazaar, loud with haggling and sneezing, where every sack is the finest in the world."},
+      {"name": "Klatch Docks", "type": "Refinery", "x": 2290, "y": 1960, "note": "Klatchian docks where oil becomes fuel, under a haze of cardamom smoke."},
+      {"name": "Klatch Carriage Souk", "type": "Carriage Works", "x": 2390, "y": 1900, "note": "A bazaar of carriage builders, each insisting theirs is the original."}
+    ]},
+    {"name": "Howondaland", "wealth": 0.85, "climate": "tropical", "carriage": {"name": "Elephant Wagon", "base": "Grain Wagon", "capacity": 16, "boost": 0.05}, "towns": [
+      {"name": "Umgubu", "type": "Spice Plantation", "x": 2250, "y": 2300, "note": "A hot, bright spice plantation in Howondaland, where the drums carry news faster than any train."},
+      {"name": "Howondaland Savannah", "type": "Farm", "x": 2420, "y": 2250, "note": "Wide golden grassland where elephants cross the line at their own pace."},
+      {"name": "Great Rift Mine", "type": "Iron Mine", "x": 2110, "y": 2210, "note": "A great scar in the Howondaland earth, with enough iron for a hundred railways."},
+      {"name": "Umgubu Wagon Works", "type": "Carriage Works", "x": 2330, "y": 2350, "note": "Wide wagons for wide plains and a great deal of elephant."}
+    ]},
+    {"name": "Agatean Empire", "wealth": 1.3, "climate": "monsoon", "carriage": {"name": "Dragon Tanker", "base": "Tank Wagon", "capacity": 15, "boost": 0.06}, "towns": [
+      {"name": "Bes Pelargic", "type": "City", "x": 3100, "y": 1500, "note": "Capital of the Agatean Empire."},
+      {"name": "Hunghung", "type": "Textile Mill", "x": 3010, "y": 1400},
+      {"name": "Silk Road", "type": "Garment Factory", "x": 3200, "y": 1380, "note": "Workshops along an old Imperial road, where cloth becomes fashion under the eye of a stern overseer."},
+      {"name": "Imperial Docks", "type": "Harbour", "x": 3160, "y": 1650, "note": "The Emperor's own docks, where every crate is inspected three times and blessed once."},
+      {"name": "Cotton Terraces", "type": "Cotton Farm", "x": 2950, "y": 1600, "note": "Green terraces climbing the Agatean hills, tended with immense and slightly alarming patience."},
+      {"name": "Imperial Carriage Works", "type": "Carriage Works", "x": 3060, "y": 1580, "note": "Built to the Emperor's specification, and then to his second thoughts."}
+    ]},
+    {"name": "Fourecks", "wealth": 0.95, "climate": "outback", "carriage": {"name": "Sheep Wagon", "base": "Livestock Wagon", "capacity": 15, "boost": 0.05}, "towns": [
+      {"name": "Bugarup", "type": "City", "x": 3000, "y": 2300, "note": "Chief city of the Last Continent, where nearly everything is trying to kill you."},
+      {"name": "Woolly Docks", "type": "Harbour", "x": 2890, "y": 2400, "note": "A dusty harbour on the Last Continent where the wool leaves and the spiders arrive."},
+      {"name": "Great Sheep Station", "type": "Farm", "x": 3210, "y": 2250, "note": "A sheep station the size of a small country, where the sheep outnumber the people and seem to know it."},
+      {"name": "Wollies Mine", "type": "Iron Mine", "x": 3110, "y": 2420, "note": "A red-earth iron mine where everything underground is friendlier than anything above it."},
+      {"name": "Woolamaloo", "type": "City", "x": 3140, "y": 2330, "note": "A sprawling harbour city on the Last Continent, where the sun is fierce, the beer is cold, and the locals are hospitable to anything that won't eat them. Its university employs only philosophers named Bruce, and its rulebook has a Rule Six that insists there isn't one."},
+      {"name": "Outback Wagon Works", "type": "Carriage Works", "x": 3050, "y": 2370, "note": "Built to survive anything. Mostly the customers."}
+    ]}
+  ]
+}

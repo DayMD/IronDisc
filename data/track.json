@@ -1,0 +1,61 @@
+{
+ "_readme": "Track building. A new line costs cash for the land (per km, dearer in richer countries, plus a survey fee; across a border add a percentage and a treaty fee) and a bill of cargo to deliver at either end: the track bed per km, a bridge every so many km, tunnels where the ground is hilly (by each end's climate, see 'terrain'), and sidings and signals at both ends. The same two towns always get the same bridges and tunnels. Building takes a while once the materials are in. A line must save at least min_saving of the current route, and be between min_km and max_km long. 'bed_per_km', 'bridge', 'tunnel' and 'sidings' name cargo from the world file; cargo the world doesn't have is skipped.",
+ "min_km": 30,
+ "max_km": 700,
+ "min_saving": 0.12,
+ "max_projects": 3,
+ "reserve": 500,
+ "land_per_km": 160,
+ "survey": 2000,
+ "border_pct": 0.25,
+ "treaty": 4000,
+ "bed_per_km": {
+  "Steel": 1.6,
+  "Planks": 2.4,
+  "Stone": 1.2
+ },
+ "bridge": {
+  "every_km": 90,
+  "bill": {
+   "Steel": 30,
+   "Cement": 25,
+   "Timber": 40,
+   "Tools": 5
+  }
+ },
+ "tunnel": {
+  "every_km": 110,
+  "bill": {
+   "Cement": 50,
+   "Stone": 60,
+   "Timber": 40,
+   "Steel": 20,
+   "Tools": 10
+  }
+ },
+ "sidings": {
+  "bill": {
+   "Planks": 24,
+   "Steel": 16,
+   "Tools": 8
+  }
+ },
+ "terrain": {
+  "mountain": 1.0,
+  "cold": 0.5,
+  "default": 0.15
+ },
+ "build_s_per_km": 20,
+ "build_s_per_work": 900,
+ "build_s_sidings": 600,
+ "opened": [
+  "The first train over the new line gets a round of applause from a surveyor and a goat.",
+  "A ribbon is cut, narrowly, and the first train goes through before anyone has finished the speech.",
+  "The navvies lean on their shovels and watch the first train go by. It is, they agree, a good line.",
+  "Somebody has already put up a sign. It is, so far, correct.",
+  "A very small brass band plays a very small tune, and the first train through gets a sausage roll.",
+  "The old route is quiet now; the new one is already busier, and a little smug.",
+  "A tape is cut, a bottle is bounced off a buffer, and a stoker's cap is blown into the next county.",
+  "Surveyors in the distance are seen shaking hands with a goat, which seems to have been the deciding factor."
+ ]
+}

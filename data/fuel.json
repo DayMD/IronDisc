@@ -1,0 +1,153 @@
+{
+ "_readme": "Fuel. Steam locomotives burn coal, the rest diesel. 'tank' is the units it holds and 'burn' the units per km at an average load (empty uses 0.75x, full 1.25x, rough weather and a worn engine use more); models not listed here get a tank and burn worked out from their size. 'fuels' give the price per unit (dearer in richer countries). A train tops up by itself when its tank won't do for the next stretch (switch off with 'autofuel off'): it stops a while, and never leaves you stranded - the stationmaster lends a ration when you can't pay, and a train that runs short just crawls the rest of the stretch. On electrified track no fuel is burnt; electrify the whole network ('track electrify') and fuel disappears for good. Wording: 'low_level' is the fraction of the tank at which you're warned. {you} {units} {cost} {station} {to} {km} {a} {b}. 'gauge_flavour' and 'electric_rail' use {train} (they are mixed into the ordinary flavour). 'wires' lines show now and then on an electrified line.",
+ "reserve": 0.15,
+ "dwell_base": 90,
+ "dwell_per_unit": 0.6,
+ "dry_speed": 0.3,
+ "low": [
+  "The gauge of {you} is a good deal nearer the bottom than anyone has said out loud.",
+  "Fuel is low on {you}; the fireman has started looking meaningfully at the furniture.",
+  "The needle on {you} has stopped pretending, and sits firmly in the red.",
+  "{you} is running low on fuel, and the crew are running low on jokes about it."
+ ],
+ "load": [
+  0.75,
+  0.5
+ ],
+ "engine_wear": 0.3,
+ "wealth_exp": 0.5,
+ "fuels": {
+  "coal": {
+   "name": "coal",
+   "price": 1.1
+  },
+  "diesel": {
+   "name": "diesel",
+   "price": 2.4
+  }
+ },
+ "models": {
+  "Narrow Gauge Pug": {
+   "fuel": "coal",
+   "tank": 90,
+   "burn": 0.3
+  },
+  "Steam Shunter": {
+   "fuel": "coal",
+   "tank": 140,
+   "burn": 0.4
+  },
+  "Iron Girder": {
+   "fuel": "coal",
+   "tank": 260,
+   "burn": 0.65
+  },
+  "Commuter Tank": {
+   "fuel": "coal",
+   "tank": 220,
+   "burn": 0.7
+  },
+  "Mixed Traffic Loco": {
+   "fuel": "coal",
+   "tank": 340,
+   "burn": 0.8
+  },
+  "Heavy Haulage Mogul": {
+   "fuel": "coal",
+   "tank": 600,
+   "burn": 1.8
+  },
+  "Diesel Freighter": {
+   "fuel": "diesel",
+   "tank": 500,
+   "burn": 1.0
+  },
+  "Clacks Express": {
+   "fuel": "coal",
+   "tank": 520,
+   "burn": 1.1
+  },
+  "Ankh-Morpork Flyer": {
+   "fuel": "diesel",
+   "tank": 450,
+   "burn": 1.1
+  },
+  "Electric Express": {
+   "fuel": "diesel",
+   "tank": 900,
+   "burn": 1.5
+  },
+  "Thaumic Locomotive": {
+   "fuel": "diesel",
+   "tank": 1100,
+   "burn": 1.8
+  },
+  "Grand Trunk Express": {
+   "fuel": "diesel",
+   "tank": 1400,
+   "burn": 2.2
+  },
+  "Maglev Hauler": {
+   "fuel": "diesel",
+   "tank": 2000,
+   "burn": 3.2
+  }
+ },
+ "refuel": {
+  "coal": [
+   "{you} takes on {units} units of coal at {station} (${cost}). The coaling gang argue about whose shovel it was.",
+   "Coal rattles into the tender of {you}: {units} units, ${cost}. A small boy is allowed to pull the lever, once.",
+   "The fireman watches {units} units of coal go into {you} with the care of a man arranging flowers (${cost}).",
+   "{you} coals at {station}: {units} units for ${cost}. The dust settles on everything, including the stationmaster.",
+   "A chute at {station} clanks and delivers {units} units of coal to {you} for ${cost}. Somebody checks it for goats. None found.",
+   "The coal for {you} at {station} is weighed three times, and each scale disagrees politely. {units} units, ${cost}."
+  ],
+  "diesel": [
+   "{you} drinks {units} units of diesel at {station}: ${cost}. The pump attendant is plainly in love with his pump.",
+   "Diesel gurgles into {you} at {station}, {units} units for ${cost}; the whole platform smells of money and cabbage.",
+   "The fuel man at {station} tops up {you} ({units} units, ${cost}) and hands over a receipt in three colours.",
+   "{units} units of diesel at {station} for ${cost}. A pigeon sits on the nozzle throughout, for reasons of its own.",
+   "{you} is filled at {station} ({units} units, ${cost}). The attendant sniffs the tank, nods like a sommelier, and says it will do.",
+   "The pump at {station} coughs, thinks, and delivers {units} units of diesel to {you} for ${cost}."
+  ]
+ },
+ "ration": [
+  "{station}'s stationmaster looks at the tank of {you}, sighs, and rolls out a barrel on the slate. Settle up when you can; nobody expects it.",
+  "You can't pay, and the fuel man at {station} knows it. He tips a ration into {you} anyway and mutters about the will of the Patrician.",
+  "A fuel ration appears at {station} for {you}, with no bill. Someone seems to have heard about Gripley's ledger of favours.",
+  "The pump at {station} sticks, then relents and delivers just enough for {you} to reach the next station. It claims not to know why."
+ ],
+ "limp": [
+  "The tank of {you} won't last the whole way to {to}: the crew will crawl the last {km} km, burning anything that burns, including a spare chair.",
+  "{you} hasn't the fuel to run all the way to {to}; the last {km} km will be done slowly, on hope and the fireman's sandwiches.",
+  "Not enough fuel for the stretch to {to}: for the last {km} km {you} will go at the pace of a funeral and a thoughtful goat."
+ ],
+ "electric_line": [
+  "The overhead wires over {a} and {b} hum faintly. A passing sparrow takes the hint.",
+  "Wires, masts and a substation: {a} - {b} is electric, and the crews have been told, repeatedly, not to touch anything.",
+  "A gnome in a rubber hat tests the wires on {a} - {b}, steps back, and gives a thumbs-up with a very singed thumb."
+ ],
+ "electric_all": [
+  "THE GREAT ELECTRIFICATION is complete: every line on your network runs under wire. The coal heaps are being sold as hills, and the pump attendants have formed a support group.",
+  "Every line is now electric. The last coal wagon in your fleet is handed to a museum, which doesn't know where to put it, and the fireman cries into his cap."
+ ],
+ "electric_rail": [
+  "A railway enthusiast is seen weeping quietly at the sight of the last coaling stage, now a flower bed.",
+  "The fuel gauge on {train} has nothing to say any more, and doesn't."
+ ],
+ "gauge_flavour": [
+  "The engineer taps the gauge on {train} and nods slowly, as if it had said something.",
+  "The fireman checks the tank of {train} with a dipstick and a worried expression, then shrugs.",
+  "The driver of {train} peers at the clock and tells you how long, in the tone of a man who has said it before.",
+  "'About twenty minutes,' says the driver of {train}, which in his experience covers a lot of ground."
+ ],
+ "low_level": 0.2,
+ "wires": [
+  "Overhead wires hum above {train}, a thin steady note like a very large bee being very patient.",
+  "A line of masts marches along beside {train}, each one the same, each one slightly disapproving of the next.",
+  "Sparks pop on the wire above {train}, and the driver pretends not to flinch.",
+  "A crow sits on the overhead wire above {train} and looks pleased with itself. Nothing happens to the crow. Everyone is baffled.",
+  "There is no smoke from {train} here, and the countryside looks oddly clean, as though somebody had finally dusted it.",
+  "The pantograph of {train} whispers along the wire, and the hush is so unfamiliar that the fireman keeps looking round for the trouble."
+ ]
+}

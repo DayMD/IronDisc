@@ -1,0 +1,385 @@
+{
+ "_readme": "Contracts. 'reasons' are what an ordinary town says: {town} {n} {cargo}; 'by_cargo' lines are used first for that cargo. 'patrons' are the rare well-known customers (the lucrative contracts): each has a country and towns that must exist in the world file (otherwise a nameless wealthy merchant steps in), the cargo they care about, a line when they ask ('lines') and when you deliver ('done'). {patron} is their name. Standing with a country rises with completed contracts: tier_at holds the points for each tier name.",
+ "tiers": [
+  "Stranger",
+  "Known",
+  "Trusted",
+  "Valued",
+  "Honoured"
+ ],
+ "tier_at": [
+  0,
+  3,
+  8,
+  15,
+  30
+ ],
+ "reasons": [
+  "{town} is short of {cargo} and has been for a while.",
+  "A market day is coming and {town} wants {n} {cargo} on the stalls.",
+  "The council of {town} has voted for {cargo}, narrowly, after a long argument.",
+  "{town} has run out of {cargo} sooner than it said it would.",
+  "A merchant in {town} promised {cargo} to somebody important and then forgot.",
+  "{town} would like {cargo}, and would like it on time, for once.",
+  "The guildhall in {town} needs {cargo} for something it won't discuss.",
+  "A wedding in {town} has gone rather bigger than planned and needs {cargo}.",
+  "{town} has promised {n} {cargo} to somebody who was told it would be there by now.",
+  "A new factory in {town} is hungry for {cargo}, and apparently very loud about it.",
+  "The guild of {town} has run out of {cargo} and is blaming the weather, the Guild, and each other.",
+  "A mysterious benefactor in {town} has ordered {n} {cargo}, paid in advance, and left no address.",
+  "{town} wants {cargo} and has put it in writing, with a drawing."
+ ],
+ "by_cargo": {
+  "Beer": [
+   "A festival in {town} is going better than expected, and the barrels are going faster.",
+   "{town} has had a long week and would like {n} {cargo} by the end of it.",
+   "The cellars of {town} are dry, and the town is being very brave about it."
+  ],
+  "Coal": [
+   "A cold snap has {town} burning everything that will burn, and wanting {cargo} instead.",
+   "The furnaces of {town} are down to the last shovel.",
+   "The engines of {town} are burning coal as if it were free, and then looking astonished at the bill."
+  ],
+  "Grain": [
+   "A poor harvest has left {town} short of {cargo}.",
+   "The mill at {town} stands idle for want of {cargo}."
+  ],
+  "Pigs": [
+   "{town} has a feast coming and no pigs to speak of."
+  ],
+  "Livestock": [
+   "{town} has a market on Saturday and not enough animals to sell at it."
+  ],
+  "Planks": [
+   "A bridge near {town} needs mending and {cargo} is wanted for it.",
+   "{town} is building something. Nobody can agree what."
+  ],
+  "Steel": [
+   "A new works at {town} is waiting on its {cargo}.",
+   "The railway engineers in {town} want {n} {cargo} for something they are calling 'a small adjustment'."
+  ],
+  "Cement": [
+   "{town} is putting up a wall, and then, probably, another."
+  ],
+  "Sausages": [
+   "{town} has a hungry week ahead and wants {n} {cargo}."
+  ],
+  "Fuel": [
+   "{town}'s lamps are guttering and the council is quietly panicking.",
+   "A very tall man in {town} says the lamps must never go out, and that someone must see to it."
+  ],
+  "Clothing": [
+   "{town} has a ball coming and nothing to wear to it."
+  ],
+  "Spice": [
+   "The cooks of {town} are threatening to leave unless the {cargo} arrives."
+  ]
+ },
+ "done": [
+  "{town} counts it twice, finds it right, and pays.",
+  "The people of {town} look relieved and rather pleased.",
+  "A clerk at {town} stamps the order and the pay appears, which is more than usual.",
+  "{town} counts the load, looks surprised that it is all there, and pays at once, in a tone of faint suspicion.",
+  "A clerk at {town} stamps the receipt so hard the table jumps, and pays in full.",
+  "A small band plays on the platform at {town} when the {cargo} arrives. It is not much of a band, but it is trying."
+ ],
+ "fail": [
+  "{town} has given up waiting for the {cargo} and found someone else.",
+  "The {cargo} for {town} is late, and {town} has noticed.",
+  "{town} gave up on you and the {cargo} and doesn't mean to ask again soon.",
+  "{town} has found a different supplier, who is not as nice but is there on time.",
+  "The {cargo} for {town} came too late, and the order was filled with something that was not {cargo} but was, at least, there.",
+  "{town} sends a stiff letter, in the form of a very thin boy with a face like a closed door."
+ ],
+ "generic_big": [
+  "A rich merchant has put out a call for {n} {cargo} in {town} and is not asking the price.",
+  "Someone who doesn't give a name wants {n} {cargo} in {town}, at a price that makes the offer look like a mistake.",
+  "A man in a very good coat has put out a call in {town} for {n} {cargo}, and is paying like someone who doesn't want to be asked why.",
+  "An anonymous benefactor in {town} wants {n} {cargo} at once and is willing to spend like the future depended on it."
+ ],
+ "patrons": [
+  {
+   "name": "Lord Vetinari",
+   "country": "Ankh-Morpork",
+   "towns": [
+    "Ankh-Morpork"
+   ],
+   "cargo": [
+    "Steel",
+    "Tools",
+    "Goods",
+    "Coal",
+    "Grain",
+    "Glass"
+   ],
+   "lines": [
+    "The Patrician has a small matter that needs {n} {cargo}, and a short list of people who can supply it. You are, apparently, on it.",
+    "Lord Vetinari would like {n} {cargo} in {town}. It has been put to you as a request.",
+    "Lord Vetinari has noticed, with some interest, that {town} appears to be short of {cargo}. He wishes you to notice too."
+   ],
+   "done": [
+    "Lord Vetinari accepts delivery with a very slight smile, which is worrying.",
+    "A clerk of the Patrician's pays in full and says the city is obliged. He says it quite carefully.",
+    "A note arrives with the money, in a very precise hand. It says only 'Thank you.' It is unnerving how pleased you are."
+   ]
+  },
+  {
+   "name": "Commander Vimes",
+   "country": "Ankh-Morpork",
+   "towns": [
+    "The Shades"
+   ],
+   "cargo": [
+    "Steel",
+    "Fuel",
+    "Food",
+    "Tools",
+    "Timber"
+   ],
+   "lines": [
+    "Sam Vimes needs {n} {cargo} at {town} for the Watch. He has filled in the form himself, which is a first.",
+    "The Watch is short of {cargo} and Commander Vimes is short of patience.",
+    "Sam Vimes has {n} {cargo} on a list, and the list is getting longer, and he would like it to stop."
+   ],
+   "done": [
+    "Vimes signs for it, grunts, and pays in cash. The cash is slightly warm from his pocket.",
+    "The Watch is grateful, in the way it has, which mostly looks like a nod.",
+    "Vimes counts it out himself, grunts, and says that's one thing that has gone right today."
+   ]
+  },
+  {
+   "name": "Moist von Lipwig",
+   "country": "Ankh-Morpork",
+   "towns": [
+    "Ankh-Morpork"
+   ],
+   "cargo": [
+    "Goods",
+    "Clothing",
+    "Electronics",
+    "Fabric",
+    "Wire"
+   ],
+   "lines": [
+    "Mr Lipwig would like {n} {cargo} delivered in {town}, and wishes you to know that it is a matter of confidence.",
+    "Moist von Lipwig has a scheme that needs {n} {cargo}, and he is very good at schemes.",
+    "Moist von Lipwig would like {n} {cargo} in {town}, and has already told several people you are bringing it."
+   ],
+   "done": [
+    "Moist von Lipwig pays out with a flourish and shakes your hand rather longer than necessary.",
+    "He counts out the money with great style and checks that you still have your watch.",
+    "Lipwig pays with a flourish and a coin from behind your ear, which is yours, as it turns out."
+   ]
+  },
+  {
+   "name": "the Archchancellor",
+   "country": "Ankh-Morpork",
+   "towns": [
+    "Unseen University"
+   ],
+   "cargo": [
+    "Beer",
+    "Food",
+    "Electronics",
+    "Glass",
+    "Sausages"
+   ],
+   "lines": [
+    "The Archchancellor requires {n} {cargo} at {town} and has sent word that the Bursar is not to be told why.",
+    "Unseen University wants {n} {cargo}, for research, and for lunch.",
+    "Unseen University has run out of {cargo}, which the Dean says is a statistical anomaly and the Bursar says is a catastrophe."
+   ],
+   "done": [
+    "A wizard pays in coin and a small, unrequested spell. Your boiler runs warmer for a day.",
+    "The Archchancellor pays handsomely and asks whether you've seen a hat.",
+    "A wizard pays you and then, with great care, tells you not to look in the cupboard."
+   ]
+  },
+  {
+   "name": "Cut-Me-Own-Throat Dibbler",
+   "country": "Ankh-Morpork",
+   "towns": [
+    "Cable Street"
+   ],
+   "cargo": [
+    "Sausages",
+    "Food",
+    "Spice",
+    "Pigs"
+   ],
+   "lines": [
+    "Mr Dibbler is looking at a once-in-a-lifetime opportunity: {n} {cargo} at {town}. He is, unusually, paying properly.",
+    "Dibbler has found a market for {n} {cargo}, and a price, and it all seems quite legal.",
+    "Cut-Me-Own-Throat Dibbler has a deal for {n} {cargo} at {town}, and for once it comes with a deposit."
+   ],
+   "done": [
+    "Dibbler pays you, then looks at the money for some time as if it had been a mistake.",
+    "Mr Dibbler pays and offers you a sausage-in-a-bun on the house. You decline.",
+    "Dibbler pays in a manner suggesting you have wounded him personally."
+   ]
+  },
+  {
+   "name": "Nanny Ogg",
+   "country": "Lancre",
+   "towns": [
+    "Lancre Town"
+   ],
+   "cargo": [
+    "Beer",
+    "Food",
+    "Sausages",
+    "Treacle"
+   ],
+   "lines": [
+    "Nanny Ogg is organising a do at {town} and needs {n} {cargo}, and hasn't said what the do is for.",
+    "Mrs Ogg wants {n} {cargo} in {town} and says there'll be a song about it.",
+    "Nanny Ogg hasn't asked for {n} {cargo} at {town}, but she has mentioned it three times to three different people."
+   ],
+   "done": [
+    "Nanny Ogg pays up, pats your arm and tells you a story you can't repeat.",
+    "She pays you in coin and promises that you have been put in a song.",
+    "Nanny Ogg pays in coin and a cheerful pinch, and tells you a story with a surprise ending (you)."
+   ]
+  },
+  {
+   "name": "Granny Weatherwax",
+   "country": "Lancre",
+   "towns": [
+    "Bad Ass"
+   ],
+   "cargo": [
+    "Coal",
+    "Timber",
+    "Planks"
+   ],
+   "lines": [
+    "Granny Weatherwax has not asked for {n} {cargo}. It would be noticed, in {town}, if it arrived.",
+    "Nobody has said Mistress Weatherwax needs {n} {cargo}. Everybody has said it quietly.",
+    "Mistress Weatherwax has not asked for {n} {cargo} in {town}, but a rain of small hints has fallen on all concerned."
+   ],
+   "done": [
+    "Granny Weatherwax takes the {cargo} without comment, pays in full and looks at you. Just looks.",
+    "The money is on the table when you get there. You didn't see anyone put it there.",
+    "The money is left on a stone a few minutes before you arrive, with a pebble to hold it down."
+   ]
+  },
+  {
+   "name": "Dick Simnel",
+   "country": "Sto Plains",
+   "towns": [
+    "Sto Rail Works"
+   ],
+   "cargo": [
+    "Steel",
+    "Coal",
+    "Tools",
+    "Fuel",
+    "Copper",
+    "Wire"
+   ],
+   "lines": [
+    "Mr Simnel needs {n} {cargo} at {town} for what he calls a modest improvement.",
+    "Dick Simnel has an idea, which has ended up needing {n} {cargo}.",
+    "Dick Simnel wants {n} {cargo} at {town} for a thing he says is 'not a bomb', in a way that suggests it was once discussed."
+   ],
+   "done": [
+    "Dick Simnel pays and is gone before you can ask what it was for.",
+    "He pays in a hurry, wiping his hands, with something big and hissing behind him.",
+    "Simnel pays and tells you about a new valve for twenty minutes. You nod along and remember nothing, but warmly."
+   ]
+  },
+  {
+   "name": "Leonard of Quirm",
+   "country": "Quirm",
+   "towns": [
+    "Leonard's Workshop"
+   ],
+   "cargo": [
+    "Glass",
+    "Wire",
+    "Copper",
+    "Tools",
+    "Steel"
+   ],
+   "lines": [
+    "Leonard needs {n} {cargo} at {town} for an invention he assures you is purely theoretical.",
+    "Leonard of Quirm wants {n} {cargo}, and a quiet word about its safe handling.",
+    "Leonard of Quirm needs {n} {cargo} in {town} and says that if the delivery is at all late it will, in the circumstances, be quite all right. It will not."
+   ],
+   "done": [
+    "Leonard pays you from a drawer and asks whether you think a train could, in principle, go upside down.",
+    "He pays gratefully, absently and, you notice, in the correct change.",
+    "Leonard thanks you most kindly and hands you a sketch of your train that is so good it hurts."
+   ]
+  },
+  {
+   "name": "Lady Sybil Ramkin",
+   "country": "Ankh-Morpork",
+   "towns": [
+    "Ankh-Morpork"
+   ],
+   "cargo": [
+    "Coal",
+    "Fuel",
+    "Fish",
+    "Food"
+   ],
+   "lines": [
+    "Lady Sybil needs {n} {cargo} for the dragons and says they eat anything, although they have opinions.",
+    "Lady Ramkin would like {n} {cargo} in {town}, and says the dragons will make a fuss otherwise.",
+    "Lady Sybil would like {n} {cargo} in {town}, please, and the dragons would like it more."
+   ],
+   "done": [
+    "Lady Sybil pays and sends her thanks, and one of the smaller dragons sends its own.",
+    "She pays handsomely and invites you to tea. You make an excuse; the dragons are at tea.",
+    "Lady Sybil gives you a cup of tea and a small singed biscuit, and the money."
+   ]
+  },
+  {
+   "name": "the Assassins' Guild",
+   "country": "Ankh-Morpork",
+   "towns": [
+    "Ankh-Morpork"
+   ],
+   "cargo": [
+    "Tools",
+    "Steel",
+    "Fabric",
+    "Clothing"
+   ],
+   "lines": [
+    "The Assassins' Guild requires {n} {cargo} at {town}, and has asked that you not wonder why.",
+    "A discreet gentleman in black wants {n} {cargo} in {town}. The pay is excellent, and the request was polite.",
+    "The Guild requires {n} {cargo} at {town}, delivered quietly, and with a tip."
+   ],
+   "done": [
+    "A gentleman in black pays and tips his hat. You feel quite cheerful until you realise that you shouldn't.",
+    "The Guild settles in full, and promptly, which is how the Guild does everything.",
+    "An envelope appears with the money, and nobody seems to have put it there."
+   ]
+  },
+  {
+   "name": "Didactylos",
+   "country": "Ephebe",
+   "towns": [
+    "Ephebe"
+   ],
+   "cargo": [
+    "Grain",
+    "Fish",
+    "Glass",
+    "Timber"
+   ],
+   "lines": [
+    "The philosopher Didactylos wants {n} {cargo} in {town}, on the grounds that it will be useful.",
+    "A school in {town} has ordered {n} {cargo} and an argument about what it is for.",
+    "The philosophers of Ephebe have ordered {n} {cargo} in {town} to settle an argument about whether it exists."
+   ],
+   "done": [
+    "Didactylos pays after a long speech on the nature of payment. The speech is free.",
+    "The philosophers pay and carefully examine the {cargo}, which is unusual.",
+    "The philosophers pay up, having concluded that it exists, which they find disappointing."
+   ]
+  }
+ ]
+}

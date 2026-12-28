@@ -1,0 +1,1131 @@
+{
+ "_readme": "Harmless flavour text - it never affects the game. One message appears every 10-20 minutes (see game/flavour.py). Parked trains: 'common' + 'by_industry', 'cameos' (roaming characters) + 'cameos_by_country' (local ones), 'strange'. Driving: 'scenery' by setting (any, urban, industrial, coast, farmland, countryside, mining, forest, desert), 'by_country' (rural scenery) and 'by_country_urban', 'travelling_cameos' + 'travelling_cameos_by_country', 'travelling_strange' ('any' and 'rural' lists). 'news_garnish' adds rumours to market news. Placeholders: {station} {train} {other} (a random other station) {cargo} {country} {model}; while travelling also {from} {to} {near} (the nearest station to the train). 'weather' has lines for each weather type (see data/weather.json); they appear when that weather is in the air where you are. 'commuters' = scenes tied to the time of day (real-world clock, the same periods as passenger demand): 'platform' lines when people are waiting at the station, 'aboard' lines when passengers are on the train, 'weekend' extras, and 'change' = one line shown when a period begins. 'seasons' (spring, summer, autumn, winter) and 'festivals' (by festival name, see data/seasons.json) have lines that appear while that season or festival is on.",
+ "common": [
+  "A crackly announcement echoes round the station. It might have been about a delay. Or lunch.",
+  "The tannoy announces the arrival of a train to somewhere. Several important words are missing.",
+  "An announcement begins 'Passengers are reminded to...' and then dissolves into static.",
+  "The station announcer reads out a list of numbers. Nobody reacts, so it must be normal.",
+  "A pigeon lands on {train}, stares at you for a while, and leaves without explaining itself.",
+  "A sparrow starts building a nest on {train}'s buffer, then loses interest.",
+  "A crow inspects {train} from a lamp post, clearly unimpressed.",
+  "Fresh graffiti on a station wall: a surprisingly good drawing of a locomotive.",
+  "Someone has spray-painted 'GARY WAS HERE' on a signal box. Nobody here knows a Gary.",
+  "Someone has chalked an arrow on the platform pointing towards {other}. Helpful, perhaps.",
+  "A stationmaster waves a flag at {train}, even though it isn't going anywhere.",
+  "A child on the platform waves at {train}. You wave back.",
+  "A dog trots along the platform as if it owns the place.",
+  "A cat naps on a pile of luggage, one eye open on {train}.",
+  "The station clock is wrong. Locals say it has been wrong for years and they've adjusted.",
+  "A man sells hot tea from a trolley. Nobody buys any. He seems fine with that.",
+  "A porter drops a suitcase. The suitcase is fine. The porter looks embarrassed.",
+  "Two railway enthusiasts note down {train}'s number and nod gravely.",
+  "The smell of frying onions drifts across the platform from somewhere unseen.",
+  "A wasp investigates {train}'s windows with great concentration.",
+  "A cleaner mops the same square metre of platform for several minutes.",
+  "A traveller asks if this is the train to {other}. You suggest asking the announcer. They look doubtful.",
+  "Someone has left a newspaper on a bench. The crossword is half finished, in pen.",
+  "A gust of wind sends a flurry of timetables skittering down the platform.",
+  "The tea room puts up a sign: 'Back in five minutes'. The sign looks very old.",
+  "A troll in a hard hat leans on a signal post so still, and for so long, that you begin to suspect he has been absorbed into the signalling system.",
+  "A dwarf and a troll share a bench in tense, perfectly polite silence. Their ancestors would be astonished. Or furious.",
+  "A dwarf in a leather apron taps {train}'s wheels with a small hammer, listens, and nods with grudging respect.",
+  "A dwarf pops up from a manhole to ask the way to {other}, and whether it is deep. You point at the ground and he seems satisfied.",
+  "A gnome the size of a teacup reads the timetable one letter at a time, and disagrees with all of it.",
+  "A gnome on the platform asks, very seriously, who is in charge of the floor. Nobody knows. He makes a note.",
+  "A gang of tiny, blue, kilted figures tumbles out of {train}'s coal bunker, blames each other loudly, and vanishes into the nearest hedge.",
+  "A troll peers at your {cargo}, thinks about it for a long minute, and concludes that it isn't a rock.",
+  "A troll sells shiny stones from a tray, insisting they are 'definitely diamonds'. They are quartz. Everyone is happy.",
+  "A golem trudges along the platform pulling a cart of crates, tirelessly, with the faint air of doing it for someone else.",
+  "An Igor in a spotless apron offers to carry your luggage and, in passing, asks whether anyone has a spare liver.",
+  "An orangutan in a library lanyard sits on a bench, reading a book the right way up with enormous dignity. 'Ook,' he says politely as you pass.",
+  "A wizard in a very battered hat sprints past {train} for no stated reason, glancing back every few steps at nothing in particular.",
+  "A Watchman strolls along the platform with a notebook, and the whole station becomes briefly and suspiciously honest.",
+  "On a distant hill a clacks tower flickers out a long message. The porter reads it, sighs, and says it's about turnips.",
+  "A very upright old woman in a pointed black hat sits on a bench and simply looks at {train}. Nobody asks her to move. The pigeons keep their distance.",
+  "A small, sooty swamp dragon sneezes on the signal lamp, which is now much brighter. Everyone steps back and sensibly stays there.",
+  "A student wizard asks, very quietly, whether this train goes anywhere near a very large library. You decide not to ask which.",
+  "Two dwarfs argue cheerfully about whether the platform is deep enough. They would like it to be deeper.",
+  "A troll stares at a single pebble on the platform for an hour. It is, apparently, the best part of his week.",
+  "The driver of {train} holds up three fingers and says 'twenty minutes'. Nobody has ever found out what the three fingers meant.",
+  "Somebody has chalked a rough guess on the board for {train}. Somebody else has rubbed it out and written a rougher one.",
+  "A lamp-lighter, a clacks boy and a very tired porter all give you different times for {train}. The porter is historically the least wrong.",
+  "A wind-up clock on the platform ticks a little faster whenever {train} is near, and nobody has worked out if it is nervous or excited.",
+  "Someone is selling 'genuine coal-dust' in small paper bags to people who have never seen coal. Business is brisk.",
+  "A boy asks the fireman of {train} whether the engine ever gets thirsty. The fireman thinks it over and says yes, but only on Tuesdays.",
+  "A gnome in a hard hat is measuring the platform with a piece of string and muttering about 'clearances'. Nobody asks.",
+  "The fuel man at the end of the platform has put up a sign: 'We Have Fuel.' Underneath, in smaller letters: 'Please Stop Asking If We Have More.'"
+ ],
+ "by_industry": {
+  "Farm": [
+   "A farmer on a tractor lifts one hand from the wheel to wave at {train}.",
+   "Cows line up along the fence to watch {train}, as if it were the evening news.",
+   "A scarecrow near the station looks different from last time. Possibly closer.",
+   "A tiny blue figure in a kilt is, you swear, standing on a cow's back shouting at the sky. The cow seems used to it.",
+   "A scarecrow tips its hat to {train}, which is odd, as scarecrows seldom do.",
+   "The farm dog follows the line for a quarter-mile, barking at {train} in a tone of deep personal disappointment."
+  ],
+  "Harbour": [
+   "A seagull eyes {train}'s {cargo}, decides it isn't edible, and flaps off in disgust.",
+   "A foghorn sounds across the water and is answered by a fainter, different one.",
+   "Dockers argue cheerfully about whose turn it is to make the tea.",
+   "A troll dock-hand lifts a crate with one finger while a dwarf begs him to mind the paintwork.",
+   "A gull stands guard on a bollard, waiting for {train} to drop something. It has a very long memory.",
+   "The harbour crane swings a net of {cargo} over the quay with the elegance of a drunk ballet dancer."
+  ],
+  "City": [
+   "Commuters flow around {train} on the platform, none of them looking up.",
+   "A busker plays the same eight bars with tremendous commitment.",
+   "A pigeon on the departures board seems to be reading it.",
+   "A very short, very square Watch officer in dwarf armour blows a whistle at a pigeon.",
+   "A man at a cart enthusiastically recommends his sausages-in-a-bun to all and sundry, and answers no questions about them.",
+   "Somebody in the city is selling maps to people who live there. People are buying them.",
+   "{train} slows between tall buildings, and a hundred windows show a hundred small dramas, none of which you will ever see the end of."
+  ],
+  "Town": [
+   "A brass band rehearses somewhere nearby, mostly in tune.",
+   "Someone is selling raffle tickets on the platform. The prize is, apparently, a ham.",
+   "A troll and a dwarf run a tea stall together: the troll serves, the dwarf counts the change twice.",
+   "A town crier at the station announces the arrival of {train} two minutes after the fact, with enormous confidence.",
+   "Three men in a doorway watch {train} with the air of people who could do the job better and have said so."
+  ],
+  "Market Town": [
+   "A market stallholder shouts the price of turnips at nobody in particular.",
+   "A stallholder is selling 'genuine' dwarf bread, which is a weapon in some jurisdictions.",
+   "Stallholders near the station shout the price of {cargo} at {train} as if it might haggle.",
+   "A goose escapes from a basket and walks the length of {train} on the platform, unchallenged and quite pleased."
+  ],
+  "Coal Mine": [
+   "Miners nod at {train} as the shift changes, their faces grey with dust.",
+   "A shift of dwarfs trudges past, picks over their shoulders, singing in a key that doesn't quite exist.",
+   "A dwarf mine foreman looks at {train}, looks at the coal, and mutters a figure far lower than yours.",
+   "The pit pony watches {train} take on coal with the look of one who would like a word about the pay.",
+   "The coal merchant at the pithead sells fuel to {train} by the scoop and offers a discount to anyone who says 'ooh'."
+  ],
+  "Iron Mine": [
+   "A rust-red dust drifts over the station and settles on everything, {train} included.",
+   "A dwarf in a pointed iron helmet tastes a lump of ore and gives it a rating out of ten that is alarmingly precise.",
+   "Iron ore dust coats everything the colour of old blood and cheap wine, including a very surprised sparrow.",
+   "The miners' whistle blows twice, and {train} is greeted by a roar from underground that might be a cheer."
+  ],
+  "Quarry": [
+   "A distant boom rolls over the station and the dust takes a while to settle.",
+   "A group of trolls lifts a boulder with ease, discusses where to put it for an unreasonable length of time, and puts it back where it was.",
+   "A block of stone is lowered onto a wagon beside {train}, very slowly, by a man who is plainly talking to it.",
+   "Quarry dust turns the platform pale as flour, and a baker walking through is briefly mistaken for a ghost."
+  ],
+  "Power Plant": [
+   "The great chimneys puff steadily, like a patient animal.",
+   "Somewhere inside the power plant a man shouts 'switch it off' and another shouts 'we can't', and then a cheerful voice says 'never mind'.",
+   "Cables run from the power plant in every direction, each with a small sign saying DO NOT TOUCH, because one gnome learned the hard way."
+  ],
+  "Factory": [
+   "A siren sounds and workers pour out for lunch, all talking at once.",
+   "A golem on the production line pauses, waiting for a word, and the foreman realises nobody has written one.",
+   "A whistle blows, a gate opens, and a thousand workers stream out. Five minutes later the same whistle sends the same thousand back in.",
+   "A foreman counts {cargo} twice, then once more for luck, then writes it down as 'plenty'."
+  ],
+  "Fishery": [
+   "The smell of fish at the station is, politely put, assertive.",
+   "The air is thick with the smell of fish, and the cats have come in from three counties.",
+   "A fisherman holds up a catch the size of a door and begs {train} to bear witness."
+  ],
+  "Logging Camp": [
+   "Somewhere in the trees a falling trunk sounds like a distant door slamming.",
+   "A tree comes down somewhere in the forest with a long creaking sigh. Nobody hears it but {train}.",
+   "The lumberjacks have stacked their timber so high it leans toward {train}, curious."
+  ],
+  "Oil Wells": [
+   "A nodding pump rocks slowly in the field beside the track, like a bird drinking.",
+   "A swamp dragon in a harness supervises the pumping and looks proud of it, in a smoky way.",
+   "A black fountain gushes in the distance and the crew run round it in a ring, whooping, as if it had won a prize.",
+   "The oil wells smell of money and drains. The smell reaches {train} a mile before the wells do."
+  ],
+  "Steel Mill": [
+   "Sparks fountain from the mill and fade before they reach the ground.",
+   "A dwarf smith in a leather apron inspects a girder, sighs, and quietly remakes it better.",
+   "A river of white-hot steel pours into a mould, and everyone at the mill stops to watch, as they do every time.",
+   "A steel mill apprentice carries a bar of iron across the yard like a baby, and is very cross when asked what he's got there."
+  ],
+  "Refinery": [
+   "A flame flickers from a tall stack, steady as a candle.",
+   "A very large flame on the stack is attended by a small, serious gnome with a clipboard.",
+   "Flames flicker from a tall chimney at the refinery, and nobody has ever dared ask what for.",
+   "A pipe at the refinery runs all the way round the yard and back to where it started. The foreman says that is by design."
+  ],
+  "Copper Mine": [
+   "A dwarf tests a copper nugget by biting it, then looks personally offended by the result.",
+   "The ground at the copper mine is green and orange, as if a very fussy painter had been through.",
+   "A miner holds up a lump of copper and tells {train}, in confidence, that it's the biggest he has ever seen. It isn't."
+  ],
+  "Electronics Plant": [
+   "A clacks technician climbs the tower beside the plant, tightening a shutter and whistling the same note for the third day running.",
+   "A thaumic buzz rises from the electronics plant, and the hairs on the fireman's arm stand up one by one.",
+   "A very small engineer leans out of a window to fiddle with a wire the size of a hair. Behind him something goes 'ping'."
+  ],
+  "Pig Farm": [
+   "A very large sow supervises the loading with the air of a union rep.",
+   "The smell of progress, and also pigs, hangs over the yard.",
+   "The pigs form a polite queue as {train} goes by, and several are clearly taking notes.",
+   "A single pig lies on its back in the sun, utterly at peace, and does not look up as {train} thunders past."
+  ],
+  "Sausage Works": [
+   "The sausage works hums and thumps. Nobody at the gate wants to discuss the recipe.",
+   "The sausage works exhales a warm, hopeful smell. The workers decline to say what the hope is for.",
+   "{train} passes the sausage works, and a worker waves a string of sausages at it as if it were a flag."
+  ],
+  "Treacle Mine": [
+   "A miner emerges from the shaft, glossy to the elbows, and licks the evidence off a finger.",
+   "Something thick and dark drips slowly off the headframe of the treacle mine, with an air of reluctance.",
+   "A treacle miner trudges by, leaving a long dark footprint made entirely of regret."
+  ],
+  "Brewery": [
+   "A great copper vat belches a smell that is 40% bread, 60% opportunity.",
+   "The brewery gives off a warm malty breath that makes the crew of {train} walk a little slower and think about their grandmothers.",
+   "A dray horse outside the brewery looks at {train} the way a man looks at a rival."
+  ],
+  "Spice Plantation": [
+   "A pepper breeze sweeps over the station and half the platform sneezes in unison.",
+   "The wind from the plantation carries pepper, cardamom and something that makes the fireman sneeze for a minute and a half.",
+   "A spice trader holds out a small cloth bag to {train} and swears on his mother that it is cinnamon. His mother is next to him and looks doubtful."
+  ]
+ },
+ "strange": [
+  "For a moment every clock at the station shows a different time. Then they agree again, and nobody mentions it.",
+  "A man in a long coat steps onto the platform, hands you a sealed envelope addressed to 'The Other {train}', and leaves without a word.",
+  "The announcer calmly announces that tomorrow has been postponed until further notice.",
+  "A goat stands on the roof of {train}. Nobody saw it climb up. It leaves with great dignity.",
+  "A lone trumpet plays somewhere in the station. When you look, there is no trumpet and no player.",
+  "An elderly woman insists she arrived on this exact train in 1952, and that it hasn't changed a bit.",
+  "Every pigeon at the station turns to face {train} at the same moment, then goes back to pecking.",
+  "The signal turns a colour you don't recognise for about three seconds.",
+  "Fog rolls through the station carrying faint singing. It clears before you can make out the song.",
+  "Someone has painted a door on the wall. It is slightly ajar.",
+  "A stationmaster you've never seen salutes {train} and hands you a receipt for 'one (1) mild feeling of unease'.",
+  "The graffiti by the ticket office now reads, in your own handwriting: 'don't go to {other}'. You haven't written that.",
+  "A cow wearing a conductor's cap inspects your papers, finds them in order, and wanders off.",
+  "The rails hum a low note for a moment, as if something very large had just turned over underneath.",
+  "A suitcase left on the platform contains a single perfectly ripe pear and a note saying 'thank you'.",
+  "The tannoy gives a weather forecast for a place that isn't on any map. It sounds lovely there.",
+  "A flock of paper aeroplanes circles the station and lands in the exact shape of {train}.",
+  "A clock tower somewhere strikes thirteen. Everyone looks up; nobody says anything.",
+  "You could swear the {cargo} aboard {train} rearranged itself while you weren't looking.",
+  "A very tall, very thin figure in a black robe stands at the end of the platform and speaks to a pigeon in what can only be described as CAPITAL LETTERS. The pigeon nods solemnly and flies off.",
+  "A suitcase on a great many small legs trots along the platform, ignores everyone, and boards {train}. It is gone when you look again.",
+  "The air above the platform briefly turns the colour of octarine, a deep and impossible purple. A passing wizard mutters 'ah' and begins to run.",
+  "An orangutan hands you a library book, overdue by a year, borrowed from a library you have never visited. 'Ook,' he says gravely.",
+  "For one long second a pigeon's feather hangs motionless in the air. A tidy monk in grey, carrying a broom, sweeps beneath it, tuts, and the world carries on.",
+  "A tiny gnome appears on {train}'s window ledge, informs you that the world is flat and rests on four elephants on a turtle, and asks for directions to {other}.",
+  "Every troll on the platform stops what they are doing and turns to face the same direction for exactly one minute. Then they resume, and none of them will explain.",
+  "Somewhere deep underground a dwarf chorus begins to sing. The rails carry it up through the soles of your boots.",
+  "The coal heaps by the line rearrange themselves into the rough shape of a locomotive, think better of it, and slump.",
+  "A diesel pump nods to {train} as it passes. You are quite sure pumps don't have necks.",
+  "For one minute every signal on the line shows blue. Nobody has ever installed a blue light. They all go back to normal without comment.",
+  "A clockwork cat sits on the buffers, tick-tocking quietly, until {train} moves off; then it winds itself up and follows, very slowly, for a mile.",
+  "The fireman of {train} counts the coal in the tender. The tender counts the fireman. They agree on a number, and it is not the same number.",
+  "A long thin shadow stands by the line keeping time with a pocket watch. It looks at {train}, then the watch, then shakes its head very slightly."
+ ],
+ "by_country": {
+  "Albion": [
+   "A cricket match on a village green pauses to watch {train}, then resumes with a polite round of applause.",
+   "Hedgerows heavy with blackberries slide past, and a church spire near {near} keeps a rook for company.",
+   "A thatched pub near {near} has a sign out for the 'best pie in the county'. Nobody can say which county.",
+   "A field of enormous, contented cows turns its collective head as {train} goes by.",
+   "Someone near {near} is explaining to a stranger exactly how the railway should be run. The stranger has no way out.",
+   "A pie stall near {near} has a queue so well behaved that you wonder what it is hiding."
+  ],
+  "Norvik": [
+   "Snow-heavy pines crowd the line near {near}, each wearing a white hat.",
+   "Far off across a grey fjord, a waterfall hangs like a long white thread.",
+   "A moose looks up from a bog, decides {train} isn't worth the effort, and goes back to its lunch.",
+   "Green light ripples across the northern sky for a moment, then thinks better of it.",
+   "In Norvik even the snowdrifts are polite and arrange themselves in straight lines beside the track near {near}.",
+   "A fisherman on the shore near {near} nods at {train} and mutters something that is either a greeting or a weather forecast."
+  ],
+  "Solara": [
+   "Rows of olive trees tilt past in the heat, silver and tired.",
+   "A white-washed village clings to a hillside above the line near {near}, hung with red geraniums.",
+   "A mule with a very serious expression blocks a crossing, and wins.",
+   "Cicadas are so loud you can hear them through the carriage walls.",
+   "The sun stays out an hour too long near {near}, and everyone looks at it as though it has forgotten something.",
+   "A farmer near {near} salutes {train} with a straw hat and a long, well-practised yawn."
+  ],
+  "Sto Plains": [
+   "Fat, contented fields stretch to the horizon near {near}, with a pig leaning on every fence.",
+   "A lone windmill by the line grinds away, entirely out of the wind's reach.",
+   "Fields near {near} stretch flat to the horizon in every direction, and {train} seems the only thing in the world with a purpose.",
+   "A farmer's wife outside {near} hangs out washing, and the wash gives {train} a cheer in the wind."
+  ],
+  "Quirm": [
+   "An artist at an easel by the line paints {train} with great seriousness and, you suspect, several extra wheels.",
+   "A painter near {near} sets up an easel to capture {train} and is very annoyed when it leaves before the blue is done.",
+   "A man near {near} claims to have seen {train} before, in a dream, but only after some quite ordinary cheese."
+  ],
+  "Lancre": [
+   "A mountain goat on a cliff edge watches {train} go by with a look suggesting you could do better.",
+   "A neat cottage with a neater garden sits by the line, and an old woman in black outside it watches the train without blinking.",
+   "A witch on the hill above {near} raises one eyebrow at {train}. Several sheep find reasons to be elsewhere.",
+   "A mountain goat on a ledge near {near} looks down at {train} and clearly decides it can wait."
+  ],
+  "Uberwald": [
+   "Pines, mist, and a castle on a crag with exactly one lit window. You decide it's a coincidence.",
+   "Bats leave a ruined tower near {near} in a long grey ribbon, all going the same way.",
+   "Something in the dark pines near {near} howls, and the crew of {train} suddenly find the firebox very interesting.",
+   "A villager near {near} hangs garlic on the trackside fence. It seems to be working, for the villager at least."
+  ],
+  "Borogravia": [
+   "A roadside shrine carries a very long list of forbidden things. Someone has added another in chalk.",
+   "A bored sentry on a hilltop salutes {train}, not entirely sure which side you're on.",
+   "A soldier near {near} stands to attention beside the line, and keeps on standing to attention long after {train} has gone.",
+   "The signs near {near} are all printed in the same stern typeface, and one of them says SMILE."
+  ],
+  "The Hub": [
+   "Cori Celesti climbs out of sight above the clouds, its top wrapped in something that might be weather and might be gods.",
+   "A thin rain of what is almost certainly divine confetti drifts across the line.",
+   "The mountain above {near} wears a hat of cloud, and {train} runs along its skirts like a mouse past a sleeping cat.",
+   "Someone has painted a prayer on the bridge near {near}, and underneath it a cheerful footnote."
+  ],
+  "Genua": [
+   "Moss hangs from every tree near {near}, and somewhere a drum is beating a slow, patient rhythm.",
+   "A riverboat captain with a wonderful hat waves at {train} from a swamp.",
+   "Drums beat softly somewhere near {near}, and {train} seems to keep time with them without being asked.",
+   "A street vendor near {near} hands a bright paper charm up to the window of {train}. It smells of rum and rain."
+  ],
+  "Ephebe": [
+   "A bearded man on a hillside is lecturing a goat. The goat appears to be winning.",
+   "White temples shine among the olive groves near {near}, each one slightly lopsided.",
+   "A philosopher near {near} stands by the track to ask whether {train} exists at all, and gets his answer in a cloud of steam.",
+   "Olive trees near {near} stand in long grey rows like old men listening to a very long speech."
+  ],
+  "Omnia": [
+   "A tortoise crosses the line near {near} at the pace of a very patient god.",
+   "A lone preacher stands in the sand shouting at a horizon that isn't listening.",
+   "A preacher near {near} blesses {train} for roughly four minutes and then moves on to the telegraph pole.",
+   "A procession near {near} files across a crossing in perfect silence, and the crew of {train} wait for it like gentlemen."
+  ],
+  "Djelibeybi": [
+   "A pyramid rises from the haze, and another behind it, and a third beyond. There seems to be a competition.",
+   "Camels at a water hole near {near} stare at {train} with deep, aristocratic contempt.",
+   "The pyramids near {near} throw very long shadows over {train}, and a shiver runs through the crew.",
+   "A camel near {near} regards {train} with the aloof contempt of an animal that has outlived a dozen dynasties."
+  ],
+  "Klatch": [
+   "A caravan of camels crosses the line in the heat haze; the lead camel regards you with weary understanding.",
+   "A merchant near {near} waves a carpet at {train}. It waves back, a little.",
+   "The sun beats on the sand near {near}, and {train} trails a thin ribbon of steam through the shimmer."
+  ],
+  "Howondaland": [
+   "Elephants the colour of old dust stroll beside the line near {near}, ignoring {train} completely.",
+   "Drums answer one another across the savannah faster than {train} can run.",
+   "Rain-damp earth and the smell of green things drift in through the windows near {near}, and the crew sit a little straighter.",
+   "A line of schoolchildren near {near} runs alongside {train} shouting that it is the best train in the world. They are right."
+  ],
+  "Agatean Empire": [
+   "A pagoda perches on a hill, each roof corner hung with a small bell. The wind plays all of them.",
+   "Rice terraces climb a hillside near {near} like a green staircase for something very large.",
+   "Lanterns hang along the track near {near}, red and gold, and {train} passes through them like a very large dragon.",
+   "A very polite man near {near} bows to {train}, and then, unseen, to the signal box."
+  ],
+  "Fourecks": [
+   "Something the size of a cart hops away from the line, unhurried, as if it owned the place.",
+   "The plain near {near} is so dry that even the shade is thirsty.",
+   "A faded sign by the line reads: 'RAIN: A MYTH. DON'T FALL FOR IT.'",
+   "A kangaroo-ish creature near {near} bounds alongside {train} for a quarter-mile and then loses interest in a very obvious way.",
+   "The outback around {near} is so flat and empty that {train} seems to be moving on the spot, going nowhere very fast."
+  ]
+ },
+ "travelling_strange": {
+  "any": [
+   "A second train, identical to {train}, runs on the next track for a minute, matching your speed exactly. Then it takes a branch line you don't remember.",
+   "The landscape outside briefly stops moving while {train} keeps going. Then it catches up with an embarrassed lurch.",
+   "The sun appears to set twice in the space of ten minutes. Nobody remarks on it.",
+   "The rails ahead gleam like wet silk for a few seconds, then are ordinary rails again, as if nothing had occurred.",
+   "A kilometre of fog flows backwards past the train, going the other way, a good deal faster.",
+   "{train} passes a station that isn't on any timetable, perfectly lit and empty, its clock showing a time that hasn't happened yet.",
+   "A suitcase on a great many small legs runs alongside {train} for a quarter of a mile, then overtakes without so much as a glance.",
+   "{train} runs for a mile beside a long white stripe of road that has no beginning and no end. Then it stops, and so does the stripe.",
+   "The telegraph poles beside the track lean towards {to} as if listening for something. {train} passes them, and they straighten with a pop.",
+   "A line of washing flaps beside the track near {near}. It contains a surprising number of shirts the same size as the driver of {train}."
+  ],
+  "rural": [
+   "A level crossing barrier is down and a long, dignified procession of penguins crosses. There are no other signs of penguins in the area.",
+   "In a field stands a single enormous door, open on nothing. A small sign beside it reads 'back soon'.",
+   "A hill near {near} is, for just a moment, quite clearly a sleeping giant. By the time you look again it's only a hill.",
+   "Every telegraph pole beside the line has a crow on it. As {train} passes, each crow turns its head to follow you, one after another, down the line.",
+   "A lone figure in a field is writing something in the grass with a very long stick. It looks like a message to {to}.",
+   "A milestone gives the distance to a place called 'Elsewhere'. The next one says 'Almost'.",
+   "A tall, thin figure in a black robe stands on a hilltop, scythe over one shoulder, and raises one bony hand to {train} as it passes. He doesn't seem to be here for anyone aboard. Probably.",
+   "At the very edge of the horizon, the world appears for a moment to have a rim. Then {train} rounds a bend and it's just land again.",
+   "A troll sits calmly in the middle of a field, being weathered, and has apparently been doing so for about a century.",
+   "A flock of birds flies in a perfect V alongside {train}, then lands and pretends it was a coincidence.",
+   "A cow at a crossing looks at {train} and at the sky, and moves, sighing, out of the way.",
+   "A scarecrow near {near} holds a hand up as {train} goes by, quite clearly asking for a lift."
+  ]
+ },
+ "cameos": [
+  "Death strolls the platform, glances at {train}, and asks in capital letters whether it goes anywhere interesting. You say {other}. He seems mildly impressed.",
+  "Rincewind, hat reading WIZZARD, hurries across the platform, checks behind him, and boards the first train that isn't yours.",
+  "Moist von Lipwig steps down in a gold suit, announces that {train} would be improved by a better logo, and has sold three people a share in something before you blink.",
+  "Dick Simnel, a very greasy engineer, inspects {train}'s boiler with the tenderness of a man meeting a nervous horse, then goes away delighted.",
+  "Lu-Tze, a very small and very busy monk, sweeps past with a broom and the air of being somewhere more important, also here.",
+  "The Luggage follows a nervous tourist at a respectful distance of one foot. It looks at {train}, then at the tourist, and he sits down.",
+  "The Librarian swings from a signal gantry, looks at {train}, and says 'Ook' in a tone that makes the driver apologise to {other}.",
+  "A figure in a pointed hat steps onto the platform, studies {train}, says 'Hm', and steps off again, as if that settled something.",
+  "Lord Vetinari is glimpsed at the far end of the platform, looking at {train} with his fingertips pressed together. The platform seems slightly quieter.",
+  "Cut-Me-Own-Throat Dibbler is selling something shaped like a sausage to people leaving {train}. He swears he made it himself, some of it."
+ ],
+ "cameos_by_country": {
+  "Sto Plains": [
+   "Moist von Lipwig gets off, sells a share in the sausage works to a pig, and moves briskly on.",
+   "Dick Simnel stands by the line with a spanner and a worried look, listening to {train} the way a doctor listens to a chest.",
+   "Mort, a lanky young man who seems to be on an errand for someone tall, walks past leading a very pale horse.",
+   "Susan Sto Helit looks at {train} the way a teacher looks at a suspicious essay, then steps off the end of the platform and is gone, poker in hand.",
+   "Dick Simnel waves at {train} from a field, grease up to the elbows, and shouts a number that might be a wheel pressure or a date."
+  ],
+  "Ankh-Morpork": [
+   "Sam Vimes strides past with a notebook and the expression of a man who has just found out where the trouble went.",
+   "Drumknott, the Patrician's clerk, hurries along with a stack of files and the smile of a man who knows what's in them.",
+   "C.M.O.T. Dibbler hawks sausages-in-a-bun to a crowd that is, with some courage, still hungry.",
+   "William de Worde scribbles in a notebook on the platform: 'Man Stands Near Train'. He looks pleased with it.",
+   "Commander Vimes lights a cigar near the signal box, notices the sign, and puts it out. He watches {train} like a man who suspects it of something.",
+   "Lord Vetinari passes along the platform with a clerk, glances at the timetable, and asks three small questions that leave the stationmaster looking faint.",
+   "Sergeant Detritus, a troll of the Watch, salutes {train} with enormous seriousness, and a moment later remembers which hand.",
+   "Captain Carrot asks {train}'s driver, politely and by name, how his mother is. By the end the driver is somehow glad to have been asked.",
+   "Archchancellor Ridcully strolls past with a shotgun and a distant look. You don't ask. {train} politely lets him through.",
+   "Ponder Stibbons is on the platform with a clipboard and a worried expression, pointing at the engine and saying something about thaumic resonance. The engine seems fine. Probably.",
+   "The Librarian of Unseen University swings along the platform by one arm, carrying books and a banana. 'Ook,' he says, and somebody gives him a seat.",
+   "Reg Shoe hands out leaflets on the platform about the rights of the undead. Several people take one. A few are rather pale.",
+   "Corporal Nobbs and Sergeant Colon stand on the platform with a very long list of things they have not been doing.",
+   "Lady Sybil Vimes, in a hat the size of a small garden, walks a tiny swamp dragon on a lead past {train}. The dragon sneezes. Everyone steps back.",
+   "C.M.O.T. Dibbler is selling something hot in a bun from a tray. Nobody has ever seen him eat one.",
+   "Gaspode, a small shabby dog, trots along the platform muttering in a voice like a rusty gate. He would like it known that he didn't see anything.",
+   "The Patrician's clerk is seen on the platform, looking at {train}, then at his watch, then at {train} again. Nobody wants to be looked at like that."
+  ],
+  "Quirm": [
+   "Leonard of Quirm waves from a window, holding a half-finished flying machine and a half-finished sandwich, apologising to both.",
+   "Leonard of Quirm sits on a bench sketching {train}, then sketching the sketch, then the bench."
+  ],
+  "Lancre": [
+   "Granny Weatherwax and Nanny Ogg share a bench, one very upright and one extremely not, and neither is waiting for a train.",
+   "Magrat Garlick, Queen of Lancre, hurries past with a basket of herbs, while King Verence hurries after with the royal goat.",
+   "Agnes Nitt hums a tune that is clearly arguing with itself.",
+   "Granny Weatherwax sits on a bench, not looking at anyone. {train}, you notice, is running better. Possibly out of fear.",
+   "Nanny Ogg gets down from the next carriage with a carpet bag, a mug, a very large scarred cat called Greebo, and a song nobody should know all the verses of.",
+   "Tiffany Aching arrives with a frying pan on her belt and a small serious look, and says something polite about {train}'s axle, which is the most alarming thing she could have said.",
+   "Nanny Ogg sits on a fence rail by the line with a jug and calls out something to {train} that makes the stoker blush."
+  ],
+  "Uberwald": [
+   "Otto Chriek, a cheerful vampire iconographer, snaps {train}, evaporates in the flash as usual, and reassembles himself with a polite cough.",
+   "Angua, of the Ankh-Morpork Watch, steps out of the trees with a very slight wolfish smile and her collar adjusted.",
+   "Lady Margolotta watches the platform from a high window and sends down a polite note about the timetable.",
+   "An Igor checks {train}'s bolts, tuts, and replaces one without comment.",
+   "An assistant with a lisp hangs a lamp from a hook at an Uberwald halt and checks it twice. 'Thith way, thir,' he tells {train}, which doesn't need telling."
+  ],
+  "Borogravia": [
+   "Polly Perks, in a very convincing soldier's uniform, salutes {train} and walks on, perfectly unremarkable.",
+   "Sergeant Jackrum, vast and terrifying, inspects the platform for dust.",
+   "A sergeant with an enormous moustache salutes {train} as it passes, with great seriousness, and then looks round to see if anyone noticed."
+  ],
+  "The Hub": [
+   "Blind Io, king of the gods, rumbles over the Hub in what is probably a thunderstorm and possibly a verdict.",
+   "The Lady flickers at the edge of vision. Everyone on the platform finds a coin, then loses it.",
+   "A monk in orange robes stands beside the track, looks at {train} with great serenity, and politely steps out of its way."
+  ],
+  "Omnia": [
+   "A novice named Brutha walks by with a very small tortoise and the unnerving ability to remember everything he has ever seen.",
+   "Deacon Vorbis watches the platform, and everyone on it decides to be very good.",
+   "A deacon in a very tall hat measures {train} with a long rule, a task of obvious theological importance."
+  ],
+  "Djelibeybi": [
+   "Teppic, a young king with an assassin's soft step, stands apologising to nobody in particular.",
+   "Dios, high priest of Djelibeybi, who is nearly three thousand years old, argues with a camel about the calendar.",
+   "A priest of the Old Kingdom on a dune lifts both arms to {train}, then, slightly embarrassed, puts one of them down."
+  ],
+  "Ephebe": [
+   "Didactylos lectures the olive grove on the nature of the universe. The grove is unconvinced.",
+   "A man in a barrel by the rails announces to {train} that nothing is true. {train} does not stop to argue."
+  ],
+  "Genua": [
+   "Mrs Gogol waves from a balcony and tells {train}'s fortune: some good, mostly muddy.",
+   "Baron Saturday, tall and top-hatted, waits on the platform smiling the way a snake would, if snakes did.",
+   "A small man in a flowing hat holds up a card and says nothing, and {train} understands anyway."
+  ],
+  "Klatch": [
+   "Rincewind passes through at speed, pursued by a camel and a long story.",
+   "Vimes, in a hat that clearly doesn't belong to him, looks about for whoever is responsible for something.",
+   "A coffee seller on a Klatchian platform pours a thimbleful for the driver of {train}, and the driver's whole afternoon changes."
+  ],
+  "Agatean Empire": [
+   "Twoflower, the Disc's first tourist, waves from a hillside in the loudest shirt in the Empire, with a very tired imp in a box on his shoulder.",
+   "Cohen and the Silver Horde cross a rice field in a slow, rheumatic line, discussing the price of liniment.",
+   "Cohen the Barbarian, oldest and most arthritic hero on the Disc, haggles at the tea stall for a hot drink while his teeth rest on the counter.",
+   "A very small, very serious clerk stands on the platform with a brush and a scroll and writes down {train}, which pleases nobody more than the clerk."
+  ],
+  "Fourecks": [
+   "Rincewind runs across a vast dry plain, hat flapping, pursued by something large and fluffy that is probably the weather.",
+   "A man with a battered hat and a very large knife nods at {train} with the weariness of one who has seen it all, mostly trouble."
+  ]
+ },
+ "travelling_cameos": {
+  "any": [
+   "Moist von Lipwig, in a gold suit, stands on a signal gantry as {train} passes, waving a pennant and shouting what may be a share price.",
+   "A locomotive called Iron Girder whistles on a parallel line in long streamers of steam and sparks, and {train} gets the impression it is being looked at critically.",
+   "A very small monk in grey sweeps the track in front of {train} with a broom, steps aside at the last second, and carries on without a glance. Lu-Tze, you suspect.",
+   "A tall figure in black is seen on a distant embankment, checking an hourglass against {train}. It gives you a small, slightly regretful nod.",
+   "Someone runs past the line pursued by a heavy wooden chest on many small legs and a number of angry people, and does not notice {train} at all."
+  ],
+  "rural": [
+   "Death, on a very pale horse called Binky, canters alongside {train} for a stretch, turns his skull towards you, and raises a skeletal hand. You wave back before you think.",
+   "Rincewind sprints through a field at a pace that says something large is chasing him, hat flapping: WIZZARD. He waves at {train} for a lift. {train} wisely doesn't stop.",
+   "Dick Simnel stands on a hillside with a stopwatch and a smile, timing {train} against something only he can see.",
+   "A very old woman in a very old hat walks down a country lane with a goat, and she is, quite clearly, the one in charge.",
+   "A shepherd with a dog and a pipe sits by a stile and looks at {train} for a very long time, as if it might yet apologise."
+  ]
+ },
+ "travelling_cameos_by_country": {
+  "Lancre": [
+   "Magrat Garlick gathers herbs on a hillside while King Verence trails after her with the royal goat's rope and a very serious look.",
+   "Agnes Nitt sings to a very surprised mountain goat on a ledge.",
+   "Granny Weatherwax stands on a hillside, perfectly still, and {train} wobbles slightly, in what is plainly respect.",
+   "Nanny Ogg flies across the sky above the line on a broomstick, singing, with a very annoyed cat hanging from the tail.",
+   "Rob Anybody, a tiny blue Nac Mac Feegle, rides on {train}'s buffer beam for a few miles shouting something about hags, then falls off, quite possibly on purpose.",
+   "A very large cat sits on a milestone on the Lancre road and watches {train} the way cats watch everything: as if it owes money."
+  ],
+  "Ankh-Morpork": [
+   "Corporal Nobbs waves from a bridge, which makes {train}'s driver check his pockets.",
+   "Captain Carrot stands on a bridge saluting {train} so properly that the sparrows stand up straighter.",
+   "Sam Vimes stands on a bridge with a notebook, watching {train} pass for what you guess is a good reason, though he would never say.",
+   "Lord Vetinari sits in a dark carriage on a parallel road and regards {train} through the window with the faint, patient look of a man who owns the line, or soon will.",
+   "Gaspode rides in the back of a cart beside a full-sized pig, watches {train} go by, and mutters something that would make you stop and think.",
+   "The Librarian swings along beside the line from tree to tree, an enormous stack of books on his shoulder, and gives {train} a thoughtful stare.",
+   "Lady Sybil Vimes drives a very large dray past the line, with a small swamp dragon asleep on the seat.",
+   "A member of the City Watch stands on a bridge and writes {train} down in a very small notebook, 'for future reference'."
+  ],
+  "Uberwald": [
+   "Angua runs beside the line as a wolf for a mile and then simply isn't there.",
+   "A coach drawn by black horses races {train} along a road through the pines, its curtains tightly drawn, its coachman tipping his hat.",
+   "A black carriage runs beside {train} on a mountain road for a few minutes, driver unseen, then turns up a track towards a castle."
+  ],
+  "Fourecks": [
+   "Rincewind runs across the red plain pursued by something very large with a pouch and a bad temper.",
+   "Out in the red dust a figure waves a hat at {train}. The driver waves back, and neither knows the other."
+  ],
+  "Omnia": [
+   "A tortoise on a rock watches {train} pass with eyes older than the desert. You get the sense you've been noted.",
+   "A pilgrim on the road toward the Citadel looks up as {train} passes and, very carefully, decides not to see it."
+  ],
+  "The Hub": [
+   "A thunderstorm over Cori Celesti rumbles in the rhythm of a very large game of dice.",
+   "A line of monks walks the mountain road in single file, and the one at the back looks up at {train} and quietly sticks out his tongue."
+  ],
+  "Agatean Empire": [
+   "Cohen the Barbarian and several very elderly heroes cross a field in a ragged line, arguing about the price of liniment.",
+   "Twoflower, in the loudest shirt on the Disc, waves enthusiastically from a hilltop with his Luggage at his heel.",
+   "A tiny soldier in lacquered armour guards a bridge and bows to {train} with great deliberation, from the waist."
+  ]
+ },
+ "news_garnish": {
+  "run": [
+   "Witnesses say C.M.O.T. Dibbler was heard announcing a 'limited offer' just before it began.",
+   "Lord Vetinari is said to have raised an eyebrow, which the markets treat as a sign.",
+   "Moist von Lipwig was spotted nearby, looking innocent in a golden suit.",
+   "Reports that a goose was involved have not been confirmed, but have not been denied either.",
+   "An unnamed gnome claims to have called it, three days ago, in a pub."
+  ],
+  "local": [
+   "Local gossip blames Nanny Ogg's recent visit.",
+   "Commander Vimes has been seen looking suspiciously at the queue.",
+   "Gaspode is said to have barked something relevant at a market stall.",
+   "The local priest calls it a sign. The local bookie calls it a certainty. They agree on nothing else.",
+   "A man on a barrel in the market square says he saw it coming; nobody has seen him on a barrel before."
+  ],
+  "strike": [
+   "Reg Shoe has been seen handing out leaflets at the gates.",
+   "A golem on the picket line is standing perfectly still, which is surprisingly effective.",
+   "The Guild of Thieves has offered to settle it and been refused on principle.",
+   "A banner reading 'FAIR PAY FOR FAIR GNOMES' hangs from a lamp-post and nobody can reach to take it down.",
+   "The strikers have formed a choir. It is terrible, and it is working."
+  ],
+  "bumper": [
+   "Dick Simnel is said to have 'had a look at the machinery'.",
+   "Ponder Stibbons suspects the thaumic field.",
+   "Nobody will say it was an Igor, but there is a lot of tidy stitching about.",
+   "A fellow in a top hat is already buying up barrels. He says he is 'just being careful'.",
+   "Even the pessimists are looking cheerful, which is making everyone nervous."
+  ],
+  "rival": [
+   "Moist von Lipwig is rumoured to have said they could do it with a better hat.",
+   "Dick Simnel is said to be impressed, in his greasy way.",
+   "Lord Vetinari has been seen studying the timetable with the faint smile of a man comparing two columns.",
+   "A rival line's chairman has been seen bowing to a photograph of Dick Simnel. Nobody knows why.",
+   "The rival company says it did this on purpose, and its engineers say nothing, loudly."
+  ],
+  "delay": [
+   "Death was seen on the line. He says he was only passing.",
+   "Rincewind was seen nearby, running, which usually explains it.",
+   "A very small monk was seen sweeping something up in a hurry.",
+   "A guard says it was a leaf on the line. The leaf says nothing; it has a lawyer.",
+   "Passengers are encouraged to see the delay as an unscheduled opportunity for contemplation."
+  ],
+  "nboom": [
+   "The Patrician is said to be quietly pleased. Nobody is sure what that means.",
+   "Moist von Lipwig is already selling a share in it.",
+   "In the pubs the mood is rising like dough.",
+   "Property prices have gone up so fast that several buildings have had to be given more room."
+  ],
+  "recession": [
+   "Lord Vetinari has asked for a report; panic is, accordingly, orderly.",
+   "Drumknott is understood to have the numbers and a very small cough.",
+   "Prices are falling, and so are most people's spirits, on a slightly shallower slope.",
+   "Bakers report that the rolls are getting smaller and the arguments bigger."
+  ],
+  "drought": [
+   "Granny Weatherwax declined to comment and went on looking at the sky.",
+   "Tiffany Aching is said to be tending the driest hills personally.",
+   "The water carriers are doing a roaring trade, and many are rumoured to be roaring in the sad, dry way.",
+   "Wells that have never run dry are running dry, and people are trying not to take it personally."
+  ],
+  "nstrike": [
+   "The Guild of Assassins has offered to mediate; both sides are being very polite.",
+   "Reg Shoe's leaflets are reported to be everywhere.",
+   "Picket lines have been drawn up, and all sides agree they are very straight lines.",
+   "Mediators from the Guild of Mediators have been called in, and have been given tea and no help."
+  ]
+ },
+ "scenery": {
+  "any": [
+   "A tunnel swallows {train} for a minute. The dark is full of the hum of wheels and something that might be an echo.",
+   "A small boy on an old stone bridge waves at {train}, hides, then waves again.",
+   "The telegraph wires beside the track rise and dip like slow music.",
+   "The line bends, and for a moment the whole length of {train} is visible ahead of you. You feel unreasonably pleased.",
+   "Two trolls walk beside the track at a leisurely stride, keeping pace with {train}. They get bored first.",
+   "A swamp dragon flaps along above the line, escorting {train} like a small and excitable outrider, then veers off.",
+   "Smoke from {train} streams back along the line like a long grey scarf.",
+   "The sun comes out from behind a cloud and {train} briefly turns gold.",
+   "For a few minutes the track runs beside a canal where a barge is doing, on the water, exactly the speed {train} does on the rails.",
+   "{train} crosses a long bridge, and for a moment the whole world falls away on both sides, before the other bank rushes in with a rattle.",
+   "A signal box near {near} has a tiny garden on its roof, and the signalman waves a trowel."
+  ],
+  "urban": [
+   "The line runs beside a canal for a while. A barge captain raises a mug to {train}.",
+   "A cyclist on a parallel road races {train} for a kilometre, loses, and waves cheerfully.",
+   "A van driver on the road alongside and your driver exchange nods of professional respect.",
+   "Somebody's washing flaps beside the track and snaps in {train}'s wake, as if applauding.",
+   "A troll fishing from a bridge has caught a rather large boot, and is proud of it.",
+   "Rooftops and chimney pots slide past, each with its own thin ribbon of smoke.",
+   "A washing line strung between two tenements flaps like a row of flags.",
+   "The line runs behind rows of houses, and a hundred small kitchens are briefly visible.",
+   "A crowd waits at a crossing, perfectly polite, with the air of people who have waited before.",
+   "Market stalls crowd a street beside the line, and a trader holds something up to {train} as if it might want to buy.",
+   "A bell strikes somewhere in the town, and every pigeon on the nearest roof rises at once.",
+   "A street urchin runs alongside {train} for a hundred yards, shouting the price of something.",
+   "A hundred chimney pots send up a hundred small hopeful threads of smoke as {train} rattles through the back of {near}.",
+   "Washing hangs between the tenements beside the line, so close that {train} nearly takes a vest as a souvenir.",
+   "A boy on a roof near {near} counts the carriages of {train} out loud and, at the end, looks as if he has won."
+  ],
+  "industrial": [
+   "The line runs beside a canal for a while. A barge captain raises a mug to {train}.",
+   "A van driver on the road alongside and your driver exchange nods of professional respect.",
+   "A dwarf pumps a handcar along a branch line, shouting figures to anyone who'll listen.",
+   "Chimneys line the horizon, each one making its own contribution to the weather.",
+   "A siren sounds in a works yard and a hundred cloth caps turn to look at {train}.",
+   "Sparks fountain from a foundry door and fade before they reach the ground.",
+   "Slag heaps glow dull red in the dusk, like the embers of a sleeping animal.",
+   "A cart piled with crates waits at a gate while {train} passes, its horse entirely unimpressed.",
+   "A forest of chimneys stands beside the line near {near}, each wearing its own little hat of smoke.",
+   "Fire glows in a foundry doorway near {near}, and the shadow of a man with a hammer swells across the wall as {train} passes.",
+   "Near {near} a canal runs orange with the runoff of three different works, and there is a sign saying it is perfectly fine."
+  ],
+  "coast": [
+   "A lone windmill turns slowly on a ridge near {near}, as if thinking it over.",
+   "A heron stands in a ditch beside the track, looking affronted at the whole business of railways.",
+   "A troll fishing from a bridge has caught a rather large boot, and is proud of it.",
+   "Gulls wheel above the line, and one of them looks at {train} with open ambition.",
+   "The line runs along a sea wall, and spray rattles the windows.",
+   "Fishing boats lie on the mud at low tide, tilted like sleeping cattle.",
+   "A lighthouse stands on a headland near {near}, flashing a message nobody asked for.",
+   "A thicket of masts rises above the warehouses, and somewhere a ship's bell is counting.",
+   "The sea comes in beside the track near {near} in long slow grey lines, and {train} races them to the headland and loses.",
+   "A lighthouse near {near} swings its beam across {train}, mistaking it, briefly, for something important.",
+   "Wet sand glitters near {near}, and a lone beachcomber lifts a hand to {train} and a very small crab."
+  ],
+  "farmland": [
+   "A flock of starlings pours across the sky ahead of {train}, changing shape every few seconds.",
+   "A level crossing flashes past. A farmer waits with a cow, patient and entirely unimpressed.",
+   "Sheep line the embankment, all facing the opposite way to {train}, as though in protest.",
+   "A hot-air balloon drifts beside the line for several kilometres, going the same way as you but with less commitment.",
+   "A cyclist on a parallel road races {train} for a kilometre, loses, and waves cheerfully.",
+   "A lone windmill turns slowly on a ridge near {near}, as if thinking it over.",
+   "A heron stands in a ditch beside the track, looking affronted at the whole business of railways.",
+   "Mist fills the valley around {near}, and {train} pushes through it like a spoon through porridge.",
+   "A van driver on the road alongside and your driver exchange nods of professional respect.",
+   "A field of poppies flashes past, very red.",
+   "A fox sits in the long grass by the line and watches {train} with polite scientific interest.",
+   "Somebody's washing flaps beside the track and snaps in {train}'s wake, as if applauding.",
+   "A tower on a distant hill flaps its shutters at {train} in a long message. {train} doesn't reply. Rude, but safe.",
+   "A wizard in a pointed hat crosses a field with a sack and a worried look. He gestures for you to go faster.",
+   "A golem stands in a field, perfectly still, looking like an ambitious scarecrow waiting for instructions.",
+   "A gnome in a hedge salutes {train} with a miniature flag, then ducks, embarrassed by his own enthusiasm.",
+   "A farm boy driving geese along a lane stops to watch {train}, and the geese take the chance to dispute his authority.",
+   "Hay is being gathered in a field beside the line, and the whole village seems to be in it.",
+   "A long hedge, thick with blackberries and birdsong, runs beside the line for a mile.",
+   "A cart horse looks over a gate at {train}, chewing, unconvinced.",
+   "A scarecrow stands in a wheat field, hat on straight, doing an honest day's work.",
+   "A contraption pulled by two patient horses crawls across a field near {near} with enormous pride.",
+   "Haystacks stand along the line near {near} like a congregation, and not one of them turns to look at {train}.",
+   "A hen stands on the track near {near}, looks at {train} and takes a very small step to the left."
+  ],
+  "countryside": [
+   "A flock of starlings pours across the sky ahead of {train}, changing shape every few seconds.",
+   "The line runs beside a canal for a while. A barge captain raises a mug to {train}.",
+   "A hawk hangs motionless above the cutting, then drops out of sight.",
+   "Sheep line the embankment, all facing the opposite way to {train}, as though in protest.",
+   "A hot-air balloon drifts beside the line for several kilometres, going the same way as you but with less commitment.",
+   "The line crosses a long viaduct. Far below, a river glitters like a dropped coin.",
+   "A signalman in a lonely box lifts a mug in salute as {train} rattles past.",
+   "A cyclist on a parallel road races {train} for a kilometre, loses, and waves cheerfully.",
+   "A lone windmill turns slowly on a ridge near {near}, as if thinking it over.",
+   "A heron stands in a ditch beside the track, looking affronted at the whole business of railways.",
+   "Mist fills the valley around {near}, and {train} pushes through it like a spoon through porridge.",
+   "A van driver on the road alongside and your driver exchange nods of professional respect.",
+   "A field of poppies flashes past, very red.",
+   "A fox sits in the long grass by the line and watches {train} with polite scientific interest.",
+   "A dwarf pumps a handcar along a branch line, shouting figures to anyone who'll listen.",
+   "Something tiny and blue clings to {train}'s buffer beam and shouts a battle cry at the countryside. The countryside doesn't answer.",
+   "A tower on a distant hill flaps its shutters at {train} in a long message. {train} doesn't reply. Rude, but safe.",
+   "A wizard in a pointed hat crosses a field with a sack and a worried look. He gestures for you to go faster.",
+   "A troll fishing from a bridge has caught a rather large boot, and is proud of it.",
+   "A golem stands in a field, perfectly still, looking like an ambitious scarecrow waiting for instructions.",
+   "A gnome in a hedge salutes {train} with a miniature flag, then ducks, embarrassed by his own enthusiasm.",
+   "Hills roll away in long soft folds, each with a stand of dark trees on top like a hat.",
+   "A stream tumbles beside the line for a while, then loses its nerve and runs the other way.",
+   "A crow lands on a fence post and watches {train} pass, then flies up and lands on the next one.",
+   "A stone bridge arches over the line near {near}, and a boy on it drops a pebble that lands, as always, on the roof of {train}.",
+   "Hedgerows hum with bees on either side of the track near {near}, and the driver of {train} counts them as he goes.",
+   "A church spire near {near} watches {train} go by, then looks away to a more interesting cloud."
+  ],
+  "mining": [
+   "A hawk hangs motionless above the cutting, then drops out of sight.",
+   "A signalman in a lonely box lifts a mug in salute as {train} rattles past.",
+   "Mist fills the valley around {near}, and {train} pushes through it like a spoon through porridge.",
+   "A dwarf pumps a handcar along a branch line, shouting figures to anyone who'll listen.",
+   "Spoil heaps rise beside the line, grey and patient, with a winding house standing on top.",
+   "A string of loaded trucks waits on a siding, black and still.",
+   "Miners' cottages stand in a long straight row, every chimney smoking, every door the same colour.",
+   "A winding wheel turns slowly above a pithead, lifting something out of the dark.",
+   "Dust hangs in the air, and everything within a mile is the colour of the mine.",
+   "Spoil heaps stand near {near} like small black mountains, and a very determined goat is climbing the tallest.",
+   "A winding wheel turns slowly over a shaft near {near}, and the men beside it lean in to watch {train} like children at a window.",
+   "A cart of rock rolls out of a tunnel near {near} and nobody is pushing it."
+  ],
+  "forest": [
+   "The line crosses a long viaduct. Far below, a river glitters like a dropped coin.",
+   "Mist fills the valley around {near}, and {train} pushes through it like a spoon through porridge.",
+   "A fox sits in the long grass by the line and watches {train} with polite scientific interest.",
+   "Something tiny and blue clings to {train}'s buffer beam and shouts a battle cry at the countryside. The countryside doesn't answer.",
+   "A tower on a distant hill flaps its shutters at {train} in a long message. {train} doesn't reply. Rude, but safe.",
+   "A gnome in a hedge salutes {train} with a miniature flag, then ducks, embarrassed by his own enthusiasm.",
+   "Tall trees close in on both sides of the line, and the light turns green.",
+   "A stack of felled logs waits by the track, each marked with a chalk number.",
+   "A woodcutter straightens up, wipes his brow, and nods to {train} like a colleague.",
+   "Somewhere in the trees an axe stops, and a very long silence follows.",
+   "A deer stands very still at the edge of the wood, deciding whether {train} is a problem.",
+   "{train} rattles through a corridor of tall pines near {near}, and the light flickers green and gold through the carriage windows.",
+   "Something large and pale moves among the trees near {near} and keeps pace with {train} for a minute before thinking better.",
+   "A woodcutter near {near} lowers his axe and nods at {train}, like one old professional to another."
+  ],
+  "desert": [
+   "A signalman in a lonely box lifts a mug in salute as {train} rattles past.",
+   "A tower on a distant hill flaps its shutters at {train} in a long message. {train} doesn't reply. Rude, but safe.",
+   "Heat shimmers over the sand so that the horizon seems to be melting.",
+   "A line of camels crosses the sands in the far distance, as unhurried as the dunes.",
+   "The wind has drawn long ripples on the dunes beside the line, with a single dead bush in each hollow.",
+   "A lizard sunbathes on a rail ahead, and decides at the last moment to be elsewhere.",
+   "A dry riverbed crosses the line on a stone culvert, with a small hopeful signboard reading 'River'.",
+   "A dust devil spins beside the track near {near}, then bows politely out of the way.",
+   "Heat shimmers off the sand near {near}, and a mirage of a train, upside down, runs alongside {train} and then gives up.",
+   "Dry riverbeds crisscross the sand near {near}, and {train} jumps them on little iron bridges, one after the other, like a nervous cat."
+  ]
+ },
+ "by_country_urban": {
+  "Ankh-Morpork": [
+   "The river Ankh oozes alongside the line, so thick that something is clearly walking on it, and shouldn't be.",
+   "A smudge of smoke and ambition rises ahead. The smell arrives about a mile before the city does.",
+   "Washing hangs across the narrow streets above the line, and the Ankh glints like a long grey slug.",
+   "The smell of the Ankh drifts over {near} and into the carriage; the fireman says it adds character, the driver says it adds a cough."
+  ],
+  "Quirm": [
+   "Elegant villas near {near} have gardens trimmed to within an inch of their lives.",
+   "A neat promenade runs beside the water, where well-dressed people walk slowly in the direction of nothing at all.",
+   "Terraces of tidy houses step up the hill at {near}, every window box the same shade of cheerful."
+  ],
+  "Tsort": [
+   "A great wall of rubble near {near} has been 'restored' so often that it no longer resembles a wall.",
+   "A visitor in {near} holds up a small box with an imp inside, which paints {train} at once and, from the look of it, rather rudely."
+  ],
+  "Klatch": [
+   "Domed towers and washing lines mix cheerfully in a town near {near}.",
+   "A bazaar's striped awnings flash past, and every merchant seems to be shouting about the same carpet.",
+   "Minarets rise above the rooftops of {near}, and the whistle of {train} bounces off every one of them."
+  ],
+  "Sto Plains": [
+   "Neat brick streets slide past, every doorstep scrubbed and every window watching.",
+   "A market square flashes by, crowded with pigs, men discussing pigs, and the occasional pig discussing men.",
+   "Chimney smoke in {near} rises like sensible thoughts, one at a time, in straight lines."
+  ],
+  "Lancre": [
+   "Smoke rises from a small town of grey stone, where every door is shut and every curtain twitches.",
+   "The few cottages of {near} huddle together like conspirators, and each has a witch-ball in the window."
+  ],
+  "Uberwald": [
+   "A dark little town shuts its shutters as {train} approaches, and a single face watches from behind a lamp.",
+   "{near} is a dark town of narrow streets and very good locks, and every window follows {train} with a candle."
+  ],
+  "Borogravia": [
+   "Banners of a very devout, very anxious faith hang across the streets of a walled town.",
+   "Banners hang from every building in {near}, and every banner has been ironed for the occasion."
+  ],
+  "Genua": [
+   "Painted balconies and wrought-iron lace rise above the line, and somebody is cooking something that smells of trouble and pepper.",
+   "Balconies in {near} overflow with flowers, and from one of them somebody blows a kiss at the driver of {train}, who goes pink."
+  ],
+  "Ephebe": [
+   "A white-columned square rushes by, where several men are shouting at one another with the greatest politeness.",
+   "White columns line the main street of {near}, and a hundred men outside them are arguing very loudly about something very small."
+  ],
+  "Omnia": [
+   "A great grey Citadel rises above the roofs, and every shutter seems to face the other way.",
+   "{near} is clean in the way that makes you feel guilty, and the bells strike the hour twice for good measure."
+  ],
+  "Djelibeybi": [
+   "A town of mud brick and papyrus slides past, every doorway guarded by a small statue of something with a cat's head.",
+   "Mud-brick houses crowd along the river at {near}, and a cat sits on every roof as if collecting rent."
+  ],
+  "Howondaland": [
+   "Thatched roofs and market stalls crowd the roadside, and drumming drifts out from somewhere under the eaves.",
+   "Market stalls in {near} burst with colour, and a woman holds a basket of fruit up to {train} for the pure joy of it."
+  ],
+  "Agatean Empire": [
+   "Glazed roofs curl up at every corner, each hung with a small bell, and the whole city seems to chime in the wind.",
+   "Paper lanterns sway over the streets of {near}, and every one of them seems to bow when {train} goes by."
+  ],
+  "Fourecks": [
+   "A dusty main street with a very long verandah and a great many dogs, all asleep, slides by.",
+   "A pub sign on the main street shows a cloud with a large red cross through it.",
+   "{near} is a dusty collection of sheds with a pub, and the pub is the only one of them that looks pleased to see {train}."
+  ]
+ },
+ "weather": {
+  "drizzle": [
+   "A fine drizzle hangs in the air, too light to fall and too stubborn to leave.",
+   "The platform glistens, and everyone's hat has acquired a small personal cloud.",
+   "Drizzle beads on the windows of {train} and runs together into little rivers, which race each other to the sill."
+  ],
+  "light_rain": [
+   "Rain streaks the windows for a few minutes, then moves off to bother someone else.",
+   "Rain begins to patter on the roof, thinks better of it, and stops.",
+   "Puddles on the platform reflect the signal lamps in red and green.",
+   "Light rain falls on {near} with the careful air of a thing that doesn't want to be a bother."
+  ],
+  "rain": [
+   "Rain drums steadily on the roof of {train}, and the whole world smells of wet coal and wet dog.",
+   "A railwayman in a streaming oilskin waves a lantern, from habit rather than hope.",
+   "A rainbow stands over {near} for a moment, with all seven colours present and correct.",
+   "Rain drums on the roof of {train} in a rhythm that could almost be a tune, if it had any ambition."
+  ],
+  "heavy_rain": [
+   "Rain hammers the roof so hard that conversation becomes a matter of gestures.",
+   "A river now runs down the middle of the platform with great confidence.",
+   "The rain over {near} comes down in bars, and the fireman puts up a very small umbrella inside the cab, purely on principle."
+  ],
+  "thunderstorm": [
+   "Thunder rolls over the line and every dog in the district lodges a complaint.",
+   "Lightning picks out the hills for a moment, then puts them away again.",
+   "Thunder rolls over {near} and the whole sky flashes white; for a heartbeat the line is a silver pencil stroke on a black page."
+  ],
+  "violent_storm": [
+   "The wind screams along the wires and {train}'s whistle is drowned out entirely.",
+   "Rain comes sideways, and the world outside is a roaring grey nothing. The rails are slick as soap.",
+   "The storm throws wind and rain at {train} like a tantrum, and the driver whistles through his teeth to show he is not afraid."
+  ],
+  "wind": [
+   "A gust takes someone's hat clean over the signal box.",
+   "The telegraph wires hum on one long, unbroken note.",
+   "The wind over {near} leans on {train} like a drunk at a bar, and is no less friendly."
+  ],
+  "mist": [
+   "A thin mist lies in every hollow, and {train} wades through it like a ship.",
+   "Mist coils around {train}, and the signals appear out of it one at a time like ghosts that have decided to be helpful."
+  ],
+  "sleet": [
+   "Sleet rattles the windows, unable to decide what it wants to be.",
+   "Sleet whips against the windows of {train}, wet and cold and somehow also personal."
+  ],
+  "hail": [
+   "Hail drums on the roof like a thousand impatient fingers.",
+   "Hailstones the size of marbles bounce on the roof of {train} near {near}, and the fireman counts them, because someone has to."
+  ],
+  "light_snow": [
+   "A few flakes drift past the lamp, deciding whether to commit.",
+   "Light snow drifts down over {near}, and every roof and fence-post gets a tiny white hat."
+  ],
+  "snow": [
+   "Snow settles on {train}'s roof and the whole world goes quiet and white.",
+   "A snowman beside the line wears what is almost certainly a stationmaster's cap.",
+   "Snow muffles the whole world near {near}, so that {train} seems to run on silence."
+  ],
+  "deep_snow": [
+   "Snow lies up to the axles, and {train} ploughs on with a steady, offended determination.",
+   "The drifts are taller than the signal posts, and a very small bird sits on top of one, looking superior.",
+   "Snow is piled to the sills near {near}, and {train} ploughs through it with the patience of a very large, bad-tempered animal."
+  ],
+  "sunny": [
+   "The rails shine in the sun, and the whole line ripples with light.",
+   "Every pigeon within a mile has found the only patch of shade and filled it.",
+   "Sunlight pours over {near}, and the brass on {train} glows as if the whole engine were pleased with itself."
+  ],
+  "heat": [
+   "The air above the rails shimmers so hard that the horizon wobbles.",
+   "Even the flies have given up and are resting.",
+   "Heat shimmers over the rails near {near}, and the driver of {train} wipes his forehead with a rag that was once white."
+  ],
+  "haze": [
+   "A haze of dust turns the sun into a dim orange coin.",
+   "A pale haze lies over {near} and the horizon is a rumour, and {train} runs toward it anyway."
+  ],
+  "fish": [
+   "Something small and silvery bounces off {train}'s roof. Then something else. It's fish.",
+   "A seagull, deeply confused, stands on the platform among a great many small flapping fish.",
+   "A single shining herring lands on the cab roof of {train}, flops twice, and slides off before anyone can ask."
+  ],
+  "the_wet": [
+   "Something wet falls from the sky near {near}. Everyone agrees not to mention it. Rain is a myth.",
+   "A drip lands on the stationmaster's nose. He denies it, loudly.",
+   "The Wet, which of course doesn't exist, falls on {near} in the most convincing way. The crew of {train} are absolutely certain it is not there."
+  ]
+ },
+ "commuters": {
+  "platform": {
+   "night": [
+    "A lone night porter waits on the empty platform, lantern at his feet, with the patience of a man paid by the hour.",
+    "The last stragglers of the night keep to separate benches, like strangers at a very long funeral.",
+    "A cat patrols the deserted platform, taking the night's census.",
+    "A cat patrols the dark platform at {station} as if it were on the payroll, and not very impressed with the management."
+   ],
+   "early morning": [
+    "The first commuters appear out of the dark in ones and twos, yawning like cats.",
+    "Bakers' boys and milk carts are the only traffic at {station}, and they glare at one another with great professionalism.",
+    "At {station} a woman unpacks a tray of rolls and arranges them with the care of a general deploying troops."
+   ],
+   "morning build-up": [
+    "Season-ticket holders take their usual places on the platform, as exact as chess pieces.",
+    "A newsboy shouts the headlines with the cheerfulness of a man who has never once read them.",
+    "The first commuters at {station} arrive in ones and twos, each pretending not to see the others."
+   ],
+   "morning rush hour": [
+    "The platform at {station} is packed three deep, and everyone is pretending to be alone.",
+    "A troll in a bowler hat reads the paper while a dwarf in a hard hat reads it over his arm.",
+    "A clerk sprints for {train}, briefcase swinging, and is helped aboard by seven strangers and no dignity.",
+    "A dwarf, a troll and a clerk stand in a perfect row, not speaking, all reading the same newspaper.",
+    "A student wizard sprints along the platform with his scarf streaming like a flag.",
+    "At {station} the crowd on the platform surges forward at the sight of {train}, and only the white line stops it. Mostly."
+   ],
+   "mid-morning": [
+    "The rush has passed; a woman with a pram and three shopping bags has a whole bench to herself.",
+    "A few retired gentlemen are here for no reason except the trains, and a flask.",
+    "At {station} an old man reads the same newspaper he read yesterday and finds it just as astonishing."
+   ],
+   "lunchtime": [
+    "Clerks swarm the sandwich stall like gulls on a chip, and the stallholder has the face of a man holding a line.",
+    "A queue forms at the pie cart that nobody will admit to being in.",
+    "At {station} lunch is being eaten on every bench, mostly something wrapped in paper and of uncertain origin."
+   ],
+   "afternoon": [
+    "A school party in matching caps is being counted, again, by a harassed teacher.",
+    "A porter dozes upright against a trolley and wakes at exactly the moment {train} arrives.",
+    "A dog at {station} waits for a particular train, and is rather disappointed that it isn't {train}."
+   ],
+   "evening rush hour": [
+    "The offices let go, and a grey tide of clerks floods the platform at {station}.",
+    "A man with a newspaper folded to the size of a postage stamp has claimed an entire corner of the platform.",
+    "Somebody's hat goes under the feet of the crowd and is mourned for a full second.",
+    "A dwarf commuter is asleep on his feet, hard hat tipped over his eyes, held upright by the press of people.",
+    "At {station} the platform is shoulder to shoulder, and every umbrella is pointing the wrong way."
+   ],
+   "evening": [
+    "The crowd has thinned to people with theatre tickets and people with nowhere in particular to be.",
+    "A couple say goodbye on the platform for a very long time, and {train} waits by unspoken agreement.",
+    "Lamps are lit at {station}, and the platform fills with long yellow light and the clink of someone's dinner-pail."
+   ],
+   "late evening": [
+    "Revellers from the taverns spill onto the platform, singing a song with five verses and no ending.",
+    "A lone musician plays for the last few commuters and is rewarded with a great deal of nodding.",
+    "At {station} a couple argue quietly and thoroughly, the way only the very married can, and miss {train} entirely."
+   ],
+   "late night": [
+    "The last of the night's passengers wait in silence, with the exhausted calm of people who have seen everything twice.",
+    "The station lamps hum quietly over a platform that is mostly benches, with one man asleep on each.",
+    "{station} is almost empty; a single tired clerk sits on a bench and watches {train} as if it were a late friend."
+   ],
+   "weekend": [
+    "Families with picnic hampers crowd the platform, and a small child is already insisting it's far too hot.",
+    "Excursionists in their best hats wait for {train} with an air of festival and sandwiches.",
+    "A brass band is boarding with its instruments, and there is a struggle over who has to carry the tuba.",
+    "A stag party in matching waistcoats is being herded towards {train} by a very patient friend.",
+    "Families with picnic baskets crowd the platform at {station}, and the children have already eaten most of the picnic."
+   ]
+  },
+  "aboard": {
+   "night": [
+    "Most of the coach is asleep, and the rest are pretending.",
+    "A lone passenger watches the dark window as if it owed him money.",
+    "In the half-lit carriage a lone passenger sleeps with his mouth open and a very small spider asleep in his hat."
+   ],
+   "early morning": [
+    "The few passengers aboard hunch over steaming mugs, staring at nothing with enormous commitment.",
+    "Passengers in {train} nurse cups of tea in grim silence, like soldiers before a battle."
+   ],
+   "morning build-up": [
+    "Four passengers read the same newspaper in four different directions.",
+    "Someone aboard {train} has brought a kipper in a paper bag. The carriage is slowly working out who."
+   ],
+   "morning rush hour": [
+    "The coach is so full that a man is held upright by nothing but the opinion of the man next to him.",
+    "Someone is reading your newspaper over your shoulder and tutting at your choice of page.",
+    "A troll commuter has taken two seats and nobody has the courage to say anything.",
+    "A clerk is eating his breakfast out of a paper bag with great stealth.",
+    "Somebody writes a rude word in the fogged window. Someone else wipes it out and writes a ruder one.",
+    "The carriages of {train} are packed so tight that a man in the middle is reading someone else's newspaper over three shoulders."
+   ],
+   "mid-morning": [
+    "Knitting needles click in the quiet coach, a gentle regular rhythm like a very small clock.",
+    "A woman in {train} knits something large and green and shapeless, and nobody will ever know what it is."
+   ],
+   "lunchtime": [
+    "The coach smells of onions and sandwiches, and nobody is making eye contact.",
+    "Sandwiches are produced all down the carriage of {train}, and a polite war of smells breaks out."
+   ],
+   "afternoon": [
+    "A schoolboy presses his nose to the glass and names every cow.",
+    "An old woman is knitting something that appears to be getting longer than the train.",
+    "A child in {train} presses a nose to the glass and narrates the whole countryside to a very patient grandmother."
+   ],
+   "evening rush hour": [
+    "Every seat is taken, every strap is taken, and one man is reading in the luggage rack.",
+    "The coach is silent with the collective exhaustion of two hundred people not discussing their day.",
+    "A dwarf in a hard hat sleeps upright while a troll uses him as a pillow. Neither seems to mind.",
+    "Someone behind you has fallen asleep on your shoulder and snores in a very precise rhythm.",
+    "{train} is full to the doors, and a man standing in the corridor has been asleep for three stations without falling over."
+   ],
+   "evening": [
+    "Couples in their evening best sit in the coach, politely not opening a bottle of something.",
+    "A quiet card game goes on in the corner of {train}, played for stakes nobody mentions."
+   ],
+   "late evening": [
+    "A group of revellers settle into an elaborate argument about the rules of a game nobody has ever played.",
+    "A commuter in {train} is holding a bunch of flowers behind his back and practising what to say."
+   ],
+   "late night": [
+    "The last passengers are asleep in odd positions, like a collection of dropped marionettes.",
+    "The carriages of {train} rock the last few passengers to sleep, and the lamps hum along, drowsily."
+   ],
+   "weekend": [
+    "A child in the next seat reports every passing cow loudly and accurately.",
+    "A picnic hamper is opened in the corner with the care you'd usually give to explosives.",
+    "A brass band in uniform and good spirits has taken over the end of the carriage and is playing very quietly, with great restraint."
+   ]
+  },
+  "change": {
+   "early morning": "The first workmen's trains rattle through; the day shift is waking up.",
+   "morning rush hour": "The morning rush hour begins: the platforms fill, tempers shorten and every newspaper is folded to the size of a postage stamp.",
+   "mid-morning": "The morning rush is over; the platforms exhale.",
+   "lunchtime": "Lunchtime: clerks pour into the streets and the pie carts brace themselves.",
+   "evening rush hour": "The evening rush hour begins: the offices let go and every platform is about to be very full.",
+   "evening": "The evening rush is over; the trains settle down to theatre-goers and stragglers.",
+   "late night": "Late night: the last trains run, mostly carrying sleepers and one very determined singer."
+  }
+ },
+ "seasons": {
+  "spring": [
+   "The days are lengthening, and everything with a green shoot has taken it as a personal invitation.",
+   "Somewhere nearby a great many birds are arguing about nests, loudly and all at once.",
+   "The light has that new, washed, slightly surprised quality it only gets in spring.",
+   "Birds are building nests in the gutters of the station, with great confidence and no planning permission.",
+   "The first warm day arrives, and all at once every window is open."
+  ],
+  "summer": [
+   "The air is heavy and golden, and everyone is moving at the speed of a conversation about whether to move.",
+   "Shadows are short and sharp, and everyone seeks the shade of anything larger than a hat.",
+   "The long evenings smell of warm stone and somebody else's supper.",
+   "The platform bakes, and the stationmaster is seen standing in the shade of a signal with a wet handkerchief on his head.",
+   "Long light evenings stretch out and the whole line seems to glow gold at seven."
+  ],
+  "autumn": [
+   "The light has gone amber and the evenings draw in with a faint, cheerful menace.",
+   "Everything that can be gathered is being gathered, and everything that can't is being left for the birds.",
+   "A whiff of woodsmoke and something baking hangs over the whole district.",
+   "Leaves fall across the rails in damp brown drifts, and the driver of the morning train says darkly that it will make him late.",
+   "Smoke from bonfires hangs along the line and everything smells of apples and endings."
+  ],
+  "winter": [
+   "The cold has a sharp, clean edge, and everyone's breath arrives a moment before they do.",
+   "The light is thin and low, and the short days seem in a hurry to be over.",
+   "Mufflers, mittens and a mood of stoic resentment are the order of the day.",
+   "Frost laces the signals and the platform clock wears a little cap of ice.",
+   "Everyone on the platform breathes steam in the same rhythm, like a nervous herd."
+  ]
+ },
+ "festivals": {
+  "Fools' Day": [
+   "Someone has tied a ribbon to the stationmaster's hat, and he hasn't noticed yet, and nobody is going to tell him.",
+   "A bucket is balanced above the waiting room door with the air of a man who has thought this through.",
+   "A porter in a waistcoat worn back to front insists it's everybody else who's confused.",
+   "Every sign in the station has been swapped for another, and the booking office now sells 'tickets to Tuesday'.",
+   "Someone has tied a very long streamer to the last carriage, and the stationmaster is following it very slowly with a look of dread."
+  ],
+  "Midsummer Fair": [
+   "Bunting is strung along the platform, and a brass band is playing something that was probably a march.",
+   "A smell of hot sugar and frying onions drifts from the fairground, and every child on the platform is pulling in that direction.",
+   "Several people are carrying enormous, improbable stuffed animals with the weary pride of winners.",
+   "The platform smells of toffee apples and hot sugar, and a juggler is working the queue with enormous skill and no change.",
+   "A maypole has been put up outside the station and the stationmaster has been asked, quite firmly, not to look at it."
+  ],
+  "Harvest Festival": [
+   "Sheaves of corn are tied to every lamp post, and a very large marrow has been given a seat of honour.",
+   "Farm carts rumble through town piled with sacks, the carters singing with great sincerity and no tune.",
+   "The platform smells of apples, and someone is handing out slices of pie to anyone who looks hungry.",
+   "Sheaves of wheat are tied to every lamp-post, and an enormous marrow sits in state in the waiting-room.",
+   "Children in paper crowns carry baskets of apples along the platform, and the apples are being counted by everyone, twice."
+  ],
+  "Frost Market": [
+   "Stalls of roasted chestnuts and hot spiced drinks steam along the platform, each with its own queue.",
+   "Everyone is wearing most of what they own, and the market is doing a roaring trade in scarves.",
+   "Skaters whirl on a frozen pond beside the line, and a chestnut seller does a trade that would make a banker weep.",
+   "Stalls glow with lamps and steam, and the whole market smells of cinnamon and wool."
+  ],
+  "Blossom Week": [
+   "Petals blow in drifts along the platform, and a porter sweeps them up with an expression of deep sorrow.",
+   "Everyone looks slightly dazed and cheerful, and several people walk into things while looking at the trees.",
+   "Pink and white drifts of blossom cover the platform, and the porters sweep them up with very ill grace.",
+   "A bride is photographed under the blossom beside the station, and then the groom, and then a porter, who didn't ask."
+  ],
+  "The Regatta": [
+   "Rowing crews in matching caps carry long boats through the station, shouting at the crowd to mind its heads.",
+   "A brass band, a banner about oars, and a great many parasols are all heading for the river.",
+   "Flags flutter along the station roof, and a very enthusiastic man in a boater explains rowing to a man with no interest.",
+   "The quay bells ring, and the crowd on the platform cheers, though nobody is quite sure which boat has won."
+  ],
+  "Soul Cake Tuesday": [
+   "Children go from door to door asking for soul cakes and are, on the whole, fairly polite about it.",
+   "A small, solemn procession of children in bedsheets passes through the station, collecting cakes from everyone.",
+   "Children in tattered sheets and scary masks knock on the ticket window and are given buns. It isn't clear who is more frightened.",
+   "A pumpkin lantern flickers on the platform, and something with too many knees goes by on the other side."
+  ],
+  "Hogswatch": [
+   "A string of paper lanterns in the shape of small pigs is being hung along the platform.",
+   "Far overhead, something that might be a sleigh drawn by four large boars crosses the sky, and every dog in the district decides to hide.",
+   "A sausage is given to every child at the station, and the children accept this as the proper order of things.",
+   "A stout man in a red coat is seen on the platform with a sack, and the stationmaster is suspiciously cheerful.",
+   "Ribbons, bells and sprigs of holly decorate the signal box, and the signalman is wearing a paper crown."
+  ]
+ }
+}

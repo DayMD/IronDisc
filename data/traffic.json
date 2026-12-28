@@ -1,0 +1,165 @@
+{
+ "_readme": "Other trains on the Disc. They really move stock: a freight train takes cargo from a station's stockpile when it leaves and delivers it (pushing the price down, and feeding the industry there) when it arrives; a commuter train takes some of a station's waiting passengers. You only get a line about it when you are there to see it: standing in the station as it leaves or arrives, or on the same stretch of track as it. {name} and {co} are the other train and its company; {n} {cargo} {a} {b} the load and its journey; {look} how it looks; {you} is your train. 'names', 'looks', 'by_cargo' and each list of lines can be extended freely.",
+ "names": [
+  "Slow Boar",
+  "Lady Tuppence",
+  "The Reluctant Goose",
+  "Persistent Dave",
+  "Old Sulphur",
+  "Brass Margaret",
+  "Sir Reginald Thump",
+  "Dozy Doris",
+  "Nutmeg",
+  "Tin Duchess",
+  "Sensible Hat",
+  "Grumbling Gert",
+  "The Early Worm",
+  "Plod",
+  "Brimstone Betty",
+  "Little Hubert",
+  "Second Thoughts",
+  "Dignified Mabel",
+  "Turnip Express",
+  "Rumbling Clive",
+  "Glad Tidings",
+  "Wobbly Bob",
+  "The Long Wait",
+  "Mrs Pettigrew's Pride",
+  "Cheerful Gloom",
+  "Ironing Board",
+  "Muffin",
+  "Last Orders",
+  "Moderate Success",
+  "Thunder Gerald",
+  "Patient Ethel",
+  "Slightly Damp",
+  "Mildred's Revenge",
+  "Bold Hawthorn",
+  "Lord Percy",
+  "Fidgety Pat",
+  "The Quiet Goose",
+  "Reasonable Doubt"
+ ],
+ "looks": [
+  "low on its springs",
+  "heavily laden",
+  "smoking cheerfully",
+  "wheezing a little",
+  "trailing steam like a bad idea",
+  "clanking in a way that suggests it knows best",
+  "rattling its couplings",
+  "running a few minutes late and unrepentant"
+ ],
+ "pax_looks": [
+  "packed to the doors",
+  "bulging at every window",
+  "with faces pressed to the glass",
+  "full of people not looking at each other",
+  "creaking under the strain"
+ ],
+ "by_cargo": {
+  "Pigs": [
+   "squealing",
+   "smelling strongly of pig",
+   "audibly full of pigs"
+  ],
+  "Livestock": [
+   "bleating",
+   "mooing from three wagons",
+   "full of indignant livestock"
+  ],
+  "Coal": [
+   "black to the buffers",
+   "trailing coal dust"
+  ],
+  "Fish": [
+   "smelling of the sea, and then some",
+   "followed by gulls"
+  ],
+  "Treacle": [
+   "sticky to the touch",
+   "leaving a faint sweetness on the air"
+  ],
+  "Beer": [
+   "clinking pleasantly",
+   "the object of some interest from the platform"
+  ],
+  "Sausages": [
+   "with a smell that makes the crew look hungry"
+  ],
+  "Spice": [
+   "trailing an exotic smell",
+   "making a passing cat sneeze"
+  ],
+  "Timber": [
+   "bristling with logs",
+   "stacked high with timber"
+  ],
+  "Steel": [
+   "groaning under the steel"
+  ],
+  "Grain": [
+   "weighed down with grain"
+  ],
+  "Cotton": [
+   "piled with cotton bales"
+  ]
+ },
+ "depart": [
+  "{name} of the {co} loads {n} {cargo} at {a} and leaves for {b}. The stockpile looks a little emptier.",
+  "A crew from the {co} loads {n} {cargo} onto {name}, arguing about whose turn it was. {name} sets off for {b}.",
+  "{name}, {look}, pulls out of {a} with {n} {cargo} for {b}. The crew pretend not to see {you}.",
+  "{name}, of the {co}, takes {n} {cargo} off the pile at {a} and heads for {b} without so much as a nod.",
+  "Your whistle is answered by {name}, which leaves {a} for {b} carrying {n} {cargo} that you might have wanted.",
+  "{name} of the {co} takes on {n} {cargo} at {a} in a cloud of smoke and rumbles off toward {b} like a man late for a funeral he is paying for.",
+  "At {a}, {name} pulls out with {n} {cargo}, and the stockpile is left looking faintly offended."
+ ],
+ "arrive": [
+  "{name} of the {co} clanks in from {a} and unloads {n} {cargo}. The buyers here look less desperate than before.",
+  "{name} of the {co} arrives from {a}, {look}, and the dockers start unloading {n} {cargo} before it has stopped.",
+  "{name} comes in from {a} and drops {n} {cargo}. Prices here will want a minute to recover.",
+  "A whistle you don't recognise: {name}, of the {co}, delivering {n} {cargo} from {a}.",
+  "{name} unloads {n} {cargo} from {a}. A clerk rubs out a price on the chalkboard and writes a smaller one.",
+  "{name}, of the {co}, rolls into the yard from {a} with {n} {cargo}, and a small crowd of buyers gathers, rubbing their hands.",
+  "{n} {cargo} come off {name} from {a}, and the price on the chalkboard is rubbed out and rewritten in a hurry."
+ ],
+ "pass_same": [
+  "You overtake {name} ({co}), {look}, crawling towards {b} with {n} {cargo} from {a}.",
+  "{name} of the {co} keeps pace beside {you} for a while, then falls behind. Its {n} {cargo} are bound for {b}.",
+  "Ahead, {name} plods on towards {b} under {n} {cargo}. The line clears and {you} slips past.",
+  "You pull alongside {name} ({co}) for a while on the double track, and the two crews exchange a look of mutual, professional contempt.",
+  "{name}, of the {co}, {look}, drifts back along {you} on the parallel line and is lost in its own smoke."
+ ],
+ "pass_opposite": [
+  "{name} thunders past the other way, {look}: {n} {cargo} from {a}, bound for {b}.",
+  "You pass {name}, one of the {co} trains, heading for {b}. The crews exchange the traditional gestures.",
+  "A long whistle: {name}, of the {co}, on its way from {a} with {n} {cargo}. The drivers wave. One waves differently.",
+  "{name} flashes by the other way, {look}, with {n} {cargo} aboard, and its whistle leaves a long thin note on the air.",
+  "{name}, of the {co}, passes you with a roar and a rattle. Someone on the footplate raises a mug in salute."
+ ],
+ "pax_depart": [
+  "{name} of the {co} leaves {a} for {b}, {look}. The platform is noticeably emptier.",
+  "A guard on {name} blows a whistle and a good {n} commuters push aboard for {b}. The queue at {a} thins out.",
+  "{name}, of the {co}, pulls out of {a} with {n} passengers for {b}. {you} is left with rather fewer people to carry.",
+  "{name} of the {co} pulls out of {a} for {b}, windows full of faces; the platform is a good deal quieter.",
+  "A bell, a whistle and a lot of hats: {name} is off from {a} with {n} passengers for {b}."
+ ],
+ "pax_arrive": [
+  "{name} of the {co} rolls in from {a} and {n} passengers pour out, looking as if they would rather not have been there.",
+  "{name}, of the {co}, disgorges {n} commuters from {a}. Some of them are even smiling.",
+  "{n} passengers tumble from {name} onto the platform, blinking, and the station brightens at once.",
+  "{name}, of the {co}, delivers {n} travellers from {a}, many of whom look as if they have made peace with something."
+ ],
+ "pax_pass_same": [
+  "You overtake {name} ({co}), {look}, on its way to {b} with {n} passengers.",
+  "{name} runs beside {you} for a mile or so, {n} faces at its windows, bound for {b}.",
+  "You pass {name} ({co}), {look}, a window of faces turned toward you, and a child waves a half-eaten apple.",
+  "{name} keeps pace with {you} for half a minute on the double line. A card game is visible through the window."
+ ],
+ "pax_pass_opposite": [
+  "{name} flashes past the other way, {look}: {n} passengers from {a} for {b}.",
+  "You pass {name}, of the {co}, bursting with {n} passengers. A hand waves from a window; it is not clear whose.",
+  "{name} sweeps past, {look}, a blur of waving hands and one outstretched hat.",
+  "A shriek of whistles, and {name} is gone, bound for {b}, leaving only steam and the echo of a brass band."
+ ]
+}

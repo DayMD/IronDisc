@@ -1,0 +1,518 @@
+{
+ "name": "Classic",
+ "start": {
+  "town": "Millbrook",
+  "route": [
+   "Grain",
+   "Millbrook",
+   "Ashford"
+  ]
+ },
+ "_readme": "Edit freely. cargo = base prices. industries = templates: makes {cargo: units/min}, needs [cargo it buys], process {input: [output, ratio]}. A country is a cluster of towns (wealth scales what its towns pay). A town may override makes/needs/process. Keep Millbrook (Farm) and Ashford (Food Plant) as the first two towns of the first country - the quick start uses them. Delete iron_rails_save.json after changing the town list.",
+ "map": {
+  "width": 1800,
+  "height": 1100
+ },
+ "rivals": [
+  "Great Northern",
+  "Pacific & Midland",
+  "Atlas Freight",
+  "Blue Valley"
+ ],
+ "cargo": {
+  "Coal": 30,
+  "Ore": 35,
+  "Timber": 25,
+  "Grain": 28,
+  "Livestock": 45,
+  "Oil": 40,
+  "Stone": 22,
+  "Sand": 18,
+  "Copper": 42,
+  "Cotton": 32,
+  "Fish": 38,
+  "Steel": 80,
+  "Planks": 55,
+  "Fuel": 75,
+  "Food": 65,
+  "Cement": 60,
+  "Glass": 70,
+  "Wire": 85,
+  "Tools": 110,
+  "Fabric": 72,
+  "Clothing": 120,
+  "Electronics": 210,
+  "Goods": 140
+ },
+ "industries": {
+  "Farm": {
+   "makes": {
+    "Grain": 9,
+    "Livestock": 5
+   },
+   "needs": [
+    "Tools"
+   ]
+  },
+  "Cotton Farm": {
+   "makes": {
+    "Cotton": 9
+   },
+   "needs": [
+    "Tools"
+   ]
+  },
+  "Fishery": {
+   "makes": {
+    "Fish": 8
+   }
+  },
+  "Coal Mine": {
+   "makes": {
+    "Coal": 10
+   },
+   "needs": [
+    "Tools"
+   ]
+  },
+  "Iron Mine": {
+   "makes": {
+    "Ore": 9
+   },
+   "needs": [
+    "Tools"
+   ]
+  },
+  "Copper Mine": {
+   "makes": {
+    "Copper": 8
+   },
+   "needs": [
+    "Tools"
+   ]
+  },
+  "Quarry": {
+   "makes": {
+    "Stone": 10
+   },
+   "needs": [
+    "Tools"
+   ]
+  },
+  "Sand Pit": {
+   "makes": {
+    "Sand": 10
+   }
+  },
+  "Logging Camp": {
+   "makes": {
+    "Timber": 10
+   },
+   "needs": [
+    "Tools"
+   ]
+  },
+  "Oil Wells": {
+   "makes": {
+    "Oil": 9
+   }
+  },
+  "Market Town": {
+   "makes": {
+    "Livestock": 4
+   },
+   "needs": [
+    "Food",
+    "Goods",
+    "Fuel",
+    "Clothing"
+   ]
+  },
+  "Food Plant": {
+   "process": {
+    "Grain": [
+     "Food",
+     0.8
+    ],
+    "Livestock": [
+     "Food",
+     1.0
+    ],
+    "Fish": [
+     "Food",
+     0.9
+    ]
+   }
+  },
+  "Steel Mill": {
+   "process": {
+    "Ore": [
+     "Steel",
+     0.6
+    ],
+    "Coal": [
+     "Steel",
+     0.3
+    ]
+   }
+  },
+  "Tool Works": {
+   "process": {
+    "Steel": [
+     "Tools",
+     0.7
+    ]
+   }
+  },
+  "Sawmill": {
+   "process": {
+    "Timber": [
+     "Planks",
+     0.8
+    ]
+   }
+  },
+  "Refinery": {
+   "process": {
+    "Oil": [
+     "Fuel",
+     0.8
+    ]
+   }
+  },
+  "Cement Works": {
+   "process": {
+    "Stone": [
+     "Cement",
+     0.8
+    ]
+   }
+  },
+  "Glassworks": {
+   "process": {
+    "Sand": [
+     "Glass",
+     0.8
+    ]
+   }
+  },
+  "Wire Mill": {
+   "process": {
+    "Copper": [
+     "Wire",
+     0.7
+    ]
+   }
+  },
+  "Electronics Plant": {
+   "process": {
+    "Wire": [
+     "Electronics",
+     0.6
+    ],
+    "Glass": [
+     "Electronics",
+     0.3
+    ]
+   }
+  },
+  "Textile Mill": {
+   "process": {
+    "Cotton": [
+     "Fabric",
+     0.8
+    ]
+   }
+  },
+  "Garment Factory": {
+   "process": {
+    "Fabric": [
+     "Clothing",
+     0.8
+    ]
+   }
+  },
+  "Factory": {
+   "process": {
+    "Steel": [
+     "Goods",
+     0.7
+    ],
+    "Planks": [
+     "Goods",
+     0.5
+    ]
+   }
+  },
+  "Power Plant": {
+   "needs": [
+    "Coal",
+    "Fuel"
+   ]
+  },
+  "Harbour": {
+   "needs": [
+    "Steel",
+    "Coal",
+    "Goods",
+    "Food",
+    "Grain",
+    "Livestock",
+    "Clothing",
+    "Electronics",
+    "Cement"
+   ]
+  },
+  "City": {
+   "needs": [
+    "Food",
+    "Fuel",
+    "Planks",
+    "Goods",
+    "Clothing",
+    "Electronics",
+    "Cement",
+    "Glass",
+    "Stone"
+   ]
+  },
+  "Town": {
+   "needs": [
+    "Food",
+    "Planks",
+    "Goods",
+    "Clothing",
+    "Cement"
+   ]
+  }
+ },
+ "countries": [
+  {
+   "name": "Albion",
+   "wealth": 1.0,
+   "towns": [
+    {
+     "name": "Millbrook",
+     "type": "Farm"
+    },
+    {
+     "name": "Ashford",
+     "type": "Food Plant"
+    },
+    {
+     "name": "Coalbrook",
+     "type": "Coal Mine"
+    },
+    {
+     "name": "Ironvale",
+     "type": "Iron Mine"
+    },
+    {
+     "name": "Smeltham",
+     "type": "Steel Mill"
+    },
+    {
+     "name": "Pinewood",
+     "type": "Logging Camp"
+    },
+    {
+     "name": "Sawbridge",
+     "type": "Sawmill"
+    },
+    {
+     "name": "Dunmore",
+     "type": "City"
+    },
+    {
+     "name": "Stonecross",
+     "type": "Quarry"
+    },
+    {
+     "name": "Kingsfield",
+     "type": "Power Plant"
+    },
+    {
+     "name": "Marlow",
+     "type": "Market Town"
+    },
+    {
+     "name": "Northgate",
+     "type": "Factory"
+    },
+    {
+     "name": "Lakeside",
+     "type": "Town"
+    },
+    {
+     "name": "Harlow",
+     "type": "Tool Works"
+    },
+    {
+     "name": "Mortlake",
+     "type": "Cement Works"
+    },
+    {
+     "name": "Seaford",
+     "type": "Harbour"
+    }
+   ]
+  },
+  {
+   "name": "Norvik",
+   "wealth": 1.15,
+   "towns": [
+    {
+     "name": "Frostholm",
+     "type": "City"
+    },
+    {
+     "name": "Kaldrun",
+     "type": "Steel Mill"
+    },
+    {
+     "name": "Tindal",
+     "type": "Iron Mine",
+     "makes": {
+      "Ore": 11
+     }
+    },
+    {
+     "name": "Greyport",
+     "type": "Harbour"
+    },
+    {
+     "name": "Tolvik",
+     "type": "Refinery"
+    },
+    {
+     "name": "Skaldor",
+     "type": "Oil Wells",
+     "makes": {
+      "Oil": 11
+     }
+    },
+    {
+     "name": "Deepdale",
+     "type": "Copper Mine"
+    },
+    {
+     "name": "Wirewick",
+     "type": "Wire Mill"
+    },
+    {
+     "name": "Brightwater",
+     "type": "Electronics Plant"
+    },
+    {
+     "name": "Glasbury",
+     "type": "Glassworks"
+    },
+    {
+     "name": "Blackrock",
+     "type": "Coal Mine",
+     "makes": {
+      "Coal": 12
+     }
+    },
+    {
+     "name": "Vikmoor",
+     "type": "Quarry"
+    },
+    {
+     "name": "Njordby",
+     "type": "Town"
+    },
+    {
+     "name": "Haldor",
+     "type": "Cement Works"
+    },
+    {
+     "name": "Eldfell",
+     "type": "Tool Works"
+    },
+    {
+     "name": "Ravenscar",
+     "type": "Power Plant"
+    },
+    {
+     "name": "Hammerfell",
+     "type": "Factory"
+    }
+   ]
+  },
+  {
+   "name": "Solara",
+   "wealth": 0.9,
+   "towns": [
+    {
+     "name": "Sunmere",
+     "type": "Farm",
+     "makes": {
+      "Grain": 11,
+      "Livestock": 6
+     }
+    },
+    {
+     "name": "Olivar",
+     "type": "Cotton Farm"
+    },
+    {
+     "name": "Tessal",
+     "type": "Textile Mill"
+    },
+    {
+     "name": "Verdana",
+     "type": "Garment Factory"
+    },
+    {
+     "name": "Sandara",
+     "type": "Sand Pit"
+    },
+    {
+     "name": "Pescara",
+     "type": "Fishery"
+    },
+    {
+     "name": "Cantara",
+     "type": "Food Plant"
+    },
+    {
+     "name": "Portola",
+     "type": "Harbour"
+    },
+    {
+     "name": "Alcazar",
+     "type": "City"
+    },
+    {
+     "name": "Bellavista",
+     "type": "City"
+    },
+    {
+     "name": "Rioja",
+     "type": "Market Town"
+    },
+    {
+     "name": "Pueblo",
+     "type": "Town"
+    },
+    {
+     "name": "Sierra",
+     "type": "Quarry"
+    },
+    {
+     "name": "Vulcana",
+     "type": "Coal Mine"
+    },
+    {
+     "name": "Cedrus",
+     "type": "Logging Camp"
+    },
+    {
+     "name": "Calora",
+     "type": "Cement Works"
+    }
+   ]
+  }
+ ]
+}

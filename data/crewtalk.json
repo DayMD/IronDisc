@@ -1,0 +1,701 @@
+{
+ "_readme": "Conversations between your staff, rare and short, about whatever is going on. A topic is picked from what is happening now (the latest news event, the weather where your train is, a festival or season, low fuel, a hold-up, a new hire, an electrified network, or just general chatter), weighted towards the more interesting ones; then a conversation from it that your staff can have (those with 'who' need those two jobs, A being the first). Lines are 'A: ...' and 'B: ...'. gap_s is the real seconds between conversations (and nothing is said with fewer than two staff, or with flavour off). recent_s is how many game-seconds a news event stays worth talking about. Topics: strike, nstrike, bumper, nboom, recession, drought, run, local, rival, delay, contract, newline, electric, electric_all, storm, snow, heat, fish, the_wet, mist, festival, festival:<name>, season:<kind>, fuel_low, held, newhire, general.",
+ "gap_s": [
+  2400,
+  4800
+ ],
+ "recent_s": 2400,
+ "topics": {
+  "general": [
+   {
+    "lines": [
+     "A: Do you ever wonder where the line goes at night?",
+     "B: It goes where it's put.",
+     "A: That's what worries me."
+    ]
+   },
+   {
+    "lines": [
+     "A: Tea?",
+     "B: Is it the good tea or the tea?",
+     "A: It's the tea.",
+     "B: Then yes."
+    ]
+   },
+   {
+    "lines": [
+     "A: I had the strangest dream. A line that never ended.",
+     "B: That's called a timetable."
+    ]
+   },
+   {
+    "lines": [
+     "A: Do you think trains get lonely?",
+     "B: I think trains get oiled.",
+     "A: Same thing, to a train."
+    ]
+   },
+   {
+    "lines": [
+     "A: My cousin says he could do my job better.",
+     "B: Is your cousin here?",
+     "A: No.",
+     "B: Then he's very good at it."
+    ]
+   },
+   {
+    "lines": [
+     "A: Somebody's left a hat on the footplate again.",
+     "B: Whose is it?",
+     "A: Nobody's. It's just a hat.",
+     "B: Leave it. It'll go when it's ready."
+    ]
+   },
+   {
+    "lines": [
+     "A: Did you hear the engine say 'goodnight'?",
+     "B: It says it every night.",
+     "A: I'd never heard it before.",
+     "B: That's what it says to people who've never heard it."
+    ]
+   },
+   {
+    "who": [
+     "clacks",
+     "engineer"
+    ],
+    "lines": [
+     "A: One of the towers has sent the same word all night.",
+     "B: Which word?",
+     "A: I can't read it.",
+     "B: Then how do you know it's the same?",
+     "A: I just know. It's rude."
+    ]
+   },
+   {
+    "who": [
+     "accountant",
+     "mechanic"
+    ],
+    "lines": [
+     "A: Do the numbers ever look back at you?",
+     "B: Only on Tuesdays.",
+     "A: It was a Tuesday."
+    ]
+   },
+   {
+    "who": [
+     "driver",
+     "clacks"
+    ],
+    "lines": [
+     "A: I passed a signal last night that wasn't there the night before.",
+     "B: Which way was it pointing?",
+     "A: Away.",
+     "B: Good. That's the right way."
+    ]
+   },
+   {
+    "who": [
+     "mechanic",
+     "driver"
+    ],
+    "lines": [
+     "A: You're taking the points too fast again.",
+     "B: I'm going exactly as fast as the engine wants.",
+     "A: The engine doesn't want anything. It's a machine.",
+     "B: Then why did it just whimper?"
+    ]
+   },
+   {
+    "who": [
+     "mechanic",
+     "driver"
+    ],
+    "lines": [
+     "A: Why do you take the points as if they owe you money?",
+     "B: Because they do.",
+     "A: They're points. They only owe you a bit of metal."
+    ]
+   },
+   {
+    "who": [
+     "accountant",
+     "engineer"
+    ],
+    "lines": [
+     "A: Fuel's gone up again.",
+     "B: The fuel's the same. It's the sums that have got worse."
+    ]
+   },
+   {
+    "who": [
+     "accountant",
+     "engineer"
+    ],
+    "lines": [
+     "A: What did that gauge cost?",
+     "B: It's not a gauge, it's an act of faith.",
+     "A: Act of faith: three pounds ten.",
+     "B: Cheap, for a faith."
+    ]
+   },
+   {
+    "who": [
+     "clacks",
+     "driver"
+    ],
+    "lines": [
+     "A: Message from up the line: you're late.",
+     "B: I'm exactly as late as I planned.",
+     "A: That's not on the schedule.",
+     "B: That's why it's a plan."
+    ]
+   },
+   {
+    "who": [
+     "clacks",
+     "accountant"
+    ],
+    "lines": [
+     "A: Prices have moved at the far end of the line.",
+     "B: How far?",
+     "A: Far enough that it'll cost us to find out.",
+     "B: Everything costs us to find out."
+    ]
+   },
+   {
+    "who": [
+     "engineer",
+     "mechanic"
+    ],
+    "lines": [
+     "A: Did you touch my gauge?",
+     "B: I only looked at it.",
+     "A: It's never been looked at before. It's confused."
+    ]
+   },
+   {
+    "who": [
+     "driver",
+     "accountant"
+    ],
+    "lines": [
+     "A: How long to the next stop?",
+     "B: About twelve minutes.",
+     "A: Twelve, plus or minus?",
+     "B: Plus. It's always plus."
+    ]
+   },
+   {
+    "who": [
+     "mechanic",
+     "engineer"
+    ],
+    "lines": [
+     "A: The boiler says it's tired.",
+     "B: The boiler's always tired. It's a boiler.",
+     "A: It's never said so before.",
+     "B: Then we'd better listen. Quietly."
+    ]
+   }
+  ],
+  "strike": [
+   {
+    "lines": [
+     "A: Another strike.",
+     "B: Which one?",
+     "A: That's the thing. I've lost count.",
+     "B: Solidarity's very hard on a timetable."
+    ]
+   },
+   {
+    "who": [
+     "mechanic",
+     "accountant"
+    ],
+    "lines": [
+     "A: A strike means less coal, and more of a mess.",
+     "B: It means less income and more of a mess, but with figures."
+    ]
+   },
+   {
+    "lines": [
+     "A: Would you ever go on strike?",
+     "B: Not till I've finished the tea.",
+     "A: That's how it starts."
+    ]
+   }
+  ],
+  "nstrike": [
+   {
+    "lines": [
+     "A: A whole country on strike!",
+     "B: Imagine the queues.",
+     "A: I'm imagining. It's nice."
+    ]
+   },
+   {
+    "lines": [
+     "A: What do you do when a whole country stops?",
+     "B: Sit down, I expect.",
+     "A: That's what they've done."
+    ]
+   }
+  ],
+  "bumper": [
+   {
+    "lines": [
+     "A: Bumper harvest somewhere.",
+     "B: Does that mean cheaper cargo?",
+     "A: It means more cargo.",
+     "B: Same thing, with more lifting."
+    ]
+   },
+   {
+    "lines": [
+     "A: They say there's so much they're giving it away.",
+     "B: They say that every year. It's never true.",
+     "A: I'll believe it when I've got it in a bag."
+    ]
+   }
+  ],
+  "nboom": [
+   {
+    "lines": [
+     "A: Boom times, they say.",
+     "B: Last boom I got a very small raise and a very large bill.",
+     "A: That's how booms work."
+    ]
+   },
+   {
+    "lines": [
+     "A: Everyone's spending like there's no tomorrow.",
+     "B: Tomorrow's usually the one with the bills."
+    ]
+   }
+  ],
+  "recession": [
+   {
+    "lines": [
+     "A: Recession.",
+     "B: Is that the one where everyone's sad?",
+     "A: That's the one.",
+     "B: I thought that was Wednesday."
+    ]
+   },
+   {
+    "lines": [
+     "A: They say money's tight.",
+     "B: It's always tight on this line. We've got the shoe-box to prove it."
+    ]
+   }
+  ],
+  "drought": [
+   {
+    "lines": [
+     "A: Terrible drought, they say.",
+     "B: The water carriers are doing well.",
+     "A: They say that about water carriers."
+    ]
+   },
+   {
+    "lines": [
+     "A: The fields are cracking.",
+     "B: Cracking's nature's way of saying hello.",
+     "A: I've never liked her way of saying hello."
+    ]
+   }
+  ],
+  "run": [
+   {
+    "lines": [
+     "A: Everyone wants the same thing all at once.",
+     "B: It's called a fashion.",
+     "A: It's called a stampede, with a hat on it."
+    ]
+   },
+   {
+    "lines": [
+     "A: Run on some cargo, they say.",
+     "B: That'll be prices up, then.",
+     "A: Up like a goat on a rock."
+    ]
+   }
+  ],
+  "local": [
+   {
+    "lines": [
+     "A: Some town's gone desperate for something.",
+     "B: Desperate's good. Desperate pays.",
+     "A: Desperate also writes strongly worded letters."
+    ]
+   },
+   {
+    "lines": [
+     "A: I like it when somebody really needs us.",
+     "B: It's not about need. It's about the invoice."
+    ]
+   }
+  ],
+  "rival": [
+   {
+    "lines": [
+     "A: The other railway's hauled a huge load again.",
+     "B: They're always hauling something.",
+     "A: I think they're showing off.",
+     "B: Show-offs come a cropper at the first bend."
+    ]
+   },
+   {
+    "lines": [
+     "A: Do you think we're better than the other lot?",
+     "B: We've got better tea.",
+     "A: That's not an engineering answer.",
+     "B: It's an honest one."
+    ]
+   }
+  ],
+  "delay": [
+   {
+    "lines": [
+     "A: Someone's delayed again.",
+     "B: It was a leaf.",
+     "A: It's always a leaf.",
+     "B: Someone should arrest the leaf."
+    ]
+   },
+   {
+    "lines": [
+     "A: Delays are an act of nature.",
+     "B: So's sleeping in.",
+     "A: Who's sleeping in?",
+     "B: Nobody. I'm saying it's an act of nature."
+    ]
+   }
+  ],
+  "contract": [
+   {
+    "lines": [
+     "A: Somebody important's posted a huge order.",
+     "B: How huge?",
+     "A: Huge enough that I'd want it in writing.",
+     "B: In writing, in triplicate, with a sausage."
+    ]
+   },
+   {
+    "lines": [
+     "A: Big order on the board.",
+     "B: Those never come cheap.",
+     "A: They never come easy, which is worse."
+    ]
+   }
+  ],
+  "newline": [
+   {
+    "lines": [
+     "A: New line's open.",
+     "B: More track, more trouble.",
+     "A: More track, more places to be late.",
+     "B: That's the spirit."
+    ]
+   },
+   {
+    "lines": [
+     "A: They've opened a new line. It's practically indecent.",
+     "B: Why indecent?",
+     "A: It shows us things we weren't ready to see.",
+     "B: Like what?",
+     "A: Scenery."
+    ]
+   }
+  ],
+  "electric": [
+   {
+    "lines": [
+     "A: They're stringing wires over the line.",
+     "B: It's not natural.",
+     "A: It's the future.",
+     "B: That's what I said."
+    ]
+   },
+   {
+    "lines": [
+     "A: Won't the fire go out, with no coal?",
+     "B: There won't be a fire.",
+     "A: Then what do I stare at?",
+     "B: ...The wires, I suppose."
+    ]
+   }
+  ],
+  "electric_all": [
+   {
+    "lines": [
+     "A: All wire, no fire. I'm not sure I like it.",
+     "B: It's cleaner.",
+     "A: That's what I don't like."
+    ]
+   },
+   {
+    "lines": [
+     "A: Do you think the engines miss the coal?",
+     "B: I think the coal misses the engines.",
+     "A: That's the saddest thing I've ever heard.",
+     "B: It's from a coal bunker."
+    ]
+   }
+  ],
+  "storm": [
+   {
+    "lines": [
+     "A: That's a proper storm.",
+     "B: I'd rather not be the tallest thing on the line.",
+     "A: You're the shortest.",
+     "B: Then I'm very well placed."
+    ]
+   },
+   {
+    "lines": [
+     "A: Thunder's a bit loud tonight.",
+     "B: It's making a point.",
+     "A: What point?",
+     "B: That it's thunder."
+    ]
+   }
+  ],
+  "snow": [
+   {
+    "lines": [
+     "A: Snow. Again.",
+     "B: It's very good for the scenery.",
+     "A: It's very bad for the wheels.",
+     "B: The scenery doesn't ask about the wheels."
+    ]
+   },
+   {
+    "lines": [
+     "A: Did you check the points?",
+     "B: They're frozen.",
+     "A: How frozen?",
+     "B: Like a bad idea."
+    ]
+   }
+  ],
+  "heat": [
+   {
+    "lines": [
+     "A: It's hot enough to cook a sausage on the boiler.",
+     "B: I tried. It was a good sausage."
+    ]
+   },
+   {
+    "lines": [
+     "A: How hot is it?",
+     "B: The rails are expanding.",
+     "A: That's not a number.",
+     "B: It's a sound. Listen."
+    ]
+   }
+  ],
+  "fish": [
+   {
+    "lines": [
+     "A: There's a fish on the roof.",
+     "B: It's the weather.",
+     "A: It's a very polite fish.",
+     "B: Don't encourage it."
+    ]
+   }
+  ],
+  "the_wet": [
+   {
+    "lines": [
+     "A: Is that... water?",
+     "B: No.",
+     "A: It's coming down from the sky.",
+     "B: That's just very damp air.",
+     "A: I can feel it on my hat.",
+     "B: Hats are notoriously unreliable."
+    ]
+   }
+  ],
+  "mist": [
+   {
+    "lines": [
+     "A: Can't see the signals in this.",
+     "B: Then trust them.",
+     "A: I don't trust things I can't see.",
+     "B: That's most of the railway."
+    ]
+   }
+  ],
+  "festival": [
+   {
+    "lines": [
+     "A: Is it the festival already?",
+     "B: Every festival is 'already'.",
+     "A: I hadn't prepared.",
+     "B: No one ever has. That's the point."
+    ]
+   },
+   {
+    "lines": [
+     "A: They've put bunting up on the station.",
+     "B: Is it the good bunting?",
+     "A: It's bunting.",
+     "B: That's the good bunting."
+    ]
+   }
+  ],
+  "festival:Hogswatch": [
+   {
+    "lines": [
+     "A: Hogswatch soon.",
+     "B: Do you think the Hogfather would like a coal-fired locomotive?",
+     "A: I think he'd like a warm one."
+    ]
+   },
+   {
+    "lines": [
+     "A: I've left a sausage out for the Hogfather.",
+     "B: Which one?",
+     "A: The big one.",
+     "B: That's the spirit. Or the cat's."
+    ]
+   }
+  ],
+  "festival:Soul Cake Tuesday": [
+   {
+    "lines": [
+     "A: Children keep knocking on the cab and asking for buns.",
+     "B: Have you got any?",
+     "A: No.",
+     "B: Then they'll be back with tricks."
+    ]
+   }
+  ],
+  "festival:Midsummer Fair": [
+   {
+    "lines": [
+     "A: There's a maypole outside the station.",
+     "B: Is anyone dancing round it?",
+     "A: The stationmaster. Under protest."
+    ]
+   }
+  ],
+  "season:spring": [
+   {
+    "lines": [
+     "A: First warm day.",
+     "B: Everyone's opened a window.",
+     "A: Everyone's been shut up all winter and now they can't stop."
+    ]
+   },
+   {
+    "lines": [
+     "A: Birds are nesting in the signal box.",
+     "B: Then it's spring.",
+     "A: It's also, technically, a violation."
+    ]
+   }
+  ],
+  "season:summer": [
+   {
+    "lines": [
+     "A: Too hot to think.",
+     "B: That's never stopped you."
+    ]
+   },
+   {
+    "lines": [
+     "A: Long evenings.",
+     "B: Long delays, too.",
+     "A: Everything's longer in summer. Except my patience."
+    ]
+   }
+  ],
+  "season:autumn": [
+   {
+    "lines": [
+     "A: Leaves on the line again.",
+     "B: Autumn's a conspiracy.",
+     "A: Of the trees.",
+     "B: Of the trees."
+    ]
+   },
+   {
+    "lines": [
+     "A: Everything smells of apples and bonfires.",
+     "B: And damp.",
+     "A: And damp apples."
+    ]
+   }
+  ],
+  "season:winter": [
+   {
+    "lines": [
+     "A: I hate winter.",
+     "B: That's because you're wearing your summer socks.",
+     "A: Those are my winter socks."
+    ]
+   },
+   {
+    "lines": [
+     "A: Frost on the signals.",
+     "B: I'll fetch the kettle.",
+     "A: For the signals?",
+     "B: For me. The signals can look after themselves."
+    ]
+   }
+  ],
+  "fuel_low": [
+   {
+    "lines": [
+     "A: The gauge is getting low.",
+     "B: It's been getting low for a while.",
+     "A: It's got a lot to be low about."
+    ]
+   },
+   {
+    "lines": [
+     "A: How's the tank?",
+     "B: Spiritually, empty.",
+     "A: And physically?",
+     "B: Also, a bit."
+    ]
+   }
+  ],
+  "held": [
+   {
+    "lines": [
+     "A: We've been stuck behind a goods train.",
+     "B: It's going at the speed of thought.",
+     "A: Whose thought?",
+     "B: A very sleepy one."
+    ]
+   },
+   {
+    "lines": [
+     "A: Are we waiting for the other train?",
+     "B: We're waiting for a lot of things. That's one of them."
+    ]
+   }
+  ],
+  "newhire": [
+   {
+    "lines": [
+     "A: Is it true there's someone new?",
+     "B: There's always someone new. They keep turning up looking surprised."
+    ]
+   },
+   {
+    "lines": [
+     "A: They've hired someone new.",
+     "B: Do they know how the kettle works?",
+     "A: They'll learn.",
+     "B: Pity the kettle."
+    ]
+   }
+  ]
+ }
+}

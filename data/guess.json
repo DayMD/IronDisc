@@ -1,0 +1,79 @@
+{
+ "_readme": "How exactly you are told things. Index 0 is 'nobody hired', 1-5 are the worker's levels. eta (the driver's journey-time guesses): err is how far out a guess can be (a fraction of the true time, fixed for each journey so asking twice doesn't help), step is what it is rounded to in real seconds; from level 4 you also get a clock time, and level 5 is exact. gauge (the engineer's fuel readings): err is how far out the percentage can be (in percentage points), step the rounding of it; from level 3 the range left in km is added, with its own err (a fraction) and step. The words before the number are in 'words'.",
+ "eta": {
+  "err": [
+   0.5,
+   0.35,
+   0.2,
+   0.1,
+   0.03,
+   0.0
+  ],
+  "step": [
+   600,
+   300,
+   120,
+   60,
+   10,
+   1
+  ],
+  "words": [
+   "roughly",
+   "about",
+   "about",
+   "",
+   "",
+   ""
+  ],
+  "suffix": [
+   "",
+   "",
+   "",
+   ", give or take",
+   "",
+   ""
+  ]
+ },
+ "gauge": {
+  "err": [
+   15,
+   10,
+   5,
+   2,
+   0.5,
+   0.0
+  ],
+  "step": [
+   25,
+   10,
+   5,
+   1,
+   1,
+   0.1
+  ],
+  "range_err": [
+   0,
+   0,
+   0,
+   0.1,
+   0.03,
+   0.0
+  ],
+  "range_step": [
+   0,
+   0,
+   0,
+   50,
+   10,
+   1
+  ],
+  "words": [
+   "about",
+   "about",
+   "about",
+   "",
+   "",
+   ""
+  ]
+ }
+}

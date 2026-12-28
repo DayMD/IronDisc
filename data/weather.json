@@ -1,0 +1,35 @@
+{
+  "_readme": "Weather types and climates. A type has a label and optionally speed (a train's speed factor, default 1.0 - only the most extreme weather slows trains), severe (announced in the news) and effect. Each country in the world file names a climate; its weights say how often each type turns up.",
+  "types": {
+    "sunny":         {"label": "bright sunshine"},
+    "clear":         {"label": "clear skies"},
+    "overcast":      {"label": "overcast skies"},
+    "mist":          {"label": "mist"},
+    "drizzle":       {"label": "drizzle"},
+    "light_rain":    {"label": "light rain"},
+    "rain":          {"label": "rain"},
+    "heavy_rain":    {"label": "heavy rain"},
+    "thunderstorm":  {"label": "a thunderstorm"},
+    "wind":          {"label": "strong winds"},
+    "sleet":         {"label": "sleet"},
+    "hail":          {"label": "hail"},
+    "light_snow":    {"label": "light snow"},
+    "snow":          {"label": "snow"},
+    "heat":          {"label": "scorching heat"},
+    "haze":          {"label": "a dust haze"},
+    "fish":          {"label": "a brief shower of small fish"},
+    "the_wet":       {"label": "the Wet Thing (locals insist rain is a myth)"},
+    "deep_snow":     {"label": "deep snow", "speed": 0.55, "severe": true, "effect": "trains crawl through the drifts"},
+    "violent_storm": {"label": "a violent storm", "speed": 0.7, "severe": true, "effect": "the rails are slick"}
+  },
+  "climates": {
+    "temperate":     {"weights": {"sunny": 6, "clear": 20, "overcast": 18, "mist": 8, "drizzle": 12, "light_rain": 12, "rain": 9, "heavy_rain": 4, "thunderstorm": 3, "wind": 5, "light_snow": 1, "sleet": 1, "violent_storm": 0.5, "fish": 0.2}},
+    "mountain":      {"weights": {"clear": 12, "overcast": 16, "mist": 12, "drizzle": 6, "light_rain": 9, "rain": 7, "wind": 9, "sleet": 4, "hail": 2, "light_snow": 10, "snow": 9, "thunderstorm": 3, "deep_snow": 3, "violent_storm": 1}},
+    "cold":          {"weights": {"clear": 8, "overcast": 12, "mist": 5, "wind": 10, "sleet": 3, "hail": 2, "light_snow": 18, "snow": 22, "deep_snow": 9, "violent_storm": 1.5}},
+    "mediterranean": {"weights": {"sunny": 34, "clear": 26, "heat": 6, "overcast": 6, "mist": 3, "wind": 6, "light_rain": 4, "rain": 3, "thunderstorm": 3, "violent_storm": 0.4, "fish": 0.2}},
+    "desert":        {"weights": {"sunny": 38, "clear": 28, "heat": 14, "haze": 10, "wind": 6, "light_rain": 0.6, "thunderstorm": 0.4, "violent_storm": 0.2}},
+    "tropical":      {"weights": {"sunny": 14, "clear": 10, "overcast": 10, "mist": 6, "heat": 6, "wind": 4, "light_rain": 10, "rain": 16, "heavy_rain": 12, "thunderstorm": 10, "violent_storm": 1.5}},
+    "monsoon":       {"weights": {"sunny": 5, "clear": 8, "overcast": 14, "mist": 10, "haze": 4, "wind": 5, "light_rain": 10, "rain": 16, "heavy_rain": 14, "thunderstorm": 7, "violent_storm": 1.5}},
+    "outback":       {"weights": {"sunny": 44, "clear": 26, "heat": 18, "haze": 8, "wind": 6, "the_wet": 0.25}}
+  }
+}

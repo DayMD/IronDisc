@@ -1,0 +1,189 @@
+{
+ "_readme": "Cosmetic only. 'named' lines can turn up for any train with a name plate; each livery's own 'lines' for trains wearing it. {train} is the train's name. 'unlock' is one of: km (run by that train), earned (your total earnings), festival (sold only while it is on). 'code' is an ANSI foreground colour.",
+ "named": [
+  "A railway enthusiast recognises {train} by its name plate and says so, loudly, to nobody in particular.",
+  "A small child on the platform spells out the name of {train} one letter at a time, with growing triumph.",
+  "Someone has polished the name plate on {train}. It was not you.",
+  "A porter tells a passenger that {train} is 'a good one, that', as if he knew the other trains personally.",
+  "Two old men argue about whether {train} suits its name. Neither has ever been right about anything else.",
+  "The guard of {train} polishes its name plate every morning with his own handkerchief and sees no reason to say so.",
+  "Someone has carved the name of {train} into a bench at the station, and below it a small heart, and below that the word 'ouch'.",
+  "A railway enthusiast takes a rubbing of the name plate of {train} and is clearly overcome.",
+  "A pigeon has made its home above the name plate of {train}, and is quite proud of the address."
+ ],
+ "liveries": [
+  {
+   "id": "plain",
+   "name": "Works Black",
+   "price": 0,
+   "code": "",
+   "text": "Whatever colour the builders left it.",
+   "lines": []
+  },
+  {
+   "id": "watch_blue",
+   "name": "Watch Blue",
+   "price": 120,
+   "code": "38;5;33",
+   "text": "A sober blue, much admired by people who like to be seen being sober.",
+   "lines": [
+    "A watchman on the platform checks {train} for anything suspicious and finds only the paintwork.",
+    "Someone salutes {train} out of habit, then looks embarrassed."
+   ]
+  },
+  {
+   "id": "guild_green",
+   "name": "Guild Green",
+   "price": 200,
+   "code": "38;5;34",
+   "text": "The green of a trade that has never lost a lawsuit.",
+   "lines": [
+    "A guild clerk walks the length of {train}, taking notes on the paintwork, for reasons known only to the guild.",
+    "{train} is so green that a passing goat takes it for a hedge."
+   ],
+   "unlock": {
+    "km": 400
+   }
+  },
+  {
+   "id": "post_office_scarlet",
+   "name": "Post Office Scarlet",
+   "price": 300,
+   "code": "38;5;196",
+   "text": "Bright red, and everyone expects you to be on time.",
+   "lines": [
+    "Three people ask {train} if it has any post. It hasn't.",
+    "A boy runs alongside {train}, shouting that it is the fastest train he has ever seen. It is standing still."
+   ],
+   "unlock": {
+    "earned": 2500
+   }
+  },
+  {
+   "id": "lancre_heather",
+   "name": "Lancre Heather",
+   "price": 500,
+   "code": "38;5;103",
+   "text": "A dusty mauve, the colour of a hillside in a bad mood.",
+   "lines": [
+    "A woman in a pointy hat looks at {train} for a long time, then nods, as if it had passed a test.",
+    "A sheep stares at the heather colours of {train} and has to lie down."
+   ],
+   "unlock": {
+    "km": 800
+   }
+  },
+  {
+   "id": "pewter_brass",
+   "name": "Pewter & Brass",
+   "price": 450,
+   "code": "38;5;180",
+   "text": "Grey boiler, brass bands. Looks expensive and is.",
+   "lines": [
+    "The brasswork on {train} catches the light and a nearby pigeon, briefly.",
+    "A stationmaster stands a little straighter as {train} comes in."
+   ],
+   "unlock": {
+    "km": 1000
+   }
+  },
+  {
+   "id": "municipal_ochre",
+   "name": "Municipal Ochre",
+   "price": 350,
+   "code": "38;5;172",
+   "text": "The colour of every municipal building on the Disc, and for the same reason.",
+   "lines": [
+    "A clerk inspects {train} and finds it, to his disappointment, in order.",
+    "{train} is the exact colour of a form that needs filling in."
+   ],
+   "unlock": {
+    "earned": 6000
+   }
+  },
+  {
+   "id": "ephebian_cream",
+   "name": "Ephebian Cream & Gold",
+   "price": 800,
+   "code": "38;5;229",
+   "text": "Pale as marble, trimmed with gold leaf.",
+   "lines": [
+    "A philosopher on the platform considers {train} and declares it, after some thought, to be a train.",
+    "Gold leaf flakes off {train} in the wind and a small boy follows it for a mile."
+   ],
+   "unlock": {
+    "km": 2500
+   }
+  },
+  {
+   "id": "patricians_black",
+   "name": "Patrician's Black & Gold",
+   "price": 2500,
+   "code": "38;5;178",
+   "text": "Severe black, thin gold lines. Nobody has ever been sure who approved it.",
+   "lines": [
+    "Everyone at the station stops talking when {train} comes in. Nobody can say why.",
+    "A guard looks at the black and gold of {train} and decides not to ask about the delay."
+   ],
+   "unlock": {
+    "earned": 25000
+   }
+  },
+  {
+   "id": "hogswatch",
+   "name": "Hogswatch Red & Green",
+   "price": 60,
+   "code": "38;5;160",
+   "text": "Holly on the funnel, bells on the buffers. Sold while Hogswatch is on.",
+   "lines": [
+    "Bells on {train} jingle in an entirely unauthorised way.",
+    "A child asks {train}'s driver whether he is the Hogfather. He says he is 'in a way'."
+   ],
+   "unlock": {
+    "festival": "Hogswatch"
+   }
+  },
+  {
+   "id": "soul_cake",
+   "name": "Soul Cake Orange",
+   "price": 60,
+   "code": "38;5;208",
+   "text": "Orange and black, with a pumpkin lantern on the front. Sold during Soul Cake Tuesday.",
+   "lines": [
+    "Children trick-or-treat {train} and are given a bun by the fireman.",
+    "{train} gives a very small ghost a start, and the ghost returns the favour."
+   ],
+   "unlock": {
+    "festival": "Soul Cake Tuesday"
+   }
+  },
+  {
+   "id": "midsummer",
+   "name": "Midsummer Garland",
+   "price": 60,
+   "code": "38;5;71",
+   "text": "Green leaves wound round the funnel. Sold during the Midsummer Fair.",
+   "lines": [
+    "Flower garlands wind round the funnel of {train}; a bee takes up residence.",
+    "Someone puts a crown of daisies on {train}'s buffer beam. It looks pleased."
+   ],
+   "unlock": {
+    "festival": "Midsummer Fair"
+   }
+  },
+  {
+   "id": "electric",
+   "name": "Great Electrification Blue",
+   "price": 0,
+   "code": "38;5;45",
+   "text": "Crackling pale blue with a lightning bolt. Yours for electrifying the whole network.",
+   "lines": [
+    "A small boy asks {train} whether it is true that it runs on lightning. The fireman says it does, and sounds almost sad.",
+    "Sparks of pale blue run along the sides of {train}, and a nearby goat decides to be somewhere else."
+   ],
+   "unlock": {
+    "electrified": true
+   }
+  }
+ ]
+}

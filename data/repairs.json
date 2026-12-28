@@ -1,0 +1,149 @@
+{
+ "_readme": "What a train sounds like as its parts wear out. Four parts (engine, wheels, brakes, couplings) and five bands, from fresh to failing: the more worn, the worse it sounds. Lines turn up now and then while you drive, and 'listen' reads them all out. 'workshop' lines are shown when you repair. Wear is never shown as a number. 'workshop_rare' lines turn up now and then when you have a train repaired; 'gnomes' is the very rare visit (about once every 24 hours of play) from small quick gnomes who mend the most worn part.",
+ "sounds": {
+  "engine": {
+   "fresh": [
+    "The engine hums along in a smooth, contented rhythm.",
+    "The engine sings its clean, even note through the pipes and the floor.",
+    "The engine purrs, in a way that suggests it has plans for the afternoon."
+   ],
+   "sound": [
+    "The engine has a faint, friendly tick, like a clock settling in.",
+    "A soft new tick has joined the engine's rhythm. Nothing to worry about.",
+    "The engine has a steady, comfortable beat, like a heart that has been to the doctor recently."
+   ],
+   "worn": [
+    "There's a dry rattle in the engine now, regular as a metronome with a grudge.",
+    "The engine coughs once, thinks about it, and carries on.",
+    "The engine coughs now and then, politely, into its sleeve."
+   ],
+   "tired": [
+    "The engine labours up every slope with a long, wheezing groan.",
+    "Something in the engine knocks in time with the wheels, and not in a friendly way.",
+    "The engine wheezes on the hills and pauses at the top to be congratulated."
+   ],
+   "failing": [
+    "The engine clanks and shudders and smells faintly of burnt toast. It is long overdue for the workshop.",
+    "A grinding shriek comes from the engine, then a worrying silence, then a brave return to work. It needs the workshop.",
+    "The engine makes a sound like a bagpipe being sat on, and the fireman has started praying in three languages."
+   ]
+  },
+  "wheels": {
+   "fresh": [
+    "The wheels sing a clean, regular clickety-clack over the joints.",
+    "The wheels hiss over the rails in a long, silken sigh."
+   ],
+   "sound": [
+    "A faint hum rises from the wheels as the speed builds.",
+    "The wheels click over the joints with the clean rhythm of a good clock."
+   ],
+   "worn": [
+    "The wheels have a rumble now, a low note under the clatter.",
+    "One wheel has developed a very small, very regular squeak.",
+    "A faint flat spot on one wheel goes tick-tick-thump, tick-tick-thump."
+   ],
+   "tired": [
+    "The wheels grumble and squeal on every curve.",
+    "A flat spot thumps its way round the wheels, bump after bump.",
+    "The wheels clack and grumble, and every set of points gets a comment."
+   ],
+   "failing": [
+    "The wheels screech on every bend and the whole train shakes itself over the points. It needs the workshop.",
+    "Something under the carriages chatters like teeth, and the train sways like a drunk at a christening.",
+    "One wheel rings like a cracked bell, and the others harmonise unhappily."
+   ]
+  },
+  "brakes": {
+   "fresh": [
+    "The brakes are silent and sure.",
+    "The brakes bite with a clean, quiet certainty."
+   ],
+   "sound": [
+    "The brakes ease on with a tiny breath of a sigh.",
+    "The brakes take hold with a faint sigh and a little shiver."
+   ],
+   "worn": [
+    "The brakes squeak a little when they bite.",
+    "The brakes squeal faintly, like a mouse that has seen something."
+   ],
+   "tired": [
+    "The brakes shriek at every stop, and a smell of hot metal drifts back along the train.",
+    "It takes longer and longer for the train to feel as though it is stopping.",
+    "The brakes grind and groan, and stopping takes some time and a lot of faith."
+   ],
+   "failing": [
+    "The brakes howl and judder, and the stopping distance is becoming more of a suggestion. The workshop is overdue.",
+    "The brakes scream like a violin being introduced to a cat, and the whole train smells of hot iron."
+   ]
+  },
+  "couplings": {
+   "fresh": [
+    "The couplings clink together, snug and tidy.",
+    "The couplings clink gently and in perfect time, like polite cutlery."
+   ],
+   "sound": [
+    "The couplings give a faint, polite clink on the starts.",
+    "A soft clank runs down the train from time to time, then settles."
+   ],
+   "worn": [
+    "The couplings clank on every start and stop now, passing the shock along the train like gossip.",
+    "The couplings jingle along the train like a nervous tambourine."
+   ],
+   "tired": [
+    "The couplings bang and jerk along the length of the train.",
+    "Every start and stop sends a shudder and a clatter right down the train."
+   ],
+   "failing": [
+    "Every start is a series of loud bangs as the slack runs along the couplings. They badly need seeing to.",
+    "The couplings rattle like a bag of spanners thrown downstairs, and the guard clutches his hat."
+   ]
+  }
+ },
+ "workshop": [
+  "The fitters whistle through their teeth, as fitters do, and get on with it.",
+  "An apprentice is sent for a very specific spanner and, eventually, returns with it.",
+  "The foreman wipes his hands, looks at the engine with sorrow, and then with professional interest.",
+  "Someone taps a wheel with a hammer, listens, and nods like a doctor.",
+  "The foreman strokes his chin, nods slowly, and calls it 'a nice little job' in a way that makes your wallet shrink.",
+  "A fitter lies on his back beneath the engine and sings, quite beautifully, a song about a girl and a very large wrench.",
+  "An apprentice is sent for a left-handed spanner, and does not come back for twenty minutes, and nobody is surprised."
+ ],
+ "workshop_rare": [
+  "From somewhere underneath the engine comes a muffled request for a three-eighths Gripley. Three apprentices set off in three different directions.",
+  "\"Pass me the three-eighths Gripley,\" says a voice from the inspection pit, and the whole workshop goes quiet with respect.",
+  "The foreman holds out a hand without looking and says, \"Three-eighths Gripley.\" It is put into his hand at once, which is the sort of thing you only see in the best workshops.",
+  "A very old fitter appears from the back, looks at the engine, and says only 'Ah.' The others take a respectful step back. The repair is perfect, and expensive.",
+  "Something is found inside the boiler that wasn't in the plans. It is taken away in a bucket, under a cloth, and nobody mentions it."
+ ],
+ "gnomes": {
+  "moving": [
+   "A knot of small, quick figures drops from a signal gantry onto the roof of your train, toolbags clanking, and swarms down into the works.",
+   "Something small and quick lands on the footplate, then something else, then a great many small things carrying spanners.",
+   "A trapdoor in the cab roof opens, and a handful of gnomes with oilcans and tiny hard hats drop in and make for the works.",
+   "Gnomes ride the roof of the train like a row of small, grim gargoyles, then slip inside for the work."
+  ],
+  "parked": [
+   "A knot of small, quick figures scrambles up from under the platform and swarms aboard your train, toolbags clanking.",
+   "While nobody is looking, a crowd of small, tool-carrying figures slips aboard your train.",
+   "From a crack in the platform a delegation of gnomes emerges with ladders and a tiny kettle, and sets to work.",
+   "A tiny hatch opens in the ballast and a team of gnomes in small, immaculate overalls marches toward the train."
+  ],
+  "work": [
+   "They go over the {part} at astonishing speed: a tap here, a turn there, a muttered argument about a washer.",
+   "There is a great deal of tapping and tutting at the {part}, and one tiny, authoritative voice that is clearly in charge.",
+   "The sounds of tiny hammers, tiny wrenches and a good deal of tiny arguing come from somewhere inside the machinery.",
+   "A very small voice says 'No, no, no, the OTHER sprocket,' and a very small thump follows."
+  ],
+  "leave": [
+   "Then they are gone again, over the side and into the hedgerow, and the {part} sounds almost new.",
+   "A moment later the last of them swings off the handrail and vanishes, leaving the {part} humming as if it had never done a day's work.",
+   "The gnomes pack their bags, slap the side of the train twice in a friendly way, and vanish into the track like mice into a wall.",
+   "One gnome is left behind, and runs after the others with a toolbag as big as himself, shouting."
+  ],
+  "nothing": [
+   "They poke about the engine, find nothing worth the trouble, tut in unison, and leave looking vaguely disappointed.",
+   "The gnomes go over every inch of the train, find it all in good order, and are visibly disappointed.",
+   "A gnome inspects the engine, finds nothing wrong, and writes 'Suspiciously fine' in a tiny notebook."
+  ]
+ }
+}

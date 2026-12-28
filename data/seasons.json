@@ -1,0 +1,300 @@
+{
+ "_readme": "The Disc's year has TWO of each season (the sun passes over each side of it in turn): eight seasons. The year follows the real calendar: 365 days cut into eight equal seasons of 365/8 days counted from 1 January (year_offset_days shifts the start), so the season is always right for today's date, however long you've been away. A kind sets what each kind of season does: pax (passenger demand multiplier), prod / demand (multipliers by cargo), weather (multipliers on weather types) and weather_add (extra weight for weather types in the climates listed in add_to). 'festivals' fall on fixed dates (start = month-day, days = how long), forecast notice_days ahead; their pax / demand / prod effects apply while they last. 'surges' are one-off local crowds.",
+ "seasons": [
+  {
+   "name": "Spring",
+   "kind": "spring"
+  },
+  {
+   "name": "Summer",
+   "kind": "summer"
+  },
+  {
+   "name": "Autumn",
+   "kind": "autumn"
+  },
+  {
+   "name": "Winter",
+   "kind": "winter"
+  },
+  {
+   "name": "Second Spring",
+   "kind": "spring"
+  },
+  {
+   "name": "Second Summer",
+   "kind": "summer"
+  },
+  {
+   "name": "Second Autumn",
+   "kind": "autumn"
+  },
+  {
+   "name": "Second Winter",
+   "kind": "winter"
+  }
+ ],
+ "add_to": [
+  "temperate",
+  "mountain",
+  "cold",
+  "mediterranean"
+ ],
+ "kinds": {
+  "spring": {
+   "blurb": "the farms are stirring, the builders get busy and the rain comes calling.",
+   "pax": 1.0,
+   "prod": {
+    "Grain": 0.8,
+    "Livestock": 0.9,
+    "Cotton": 0.8
+   },
+   "demand": {
+    "Planks": 1.15,
+    "Cement": 1.2,
+    "Stone": 1.15,
+    "Fuel": 0.8,
+    "Coal": 0.9
+   },
+   "weather": {
+    "light_rain": 1.4,
+    "rain": 1.4,
+    "drizzle": 1.3,
+    "mist": 1.2,
+    "light_snow": 0.5,
+    "snow": 0.3,
+    "deep_snow": 0.2
+   }
+  },
+  "summer": {
+   "blurb": "long bright days, more travellers, and thirsty crowds for beer.",
+   "pax": 1.15,
+   "prod": {
+    "Grain": 1.1,
+    "Livestock": 1.1,
+    "Fish": 1.2
+   },
+   "demand": {
+    "Beer": 1.4,
+    "Fuel": 0.6,
+    "Coal": 0.7,
+    "Clothing": 0.9,
+    "Planks": 1.2,
+    "Cement": 1.2
+   },
+   "weather": {
+    "sunny": 1.8,
+    "heat": 2.0,
+    "clear": 1.3,
+    "thunderstorm": 1.6,
+    "light_snow": 0.05,
+    "snow": 0.02,
+    "deep_snow": 0.01,
+    "sleet": 0.1,
+    "mist": 0.6,
+    "drizzle": 0.7
+   }
+  },
+  "autumn": {
+   "blurb": "the harvest is in, grain and livestock are plentiful, and fuel and warm clothes start to sell.",
+   "pax": 1.0,
+   "prod": {
+    "Grain": 1.6,
+    "Livestock": 1.2,
+    "Cotton": 1.5,
+    "Fish": 0.9,
+    "Timber": 1.1
+   },
+   "demand": {
+    "Fuel": 1.1,
+    "Coal": 1.1,
+    "Clothing": 1.15,
+    "Food": 1.1
+   },
+   "weather": {
+    "wind": 1.6,
+    "mist": 1.6,
+    "rain": 1.3,
+    "drizzle": 1.3,
+    "overcast": 1.3,
+    "violent_storm": 1.5,
+    "sunny": 0.7,
+    "heat": 0.4
+   }
+  },
+  "winter": {
+   "blurb": "the cold sets in, coal and fuel are wanted, farms go quiet, and deep snow is possible.",
+   "pax": 0.9,
+   "prod": {
+    "Grain": 0.5,
+    "Livestock": 0.7,
+    "Cotton": 0.4,
+    "Fish": 0.7,
+    "Timber": 0.8
+   },
+   "demand": {
+    "Fuel": 1.6,
+    "Coal": 1.4,
+    "Clothing": 1.4,
+    "Food": 1.15,
+    "Treacle": 1.2
+   },
+   "weather": {
+    "light_snow": 3.0,
+    "snow": 3.5,
+    "deep_snow": 4.0,
+    "sleet": 2.5,
+    "hail": 2.0,
+    "sunny": 0.4,
+    "heat": 0.05,
+    "rain": 0.7,
+    "violent_storm": 1.5
+   },
+   "weather_add": {
+    "light_snow": 2.0,
+    "snow": 1.0,
+    "sleet": 1.0,
+    "deep_snow": 0.4
+   }
+  }
+ },
+ "festivals": [
+  {
+   "name": "Fools' Day",
+   "pax": 1.2,
+   "demand": {
+    "Goods": 1.3,
+    "Clothing": 1.3,
+    "Beer": 1.3
+   },
+   "news": "Fools' Day has begun: pranks, bunting and a brisk trade in hats and beer.",
+   "start": "04-01",
+   "days": 3
+  },
+  {
+   "name": "Midsummer Fair",
+   "pax": 1.5,
+   "demand": {
+    "Beer": 1.6,
+    "Food": 1.3,
+    "Sausages": 1.4
+   },
+   "news": "The Midsummer Fair is open: the roads are packed and the beer tents are doing wonders.",
+   "start": "06-21",
+   "days": 7
+  },
+  {
+   "name": "Harvest Festival",
+   "pax": 1.2,
+   "prod": {
+    "Grain": 1.5,
+    "Livestock": 1.3,
+    "Cotton": 1.3
+   },
+   "demand": {
+    "Beer": 1.5,
+    "Food": 1.3
+   },
+   "news": "The Harvest Festival has begun: the barns are full and the farms are generous.",
+   "start": "09-22",
+   "days": 8
+  },
+  {
+   "name": "Frost Market",
+   "pax": 0.9,
+   "demand": {
+    "Fuel": 1.5,
+    "Coal": 1.4,
+    "Clothing": 1.4,
+    "Treacle": 1.3
+   },
+   "news": "The Frost Market is open: roasted chestnuts, hot drinks and a great demand for fuel and warm clothes.",
+   "start": "11-25",
+   "days": 10
+  },
+  {
+   "name": "Blossom Week",
+   "pax": 1.3,
+   "demand": {
+    "Planks": 1.3,
+    "Cement": 1.3,
+    "Stone": 1.2
+   },
+   "news": "Blossom Week has begun: the trees are in bloom, the builders are busy and everyone is out for a walk.",
+   "start": "04-20",
+   "days": 7
+  },
+  {
+   "name": "The Regatta",
+   "pax": 1.4,
+   "demand": {
+    "Beer": 1.5,
+    "Food": 1.3,
+    "Fish": 1.2
+   },
+   "news": "The Regatta is on: rowing crews, brass bands and crowds heading for the river.",
+   "start": "07-25",
+   "days": 7
+  },
+  {
+   "name": "Soul Cake Tuesday",
+   "pax": 1.25,
+   "demand": {
+    "Food": 1.4,
+    "Sausages": 1.4,
+    "Beer": 1.2
+   },
+   "news": "It's Soul Cake Tuesday: children go door to door for cakes, and the bakers cannot keep up.",
+   "start": "10-31",
+   "days": 5
+  },
+  {
+   "name": "Hogswatch",
+   "pax": 1.8,
+   "demand": {
+    "Food": 1.6,
+    "Sausages": 1.8,
+    "Goods": 1.6,
+    "Clothing": 1.5,
+    "Beer": 1.5,
+    "Spice": 1.5,
+    "Treacle": 1.6
+   },
+   "news": "Hogswatch has begun! Everyone is travelling home, and the shops want food, sausages, goods and warm clothes.",
+   "start": "12-20",
+   "days": 12
+  }
+ ],
+ "surges": [
+  {
+   "text": "A travelling circus has set up outside {town}: the crowds are enormous, and everyone is going home by train.",
+   "mult": 2.4
+  },
+  {
+   "text": "It's market day in {town}: far more people than usual are waiting at the station.",
+   "mult": 2.0
+  },
+  {
+   "text": "A famous bell-ringing contest in {town} has drawn crowds from all over.",
+   "mult": 2.2
+  },
+  {
+   "text": "The guilds of {town} are holding their annual procession, and half the district is at the station.",
+   "mult": 2.1
+  },
+  {
+   "text": "A rumour that {town} has run out of something important sends half the district to the station.",
+   "mult": 1.8
+  },
+  {
+   "text": "A sudden wedding season in {town} means every second person is going somewhere in a hat.",
+   "mult": 2.0
+  },
+  {
+   "text": "A visiting preacher in {town} has drawn crowds from three counties, and a considerable number of pickpockets.",
+   "mult": 2.2
+  }
+ ],
+ "notice_days": 4,
+ "year_offset_days": 0
+}
