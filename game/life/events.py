@@ -1,6 +1,7 @@
 """News and random world events (runs on products, strikes, rival railways, delays)."""
 
 import random
+from ..world.grades import leg_left
 from ..economy.guess import leg_key, when
 from ..fleet.liveries import tag
 from .flavour import TEXT
@@ -87,6 +88,6 @@ def world_event(st):
         if moving:
             t = random.choice(moving); d = random.uniform(60, 240); t["arrive"] += d
             why = random.choice(["Signal failure", "Landslip", "Snow on the line", "Cattle on the track"])
-            news(st, f"{why}! {tag(t, True)} is delayed by {fmt_t(real(st, d))} - ETA now {when(st, t['arrive'] - st['t'], leg_key(t))}.")
+            news(st, f"{why}! {tag(t, True)} is delayed by {fmt_t(real(st, d))} - ETA now {when(st, leg_left(st, t), leg_key(t))}.")
         else:
             news(st, f"The {random.choice(RIVALS)} Railway announces a new express service. No effect on you - yet.")

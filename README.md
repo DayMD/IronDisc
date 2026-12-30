@@ -119,7 +119,8 @@ ones that save the most are the ones that cut out the longest detours. Prices, q
 Lines are not empty. Slower trains run on them and trains come the other way, and on busy single track they hold you up: you wait in a loop for an
 oncoming train, or get stuck behind a slower one until you can pass. It happens more on busy lines (the hubs), at rush hour, and the faster your locomotive
 the more it costs, since a fast train catches more traffic and loses more speed behind it. A slow locomotive is never held up by a slow train. Every hold-up
-is logged against its line.
+is logged against its line. The ETA you are shown while held up already includes the time the hold will cost, and a bold green "under way again" message with the
+new ETA tells you the moment you are moving.
 
 Every line has a **grade**, its speed limit (Light railway 120, Main line 170, Express line 230, High-speed line none), and a **capacity** (single track,
 passing loops, loops and clacks signals, double track). Slow trains never notice the limit, but your faster locomotives are held to it, and a Maglev on a
@@ -133,7 +134,7 @@ before it. `route` marks any line with a limit that holds your train back. Journ
 Steam locomotives burn coal and the rest burn diesel. Each model has a tank and a burn rate (`data/fuel.json`): more with a heavy load, in rough weather and with a
 worn engine, so a good mechanic saves fuel too. When a stretch begins and the tank won't do for it, the train tops up by itself at the local price (a stop of a
 few minutes; `autofuel off` leaves it to you with `refuel`). You are never stranded: if you can't pay, the stationmaster lends a ration, and a train that really
-runs short just crawls the rest of the stretch at a third of its speed. A few models have ranges short enough that the longest legs are a squeeze. `fuel` shows
+runs short just crawls the rest of the stretch at a third of its speed. Burn is light (the starter train's round trip from Swine Town to Sto Kerrig uses about a tenth of its tank) and ranges are long, so topping up is occasional rather than constant. `fuel` shows
 your gauge and the price here, and the market shows what coal and diesel cost at that station.
 
 **Electrification** is the end-game. `track electrify <a> to <b>` electrifies a line (it needs at least a Main line first): trains burn no fuel on it. It is meant to

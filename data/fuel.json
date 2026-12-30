@@ -1,5 +1,5 @@
 {
- "_readme": "Fuel. Steam locomotives burn coal, the rest diesel. 'tank' is the units it holds and 'burn' the units per km at an average load (empty uses 0.75x, full 1.25x, rough weather and a worn engine use more); models not listed here get a tank and burn worked out from their size. 'fuels' give the price per unit (dearer in richer countries). A train tops up by itself when its tank won't do for the next stretch (switch off with 'autofuel off'): it stops a while, and never leaves you stranded - the stationmaster lends a ration when you can't pay, and a train that runs short just crawls the rest of the stretch. On electrified track no fuel is burnt; electrify the whole network ('track electrify') and fuel disappears for good. Wording: 'low_level' is the fraction of the tank at which you're warned. {you} {units} {cost} {station} {to} {km} {a} {b}. 'gauge_flavour' and 'electric_rail' use {train} (they are mixed into the ordinary flavour). 'wires' lines show now and then on an electrified line.",
+ "_readme": "Fuel. Steam locomotives burn coal, the rest diesel. 'tank' is the units it holds and 'burn' the units per km at an average load (tuned so that the starter train's 168 km round trip from Swine Town to Sto Kerrig uses about a tenth of its tank) (empty uses 0.75x, full 1.25x, rough weather and a worn engine use more); models not listed here get a tank and burn worked out from their size. 'fuels' give the price per unit (dearer in richer countries). A train tops up by itself when its tank won't do for the next stretch (switch off with 'autofuel off'): it stops a while, and never leaves you stranded - the stationmaster lends a ration when you can't pay, and a train that runs short just crawls the rest of the stretch. On electrified track no fuel is burnt; electrify the whole network ('track electrify') and fuel disappears for good. Wording: 'low_level' is the fraction of the tank at which you're warned. {you} {units} {cost} {station} {to} {km} {a} {b}. 'gauge_flavour' and 'electric_rail' use {train} (they are mixed into the ordinary flavour). 'wires' lines show now and then on an electrified line.",
  "reserve": 0.15,
  "dwell_base": 90,
  "dwell_per_unit": 0.6,
@@ -30,67 +30,67 @@
   "Narrow Gauge Pug": {
    "fuel": "coal",
    "tank": 90,
-   "burn": 0.3
+   "burn": 0.06
   },
   "Steam Shunter": {
    "fuel": "coal",
    "tank": 140,
-   "burn": 0.4
+   "burn": 0.08
   },
   "Iron Girder": {
    "fuel": "coal",
    "tank": 260,
-   "burn": 0.65
+   "burn": 0.13
   },
   "Commuter Tank": {
    "fuel": "coal",
    "tank": 220,
-   "burn": 0.7
+   "burn": 0.14
   },
   "Mixed Traffic Loco": {
    "fuel": "coal",
    "tank": 340,
-   "burn": 0.8
+   "burn": 0.16
   },
   "Heavy Haulage Mogul": {
    "fuel": "coal",
    "tank": 600,
-   "burn": 1.8
+   "burn": 0.36
   },
   "Diesel Freighter": {
    "fuel": "diesel",
    "tank": 500,
-   "burn": 1.0
+   "burn": 0.2
   },
   "Clacks Express": {
    "fuel": "coal",
    "tank": 520,
-   "burn": 1.1
+   "burn": 0.22
   },
   "Ankh-Morpork Flyer": {
    "fuel": "diesel",
    "tank": 450,
-   "burn": 1.1
+   "burn": 0.22
   },
   "Electric Express": {
    "fuel": "diesel",
    "tank": 900,
-   "burn": 1.5
+   "burn": 0.3
   },
   "Thaumic Locomotive": {
    "fuel": "diesel",
    "tank": 1100,
-   "burn": 1.8
+   "burn": 0.36
   },
   "Grand Trunk Express": {
    "fuel": "diesel",
    "tank": 1400,
-   "burn": 2.2
+   "burn": 0.44
   },
   "Maglev Hauler": {
    "fuel": "diesel",
    "tank": 2000,
-   "burn": 3.2
+   "burn": 0.64
   }
  },
  "refuel": {

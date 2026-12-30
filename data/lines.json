@@ -1,5 +1,5 @@
 {
- "_readme": "Lines: grades (speed limits) and capacity (how well trains pass each other), what upgrades cost, and how busy lines hold you up. Every line starts as a Light railway on single track. 'limit' is the top speed on the line in the same units as the locomotive models (null = no limit). Each upgrade needs the one before it. 'bill' is cargo per km (works = the share of a new line's bridge and tunnel bill that has to be strengthened or widened, 'land_per_km' is cash for the extra land, scaled by the country's wealth, plus 'survey'). Capacity: 'relief' is how much of each hold-up is avoided, 'rate' how often one happens, 'spacing' how many km you are stuck behind a slower train before you can pass (0 = until the next station). 'traffic' sets how often you meet or catch other trains, per km, scaled by how busy the line is (hubs are busier) and the time of day. Wording: {you} {who} {mins} {pct} {where}. 'electric' is the end-game ladder: electrifying a line (it needs at least the grade named in 'requires') means trains burn no fuel on it; when every line is electrified, fuel is gone for good and new lines are built electric. It is meant to be enormous.",
+ "_readme": "Lines: grades (speed limits) and capacity (how well trains pass each other), what upgrades cost, and how busy lines hold you up. Every line starts as a Light railway on single track. 'limit' is the top speed on the line in the same units as the locomotive models (null = no limit). Each upgrade needs the one before it. 'bill' is cargo per km (works = the share of a new line's bridge and tunnel bill that has to be strengthened or widened, 'land_per_km' is cash for the extra land, scaled by the country's wealth, plus 'survey'). Capacity: 'relief' is how much of each hold-up is avoided, 'rate' how often one happens, 'spacing' how many km you are stuck behind a slower train before you can pass (0 = until the next station). 'traffic' sets how often you meet or catch other trains, per km, scaled by how busy the line is (hubs are busier) and the time of day. Wording: {you} {who} {mins} {pct} {where}. 'electric' is the end-game ladder: electrifying a line (it needs at least the grade named in 'requires') means trains burn no fuel on it; when every line is electrified, fuel is gone for good and new lines are built electric. It is meant to be enormous. The last sentence of each hold-up message (and 'moving again' message) adds the corrected ETA. The clear_* lines are shown in green when you are moving again.",
  "survey": 500,
  "build_s_per_km": 12,
  "build_s_base": 600,
@@ -144,16 +144,16 @@
   "No room to pass {who} {where}: {you} holds back to {pct} speed for about {mins}, and the driver mutters."
  ],
  "clear_follow": [
-  "{who} turns off and {you} is back up to speed.",
-  "The line clears ahead and {you} gets going again.",
-  "{who} peels off into a siding and {you} gets its head back.",
-  "The line opens up and {you} stretches its legs with a long happy whistle."
+  "Under way again: {who} turns off into a siding and {you} is back up to speed.",
+  "Moving again: the line clears ahead and {you} stretches its legs with a long happy whistle.",
+  "Back up to speed: {who} peels off into a siding and {you} gets its head back.",
+  "Free of {who} at last: {you} is under way at full speed again."
  ],
  "clear_meet": [
-  "{who} is past and {you} pulls out of the loop.",
-  "The way is clear and {you} is under way again.",
-  "{who} goes thundering past and {you} nudges back out onto the main line.",
-  "The signal drops and {you} goes on, a little wiser about the value of double track."
+  "Moving again: {who} goes thundering past and {you} nudges back out onto the main line.",
+  "Under way again: the signal drops and {you} goes on, a little wiser about the value of double track.",
+  "{who} is past, the points clank over, and {you} is moving again.",
+  "Back on the main line and moving: {you} pulls out of the loop as {who} fades into the distance."
  ],
  "hint": "More loops, signals or a second track on this line would cut these delays: 'track line {a} to {b}'.",
  "electric": [

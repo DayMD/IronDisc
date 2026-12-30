@@ -12,7 +12,8 @@ disappear altogether. Delays are kept per line, so 'track lines' can show where 
 import math, random
 
 from ..core.data import MODELS, RIVALS
-from ..core.ui import fmt_t, log
+from ..core.ui import fmt_t, log, paint
+from ..economy.guess import leg_key, when
 from ..economy.passengers import rush
 from ..fleet.liveries import tag
 from .grades import CAPS, DATA, TRAFFIC, key, leg_speed, level, state
@@ -54,9 +55,11 @@ def _hold(st, t, a, b, kind, who, blocker_speed=None):
     t["held"] = {"until": st["t"] + dur, "factor": factor, "kind": kind, "who": who}
     k = key(a, b); s["delays"][k] = s["delays"].get(k, 0.0) + lost; s["holds"][k] = s["holds"].get(k, 0) + 1
     msg = random.choice(DATA.get(kind, ["{you} is held up."])).format(you=tag(t, True), who=who, mins=fmt_t(real(st, lost)), pct=f"{factor:.0%}", where=f"on the way to {S(b)}")
+    from ..fleet.trains import eta_left
+    msg = msg[0].upper() + msg[1:] + f" ETA now {when(st, eta_left(st, t) + lost, leg_key(t))}."          # the ETA first, then the hint
     if s["hints"] < TRAFFIC.get("hints", 2) and cap < len(CAPS) - 1:
         s["hints"] += 1; msg += " " + DATA.get("hint", "").format(a=S(a), b=S(b))
-    log(st, msg[0].upper() + msg[1:]); return True
+    log(st, paint(msg, "33")); return True
 
 
 def tick(st):
@@ -66,8 +69,9 @@ def tick(st):
     now = st["t"]; h = t.get("held"); last = t.get("enc", now); t["enc"] = now
     if h and now >= h["until"]:
         t["held"] = None; t["calm"] = now + TRAFFIC.get("calm_s", 120)
-        msg = random.choice(DATA.get("clear_" + h["kind"], ["The line clears."])).format(you=tag(t, True), who=h["who"])
-        return log(st, msg[0].upper() + msg[1:])
+        from ..fleet.trains import eta_left
+        msg = random.choice(DATA.get("clear_" + h["kind"], ["Moving again."])).format(you=tag(t, True), who=h["who"])
+        return log(st, paint(msg[0].upper() + msg[1:] + f" ETA {when(st, eta_left(st, t), leg_key(t))}.", "1;32"))
     if h or now < t.get("calm", 0): return
     a, b = t["loc"], t["dest"]; cap = level(st, a, b, "cap"); C = CAPS[cap]; tk = f"{t['id']}:{int(t['depart'])}"
     own = _own(st, t, a, b)

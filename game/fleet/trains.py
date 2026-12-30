@@ -16,7 +16,7 @@ from ..core.config import WAIT
 from ..core.data import FAMILY, MODELS, START_WAGONS, STATIONS, WAGONS, WAGON_GROWTH, WAGON_OF
 from ..economy.market import buy_price, sell_price
 from ..core.ui import clock_at, fmt_cargo, fmt_t, log, paint, pnl, usd
-from ..world.grades import leg_speed
+from ..world.grades import leg_left, leg_speed
 from ..world.world import S, dist, real, ttime
 
 
@@ -122,7 +122,7 @@ def dispatch(st, t, dest, stopping=False):
 
 def eta_left(st, t):
     """Game seconds until the train reaches its goal (or, when stopping at every station, its next stop)."""
-    left = max(0.0, t["arrive"] - st["t"]); prev = t["dest"]; spd = t.get("sb", t.get("spd", 1.0)) or 1.0       # later legs: weather and wear, not this leg's hold-up
+    left = leg_left(st, t); prev = t["dest"]; spd = t.get("sb", t.get("spd", 1.0)) or 1.0       # later legs: weather and wear, not this leg's hold-up
     if not t.get("stop_all"):
         for nxt in t.get("route", []): left += dist(st, prev, nxt) * 180 / leg_speed(st, MODELS[t["model"]][1], prev, nxt) / spd; prev = nxt
     return left

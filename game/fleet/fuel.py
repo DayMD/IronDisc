@@ -41,7 +41,7 @@ def spec(model):
     name, speed, maxt = MODELS[model][0], MODELS[model][1], MODELS[model][2]
     if name in FUEL.get("models", {}): return FUEL["models"][name]
     kind = "coal" if speed < 100 else "diesel"; k = 1.0 if kind == "coal" else 1.3
-    return {"fuel": kind, "tank": round((150 + 12 * maxt) * k), "burn": round((0.25 + 0.03 * maxt) * k, 2)}
+    return {"fuel": kind, "tank": round((150 + 12 * maxt) * k), "burn": round((0.25 + 0.03 * maxt) * k * 0.2, 3)}
 
 
 def active(st): return not state(st).get("electric_all")

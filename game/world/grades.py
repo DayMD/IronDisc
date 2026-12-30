@@ -56,6 +56,17 @@ def line_note(st, speed, a, b):
     return f"  [{', '.join(bits)}]" if bits else ""
 
 
+def leg_left(st, t):
+    """Seconds left on the current stretch as it will really go. The stored arrival time assumes the present speed lasts, so
+    while a hold-up is on (and just after it ends, before the next re-time) that would show a crawl all the way to the end."""
+    left = max(0.0, t["arrive"] - st["t"]); s_cur = t.get("spd", 1.0) or 1.0; s_base = t.get("sb", s_cur) or s_cur
+    h = t.get("held")
+    if h and st["t"] < h["until"]:
+        hold = h["until"] - st["t"]; work = left * s_cur                                   # work left, in seconds at full speed
+        return hold + (work - s_cur * hold) / s_base if work > s_cur * hold else left      # the rest of the hold, then normal speed
+    return left * s_cur / s_base if abs(s_cur - s_base) > 1e-9 else left
+
+
 def held_factor(st, t):
     """1, or the fraction of its speed a train is held to while stuck behind (or waiting for) another train."""
     h = t.get("held")
